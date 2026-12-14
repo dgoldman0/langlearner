@@ -289,11 +289,12 @@ function partPicker(){
  const choice=(label:string,n:number)=>'<option value="'+n+'" '+(st.part===n?'selected':'')+'>'+esc(label)+'</option>';
  return '<label class="part-picker"><select aria-label="Choose part">'+choice('All '+pack.chapters.length+' parts',0)+pack.chapters.map((c,i)=>choice((i+1)+' · '+c.title,i+1)).join('')+'</select>'+ico('down')+'</label>'
 }
+// Each lesson gets one entry. Its first pack is the default format.
+const lessonDefaults=packs.filter((p,i)=>packs.findIndex(q=>q.ordinal===p.ordinal)===i);
 function bookNav(){
  if(packs.length<2)return '';
- const main=packs.filter((p,i)=>packs.findIndex(q=>q.ordinal===p.ordinal)===i);
  const variants=packs.filter(p=>p.ordinal===pack.ordinal);
- const buttons=main.map(p=>b('lesson:'+routeOf(p),'<span>Lesson '+p.ordinal+'</span><strong lang="'+p.language+'">'+esc(p.title)+'</strong>','book-tab',pack.ordinal===p.ordinal?'aria-current="true"':'')).join('');
+ const buttons=lessonDefaults.map(p=>b('lesson:'+routeOf(p),'<span>Lesson '+p.ordinal+'</span><strong lang="'+p.language+'">'+esc(p.title)+'</strong>','book-tab',pack.ordinal===p.ordinal?'aria-current="true"':'')).join('');
  const styles=variants.length>1?'<div class="version-switch" role="group" aria-label="Lesson format">'+variants.map(p=>b('lesson:'+routeOf(p),esc(p.variant!),'version',press(pack===p))).join('')+'</div>':'';
  return '<div class="book-nav" role="group" aria-label="Choose lesson">'+buttons+styles+'</div>'
 }
@@ -434,7 +435,12 @@ function openDlg(body:string,cls=''){
  if(!dialog.open)dialog.showModal();dialog.scrollTop=0
 }
 function lessons(){
- const rows=packs.map(p=>b('lesson:'+routeOf(p),'<img data-pic="'+p.cover+'" alt=""><span><small>Lesson '+p.ordinal+(p.variant?' · '+esc(p.variant):'')+'</small><strong lang="'+p.language+'">'+esc(p.title)+'</strong>'+(st.lang?esc(p.titleTranslation):'')+'</span>'+(pack===p?ico('check'):''),'lesson-row',p===pack?'aria-current="true"':'')).join('');
+ const rows=lessonDefaults.map(p=>{
+  const selected=pack.ordinal===p.ordinal;
+  const label='<small>Lesson '+p.ordinal+'</small><strong lang="'+p.language+'">'+esc(p.title)+'</strong>';
+  const body='<img data-pic="'+p.cover+'" alt=""><span>'+label+(st.lang?esc(p.titleTranslation):'')+'</span>';
+  return b('lesson:'+routeOf(selected?pack:p),body+(selected?ico('check'):''),'lesson-row',selected?'aria-current="true"':'');
+ }).join('');
  openDlg('<div class="pad"><h2 id="dialog-title">Lessons</h2>'+rows+'</div>')
 }
 function cast(){

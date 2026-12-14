@@ -65,6 +65,23 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
   check(first);
   if(packs.length===4){
    assert.deepEqual(packs.map(p=>p.route||p.cover),['beach','beach-story','park','park-story']);
+   for(const p of packs){
+    click('lesson:'+(p.route||p.cover));
+    click('lessons');assert(dialog.open);
+    const rows=[...dialog.innerHTML.matchAll(/<button [^>]*class="lesson-row"[^>]*>.*?<\/button>/g)].map(m=>m[0]);
+    assert.equal(rows.length,2);
+    assert.doesNotMatch(dialog.innerHTML,/Beginner|Full story/);
+    for(const [i,row] of rows.entries()){
+     const lesson=packs[i*2], active=lesson.ordinal===p.ordinal;
+     assert(row.includes('<small>Lesson '+lesson.ordinal+'</small>')&&row.includes(lesson.title));
+     assert.equal(row.includes('aria-current="true"'),active);
+     assert(row.includes('data-act="lesson:'+(active?(p.route||p.cover):lesson.cover)+'"'));
+    }
+    const select=row=>click(row.match(/data-act="([^"]+)"/)[1]);
+    select(rows[p.ordinal-1]);check(p);
+    click('lessons');select(rows[2-p.ordinal]);check(packs[p.ordinal===1?2:0]);
+   }
+   click('lesson:beach');
    // Both beach formats contain this card. Saving it in one must not save it in the other.
    click('pin:w-bata');
    click('lesson:beach-story');check(packs[1]);
@@ -81,7 +98,9 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
   click('pin:'+first.words[0].id);
   click('nav:bank');click('put:0');
   for(const p of packs.slice(1)){
-   click('lessons');assert(dialog.open);click('lesson:'+(p.route||p.cover));check(p);
+   click('lesson:'+p.cover);
+   if(p.route)click('lesson:'+p.route);
+   check(p);
    click('card:'+p.words[1].id);
    assert(dialog.innerHTML.includes(p.words[1].translation));
    assert(!dialog.innerHTML.includes('taas')); click('close');
