@@ -42,8 +42,9 @@ function build(paths, preview = false) {
   }
 
   const title = preview ? 'Sa baybayon · Story preview | Baybay' : 'Baybay · '+first.title+' | '+first.target;
+  const targets = [...new Set(packs.map(p=>p.target))];
   const manifest = {
-    name:preview ? 'Baybay · Sa baybayon · Story preview' : 'Baybay · '+first.target,
+    name:preview ? 'Baybay · Sa baybayon · Story preview' : 'Baybay · '+(targets.length>1 ? 'Language lessons' : first.target),
     short_name:preview ? 'Beach story' : 'Baybay',
     description:'Illustrated language lessons with matching and word banks.',
     start_url:'./',scope:'./',display:'standalone',background_color:'#fafbf9',theme_color:'#08746d',icons
@@ -74,5 +75,5 @@ ${code}
 }
 
 const custom = process.argv.slice(2);
-build(custom.length ? custom : ['data/beach.json','data/beach-story.json','data/park-beginner.json','data/park.json']);
+build(custom.length ? custom : ['data/beach.json','data/beach-story.json','data/park-beginner.json','data/park.json','data/hu-garden.json']);
 if (!custom.length) build(['data/beach-story.json'], true);

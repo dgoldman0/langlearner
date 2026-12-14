@@ -18,24 +18,56 @@
     "A sudden shower",
     "One more song"
   ],
+  "formTip": "Here nag- shows an action in progress and mi- tells what happened. Mag- and mo- can both point ahead. Their meanings can overlap.",
+  "castIntro": "All three friends take a turn at the microphone. When you know who’s singing, you can replace si and the name with siya.",
   "cast": [
     {
       "name": "Maya",
       "portrait": "p-04",
-      "pronoun": "She",
-      "bio": "Maya loves chasing butterflies. At the beach, she tried to keep up with a jumping fish."
+      "bio": "Maya loves chasing butterflies. At the beach, she tried to keep up with a jumping fish.",
+      "examples": [
+        {
+          "text": "Nagkanta si Maya.",
+          "focus": "si Maya"
+        },
+        {
+          "text": "Nagkanta siya.",
+          "focus": "siya",
+          "translation": "She’s singing."
+        }
+      ]
     },
     {
       "name": "Lito",
       "portrait": "p-08",
-      "pronoun": "He",
-      "bio": "Lito spots every puddle on the path. He likes to see how high he can jump."
+      "bio": "Lito spots every puddle on the path. He likes to see how high he can jump.",
+      "examples": [
+        {
+          "text": "Nagkanta si Lito.",
+          "focus": "si Lito"
+        },
+        {
+          "text": "Nagkanta siya.",
+          "focus": "siya",
+          "translation": "He’s singing."
+        }
+      ]
     },
     {
       "name": "Nica",
       "portrait": "p-12",
-      "pronoun": "She",
-      "bio": "Nica brings her radio to the park. She makes up a new ribbon dance for every song."
+      "bio": "Nica brings her radio to the park. She makes up a new ribbon dance for every song.",
+      "examples": [
+        {
+          "text": "Nagkanta si Nica.",
+          "focus": "si Nica"
+        },
+        {
+          "text": "Nagkanta siya.",
+          "focus": "siya",
+          "translation": "She’s singing."
+        }
+      ]
     }
   ],
   "words": [

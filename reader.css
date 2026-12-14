@@ -519,3 +519,39 @@ dialog .close{position:absolute;top:13px;right:13px;background:#ffffffea;color:#
  .simple-park .grid:not(.sentences) .term{font-size:clamp(1rem,4.9vw,1.32rem)}
  .simple-park .card:not(.sentence) .bookmark{inset:6px 6px auto auto}
 }
+
+/* Keep language, lesson and format independent at narrow widths. */
+.language-picker{display:inline-flex;align-items:center;position:relative;flex:none;color:var(--green)}
+.language-picker svg{position:absolute;pointer-events:none;width:18px;left:12px}
+.language-picker svg:last-child{left:auto;right:10px;width:16px}
+.language-picker select{font:700 .96rem DM,sans-serif;appearance:none;cursor:pointer;color:inherit;background:#fff;min-height:42px;border:1px solid #bfd5d1;border-radius:11px;padding:8px 33px 8px 37px}
+.language-picker select:hover{border-color:var(--green)}
+.language-picker select:focus-visible{outline:3px solid #188ccb;outline-offset:3px}
+dialog .language-picker{margin:0 0 18px}
+.lesson-tabs{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+@media(max-width:990px){
+ .book-nav{flex-wrap:wrap}
+ .book-nav:has(.version-switch) .lesson-tabs{width:100%;order:1}
+ .book-nav .book-tab{flex:1}
+ .book-nav .version-switch{width:auto;margin-left:auto}
+ .book-nav .version{white-space:nowrap}
+}
+@media(max-width:700px){
+ .lesson-tabs{flex:1;gap:7px}
+ .book-nav:has(.version-switch) .lesson-tabs{flex-basis:100%}
+ .book-nav .version-switch{flex:1}
+ .language-picker select{padding:7px 26px 7px 30px;font-size:.88rem}
+ .language-picker svg{left:8px;width:16px}
+ .language-picker svg:last-child{right:6px}
+ .book-nav .version{padding-inline:8px}
+ .hero img[data-pic="hu-garden"]{object-position:31% 53%}
+ .hero:has(img[data-pic="hu-garden"]) .meet{top:auto;bottom:6px}
+ .hero:has(img[data-pic="hu-garden"]):after{background:linear-gradient(90deg,#fff8eaf5,#fff8eabc 28%,transparent 49%)}
+}
+@media(max-width:400px){
+ .hero:has(img[data-pic="hu-garden"]) h1{font-size:clamp(1.55rem,7.5vw,1.9rem)}
+ .book-nav .version{font-size:.82rem;padding-inline:5px}
+ .book-nav .language-picker select{font-size:.82rem;padding-left:24px;padding-right:21px}
+ .book-nav .language-picker svg{left:6px;width:14px}
+ .book-nav .language-picker svg:last-child{left:auto;right:4px}
+}

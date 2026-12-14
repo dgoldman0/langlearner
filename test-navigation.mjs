@@ -7,6 +7,10 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
  const html=readFileSync(file,'utf8');
  const source=id=>html.split('<script id="'+id+'"')[1].split('</script>')[0].replace(/^[^>]*>/,'');
  const {packs,images}=JSON.parse(source('content'));
+ if(!files.length&&packs[0].id==='ceb-beach-1'){
+  assert(packs.some(p=>p.id==='hu-garden-basic-1'),'Missing Hungarian course');
+  assert.equal(packs.filter(p=>p.language==='ceb').length,4);
+ }
  const program=source('program');
  assert.doesNotMatch(program,/location\s*\.\s*(reload|assign|replace)\s*\(|location\.(hash|href)\s*=[^=]/);
  for(const p of packs){
@@ -33,7 +37,11 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
   const check=(p)=>{
    assert(document.title.includes(p.title));
    assert(root.innerHTML.includes(p.title));
-   const variants=packs.filter(q=>q.ordinal===p.ordinal);
+   const variants=packs.filter(q=>q.language===p.language&&q.ordinal===p.ordinal);
+   for(const other of packs.filter(q=>q.language!==p.language)){
+    assert(!root.innerHTML.includes('data-act="lesson:'+(other.route||other.cover)+'"'))
+   }
+   if(variants.length===1)assert(!root.innerHTML.includes('aria-label="Lesson format"'));
    if(variants.length>1){
     const group=root.innerHTML.split('aria-label="Lesson format">')[1]?.split('</div>')[0];
     assert(group,'Missing selector for '+p.title);
@@ -63,7 +71,9 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
    continue;
   }
   check(first);
-  if(packs.length===4){
+  const cebuano=packs.filter(p=>p.language==='ceb');
+  if(cebuano.length===4){
+   const packs=cebuano;
    assert.deepEqual(packs.map(p=>p.route||p.cover),['beach','beach-story','park','park-story']);
    for(const p of packs){
     click('lesson:'+(p.route||p.cover));
@@ -95,6 +105,43 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
    click('nav:study');click('part:0');
    click('lesson:beach');check(first);
   }
+  const hu=packs.find(p=>p.id==='hu-garden-basic-1');
+  if(hu&&cebuano.length===4){
+   const change=code=>events.change({target:{matches:s=>s==='.language-picker select',value:code}});
+   assert(root.innerHTML.includes('aria-label="Learning language"'));
+   click('lesson:park-story');click('cast');
+   assert(dialog.innerHTML.includes('Nagkanta')&&dialog.innerHTML.includes('siya'));
+   click('close');change('hu');check(hu);
+   assert(root.innerHTML.includes('value="hu" selected'));
+   assert(!root.innerHTML.includes('lang="ceb"'));
+   click('lessons');assert.equal(dialog.innerHTML.split('class="lesson-row"').length-1,1);
+   assert(dialog.innerHTML.includes('A kertben')&&!dialog.innerHTML.includes('Sa parke'));
+   click('close');click('cast');
+   assert(dialog.innerHTML.includes('Cirmos')&&dialog.innerHTML.includes('Lili'));
+   assert(!dialog.innerHTML.includes('Nagkanta'));
+   click('close');click('card:hu-w-03');
+   assert(dialog.innerHTML.includes('>kosár</strong> basket'));
+   assert(dialog.innerHTML.includes('kosár<em>ban</em>'));
+   assert(!dialog.innerHTML.includes('nag-'));
+   click('close');click('translate');click('card:hu-w-04');
+   assert(!dialog.innerHTML.includes('in the garden'));
+   click('close');click('translate');
+   click('pin:hu-w-01');click('nav:bank');click('put:0');
+   click('lessons');change('ceb');check(cebuano[3]);
+   assert(!dialog.open);
+   click('lesson:beach');check(first);
+   assert(root.innerHTML.includes('Unsave bata'));
+   change('hu');check(hu);
+   assert(root.innerHTML.includes('Unsave cica'));
+   click('nav:bank');assert(root.innerHTML.includes('data-act="take:0"'));
+   click('amount:extra');assert(!root.innerHTML.includes('data-act="take:0"'));
+   click('amount:exact');click('nav:study');change('ceb');check(first);
+   if(mode==='browser'&&!start){
+    hash='#hu-garden/match';window.onhashchange();
+    assert(document.title.includes('Hungarian')&&root.innerHTML.includes('Swap sides'));
+    hash='#beach';window.onpopstate();check(first)
+   }
+  }
   click('pin:'+first.words[0].id);
   click('nav:bank');click('put:0');
   for(const p of packs.slice(1)){
@@ -105,7 +152,7 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
    assert(dialog.innerHTML.includes(p.words[1].translation));
    assert(!dialog.innerHTML.includes('taas')); click('close');
    for(const e of p.words.filter(e=>e.exampleImage)){
-    assert(root.innerHTML.includes('data-pic="'+e.image+'"'));
+    assert(root.innerHTML.includes('data-pic="'+(e.image||e.id)+'"'));
     click('card:'+e.id);
     assert(dialog.innerHTML.includes('data-pic="'+e.exampleImage.image+'"'));
     assert(dialog.innerHTML.includes(e.exampleImage.alt));

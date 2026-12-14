@@ -1,0 +1,589 @@
+{
+  "id": "hu-garden-basic-1",
+  "language": "hu",
+  "target": "Hungarian",
+  "baseLanguage": "en",
+  "base": "English",
+  "title": "A kertben",
+  "titleTranslation": "In the garden",
+  "ordinal": 1,
+  "variant": "Beginner",
+  "cover": "hu-garden",
+  "levels": [
+    "Who is running?",
+    "What color is it?",
+    "Two trees, two apples",
+    "Where is the kitten?"
+  ],
+  "cast": [
+    {
+      "name": "Lili",
+      "portrait": "hu-w-09",
+      "bio": "Lili loves racing her kitten down the garden path.",
+      "examples": [
+        {
+          "text": "Lili fut.",
+          "focus": "Lili",
+          "translation": "Lili is running."
+        }
+      ]
+    },
+    {
+      "name": "Cirmos",
+      "portrait": "hu-w-01",
+      "bio": "Cirmos is Lili’s kitten. He wears a red collar with a little gold bell.",
+      "examples": [
+        {
+          "text": "A cica fut.",
+          "focus": "A cica",
+          "translation": "The kitten is running."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "hu-w-01",
+      "word": "cica",
+      "meaning": "kitten",
+      "kind": "Animal",
+      "phrase": "A cica ül.",
+      "translation": "The kitten is sitting.",
+      "focus": "cica",
+      "note": "Cica is an affectionate word for a cat. This kitten’s name is Cirmos.",
+      "extra": [
+        "alma",
+        "fut"
+      ],
+      "alt": "Cirmos, a little silver tabby with a red collar, sits among daisies.",
+      "alternatives": [
+        "Ül a cica."
+      ]
+    },
+    {
+      "id": "hu-w-02",
+      "word": "alma",
+      "meaning": "apple",
+      "kind": "Fruit",
+      "phrase": "piros alma",
+      "translation": "red apple",
+      "focus": "alma",
+      "note": "The color comes first in piros alma. Swap piros for zöld to make it a green apple.",
+      "extra": [
+        "kosár",
+        "két"
+      ],
+      "alt": "One glossy red apple with a leaf on its stem."
+    },
+    {
+      "id": "hu-w-03",
+      "word": "kosár",
+      "meaning": "basket",
+      "kind": "Object",
+      "phrase": "a kosárban",
+      "translation": "in the basket",
+      "focus": "kosár",
+      "note": "Cirmos is inside the basket. Add -ban to kosár and keep the two parts together.",
+      "extra": [
+        "kert",
+        "az"
+      ],
+      "alt": "An empty green wicker basket with a curved handle.",
+      "forms": [
+        {
+          "word": "kosárban",
+          "focus": "ban",
+          "meaning": "in a basket"
+        }
+      ],
+      "exampleImage": {
+        "image": "hu-s-11",
+        "alt": "Cirmos peeks over the rim of the green basket, eyes wide open."
+      }
+    },
+    {
+      "id": "hu-w-04",
+      "word": "kert",
+      "meaning": "garden",
+      "kind": "Place",
+      "phrase": "a kertben",
+      "translation": "in the garden",
+      "focus": "kert",
+      "note": "Add -ben to kert to say where Cirmos is. Compare kertben and kosárban. Both endings mean “in.”",
+      "extra": [
+        "kosár",
+        "két"
+      ],
+      "alt": "A path winds through a cottage garden inside a blue fence.",
+      "forms": [
+        {
+          "word": "kertben",
+          "focus": "ben",
+          "meaning": "in a garden"
+        }
+      ],
+      "exampleImage": {
+        "image": "hu-s-09",
+        "alt": "Cirmos stands in the middle of the garden by the cottage."
+      }
+    },
+    {
+      "id": "hu-w-05",
+      "word": "fa",
+      "meaning": "tree",
+      "kind": "Plant",
+      "phrase": "a fa",
+      "translation": "the tree",
+      "focus": "fa",
+      "note": "Here fa means one tree. Két fa means two trees.",
+      "extra": [
+        "az",
+        "alma"
+      ],
+      "alt": "A single apple tree spreads its branches over the lawn."
+    },
+    {
+      "id": "hu-w-06",
+      "word": "piros",
+      "meaning": "red",
+      "kind": "Color",
+      "phrase": "Az alma piros.",
+      "translation": "The apple is red.",
+      "focus": "piros",
+      "note": "The strawberry and the apple share a color. Put piros before alma for “red apple.”",
+      "extra": [
+        "van",
+        "zöld"
+      ],
+      "alt": "A bright red strawberry ripens on the plant.",
+      "exampleImage": {
+        "image": "hu-s-04",
+        "alt": "One bright red apple hangs from a branch."
+      },
+      "alternatives": [
+        "Piros az alma."
+      ]
+    },
+    {
+      "id": "hu-w-07",
+      "word": "zöld",
+      "meaning": "green",
+      "kind": "Color",
+      "phrase": "zöld alma",
+      "translation": "green apple",
+      "focus": "zöld",
+      "note": "Zöld describes the leaf and the apple. Try zöld kosár for a green basket.",
+      "extra": [
+        "piros",
+        "fa"
+      ],
+      "alt": "Sunlight shines through one green leaf.",
+      "exampleImage": {
+        "image": "hu-s-05",
+        "alt": "One green apple hangs from a branch."
+      }
+    },
+    {
+      "id": "hu-w-08",
+      "word": "két",
+      "meaning": "two",
+      "kind": "Number",
+      "phrase": "két fa",
+      "translation": "two trees",
+      "focus": "két",
+      "note": "Use két right before the thing you count. Fa stays singular after két, just like alma in két alma.",
+      "extra": [
+        "a",
+        "hol"
+      ],
+      "alt": "Two red cherries joined at their stems.",
+      "exampleImage": {
+        "image": "hu-s-07",
+        "alt": "Two apple trees stand side by side inside the garden fence."
+      }
+    },
+    {
+      "id": "hu-w-09",
+      "word": "fut",
+      "meaning": "is running",
+      "kind": "Action",
+      "phrase": "Lili fut.",
+      "translation": "Lili is running.",
+      "focus": "fut",
+      "note": "Fut can mean “runs” or “is running.” Here we see Lili in mid-stride.",
+      "extra": [
+        "ül",
+        "alszik"
+      ],
+      "alt": "Lili runs to the right, both red shoes off the grass.",
+      "alternatives": [
+        "Fut Lili."
+      ]
+    },
+    {
+      "id": "hu-w-10",
+      "word": "ül",
+      "meaning": "is sitting",
+      "kind": "Action",
+      "phrase": "Lili ül.",
+      "translation": "Lili is sitting.",
+      "focus": "ül",
+      "note": "Lili has stopped to rest. Try A cica ül. Now the kitten is sitting.",
+      "extra": [
+        "fut",
+        "van"
+      ],
+      "alt": "Lili sits on a wooden stool under an apple tree.",
+      "alternatives": [
+        "Ül Lili."
+      ]
+    },
+    {
+      "id": "hu-w-11",
+      "word": "alszik",
+      "meaning": "is sleeping",
+      "kind": "Action",
+      "phrase": "A cica alszik.",
+      "translation": "The kitten is sleeping.",
+      "focus": "alszik",
+      "note": "Alszik tells us what Cirmos is doing. It carries the whole idea of “is sleeping.”",
+      "extra": [
+        "ül",
+        "hol"
+      ],
+      "alt": "Cirmos sleeps curled up on a blue cushion.",
+      "alternatives": [
+        "Alszik a cica."
+      ]
+    },
+    {
+      "id": "hu-w-12",
+      "word": "a",
+      "meaning": "the (before a consonant)",
+      "kind": "Article",
+      "phrase": "a cica",
+      "translation": "the kitten",
+      "focus": "a",
+      "note": "Use a before a consonant sound. Try a cica, a fa and a kosár.",
+      "extra": [
+        "az",
+        "két"
+      ],
+      "alt": "Cirmos stands with his striped tail held high.",
+      "context": true
+    },
+    {
+      "id": "hu-w-13",
+      "word": "az",
+      "meaning": "the (before a vowel)",
+      "kind": "Article",
+      "phrase": "az alma",
+      "translation": "the apple",
+      "focus": "az",
+      "note": "Use az before a vowel sound. In a piros alma, the next word starts with p, so the article changes to a.",
+      "extra": [
+        "a",
+        "kert"
+      ],
+      "alt": "A single apple on a white plate.",
+      "context": true
+    },
+    {
+      "id": "hu-w-14",
+      "word": "hol",
+      "meaning": "where",
+      "kind": "Question",
+      "phrase": "Hol van Lili?",
+      "translation": "Where is Lili?",
+      "focus": "hol",
+      "note": "Start with Hol van and add the person or thing you are looking for.",
+      "extra": [
+        "fut",
+        "az"
+      ],
+      "alt": "Lili peeks from behind a tree trunk.",
+      "context": true,
+      "alternatives": [
+        "Lili hol van?"
+      ]
+    },
+    {
+      "id": "hu-w-15",
+      "word": "van",
+      "meaning": "is (location)",
+      "kind": "Location",
+      "phrase": "Lili a kertben van.",
+      "translation": "Lili is in the garden.",
+      "focus": "van",
+      "note": "Here van tells us where Lili is. The place, a kertben, comes just before van in this answer.",
+      "extra": [
+        "fut",
+        "alszik"
+      ],
+      "alt": "Lili stands in the garden by a blue gate.",
+      "context": true,
+      "alternatives": [
+        "A kertben van Lili.",
+        "A kertben Lili van."
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "hu-s-01",
+      "level": 1,
+      "kind": "Action",
+      "phrase": "Lili fut.",
+      "translation": "Lili is running.",
+      "focus": "fut",
+      "note": "Lili is the girl with red braids. Fut tells us what she is doing.",
+      "extra": [
+        "ül",
+        "alszik"
+      ],
+      "alt": "Lili runs toward us down the garden path.",
+      "alternatives": [
+        "Fut Lili."
+      ]
+    },
+    {
+      "id": "hu-s-02",
+      "level": 1,
+      "kind": "Action",
+      "phrase": "A cica fut.",
+      "translation": "The kitten is running.",
+      "focus": "A cica",
+      "note": "Now Cirmos races after Lili. Keep fut and change who is running.",
+      "extra": [
+        "az",
+        "ül"
+      ],
+      "alt": "Cirmos bounds across the grass with his paws stretched out.",
+      "alternatives": [
+        "Fut a cica."
+      ]
+    },
+    {
+      "id": "hu-s-03",
+      "level": 1,
+      "kind": "Action",
+      "phrase": "A cica ül.",
+      "translation": "The kitten is sitting.",
+      "focus": "ül",
+      "note": "Cirmos stops under the tree. A cica stays the same. Only the action changes.",
+      "extra": [
+        "fut",
+        "alszik"
+      ],
+      "alt": "Cirmos sits under the apple tree, looking up.",
+      "alternatives": [
+        "Ül a cica."
+      ]
+    },
+    {
+      "id": "hu-s-04",
+      "level": 2,
+      "kind": "Color",
+      "phrase": "Az alma piros.",
+      "translation": "The apple is red.",
+      "focus": "piros",
+      "note": "Compare piros alma, “red apple.” Put the color after az alma to tell us what color the apple is. Hungarian needs no word for “is” here.",
+      "extra": [
+        "van",
+        "zöld"
+      ],
+      "alt": "One bright red apple hangs from a branch.",
+      "alternatives": [
+        "Piros az alma."
+      ]
+    },
+    {
+      "id": "hu-s-05",
+      "level": 2,
+      "kind": "Color",
+      "phrase": "Az alma zöld.",
+      "translation": "The apple is green.",
+      "focus": "zöld",
+      "note": "This apple is green. Keep az alma and replace piros with zöld.",
+      "extra": [
+        "piros",
+        "van"
+      ],
+      "alt": "One green apple hangs from a branch.",
+      "alternatives": [
+        "Zöld az alma."
+      ]
+    },
+    {
+      "id": "hu-s-06",
+      "level": 2,
+      "kind": "Color",
+      "phrase": "A kosár zöld.",
+      "translation": "The basket is green.",
+      "focus": "A kosár",
+      "note": "Alma begins with a vowel, so we say az alma. Kosár begins with a consonant, so we say a kosár.",
+      "extra": [
+        "az",
+        "van"
+      ],
+      "alt": "The green basket sits empty on a wooden bench.",
+      "alternatives": [
+        "Zöld a kosár."
+      ]
+    },
+    {
+      "id": "hu-s-07",
+      "level": 3,
+      "kind": "Location",
+      "phrase": "A kertben két fa van.",
+      "translation": "There are two trees in the garden.",
+      "focus": "két fa",
+      "note": "Két tells you there are two. Hungarian keeps fa singular and uses van here, even though English uses “trees” and “are.”",
+      "extra": [
+        "kosár",
+        "alma"
+      ],
+      "alt": "Two apple trees stand side by side inside the garden fence.",
+      "alternatives": [
+        "Két fa van a kertben."
+      ]
+    },
+    {
+      "id": "hu-s-08",
+      "level": 3,
+      "kind": "Location",
+      "phrase": "A kosárban két alma van.",
+      "translation": "There are two apples in the basket.",
+      "focus": "kosárban",
+      "note": "Compare kertben with kosárban. The e in kert goes with -ben. The o and á in kosár go with -ban. This is called vowel harmony.",
+      "extra": [
+        "fa",
+        "kertben"
+      ],
+      "alt": "A red apple and a green apple sit together inside the green basket.",
+      "alternatives": [
+        "Két alma van a kosárban."
+      ]
+    },
+    {
+      "id": "hu-s-09",
+      "level": 3,
+      "kind": "Location",
+      "phrase": "A cica a kertben van.",
+      "translation": "The kitten is in the garden.",
+      "focus": "van",
+      "note": "Use van to say where the kitten is. In A kosár zöld, we describe the basket’s color without van.",
+      "extra": [
+        "fut",
+        "ül"
+      ],
+      "alt": "Cirmos stands in the middle of the garden by the cottage.",
+      "alternatives": [
+        "A kertben van a cica.",
+        "A kertben a cica van."
+      ]
+    },
+    {
+      "id": "hu-s-10",
+      "level": 4,
+      "kind": "Finding Cirmos",
+      "phrase": "Hol van a cica?",
+      "translation": "Where is the kitten?",
+      "focus": "Hol van",
+      "note": "Lili can’t see Cirmos. Hol asks for a place. Try answering with a kertben or a kosárban.",
+      "extra": [
+        "az",
+        "alszik"
+      ],
+      "alt": "Lili shades her eyes and looks around for Cirmos.",
+      "alternatives": [
+        "A cica hol van?"
+      ]
+    },
+    {
+      "id": "hu-s-11",
+      "level": 4,
+      "kind": "Finding Cirmos",
+      "phrase": "A cica a kosárban van.",
+      "translation": "The kitten is in the basket.",
+      "focus": "a kosárban",
+      "note": "There he is! A kosárban answers the question Hol? The two little words a belong to different nouns.",
+      "extra": [
+        "kertben",
+        "alszik"
+      ],
+      "alt": "Cirmos peeks over the rim of the green basket, eyes wide open.",
+      "alternatives": [
+        "A kosárban van a cica.",
+        "A kosárban a cica van."
+      ]
+    },
+    {
+      "id": "hu-s-12",
+      "level": 4,
+      "kind": "Finding Cirmos",
+      "phrase": "A cica a kosárban alszik.",
+      "translation": "The kitten is sleeping in the basket.",
+      "focus": "alszik",
+      "note": "Cirmos has fallen asleep. Keep the place and change van to alszik to tell us what he is doing there.",
+      "extra": [
+        "van",
+        "fut"
+      ],
+      "alt": "Cirmos sleeps with his head on his paws inside the green basket.",
+      "alternatives": [
+        "A kosárban alszik a cica.",
+        "A kosárban a cica alszik.",
+        "A cica alszik a kosárban.",
+        "Alszik a cica a kosárban."
+      ]
+    }
+  ],
+  "wordPictureGroups": [
+    [
+      "hu-w-01",
+      "hu-w-02",
+      "hu-w-05",
+      "hu-w-14"
+    ],
+    [
+      "hu-w-04",
+      "hu-w-06",
+      "hu-w-09",
+      "hu-w-11"
+    ],
+    [
+      "hu-w-07",
+      "hu-w-08",
+      "hu-w-10",
+      "hu-w-12"
+    ],
+    [
+      "hu-w-03",
+      "hu-w-13",
+      "hu-w-15"
+    ]
+  ],
+  "pictureGroups": [
+    [
+      "hu-s-01",
+      "hu-s-02",
+      "hu-s-03"
+    ],
+    [
+      "hu-s-04",
+      "hu-s-05",
+      "hu-s-06"
+    ],
+    [
+      "hu-s-07",
+      "hu-s-08",
+      "hu-s-12"
+    ],
+    [
+      "hu-s-09",
+      "hu-s-10",
+      "hu-s-11"
+    ]
+  ]
+}

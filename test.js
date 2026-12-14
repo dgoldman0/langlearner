@@ -41,12 +41,34 @@ for (const topic of tracks) {
    for(const v of tokensNeeded)hint(t);
    assert.equal(new Set(t.chosen).size,tokensNeeded.length);
    assert.equal(submit(t),true,e.id);
-   for(const alt of (e.alternatives||[]))assert.deepEqual(tokens(alt).sort(),[...tokensNeeded].sort())
+   for(const alt of e.alternatives||[]){
+    const altTurn=newTurn(e,extra);
+    for(const v of tokens(alt)){
+     const tile=altTurn.tiles.findIndex((x,i)=>x===v&&!altTurn.chosen.includes(i));
+     assert(tile>=0,alt);
+     altTurn.chosen.push(tile)
+    }
+    assert.equal(submit(altTurn),true,alt)
+   }
   }
  }
 }
 if(pack.variant){
- const vocabulary=new Set(packs.slice(0,packs.indexOf(pack)+1).filter(p=>p===pack||!p.chapters).flatMap(p=>p.words.map(e=>e.word)));
+ // Only count vocabulary taught in this course, even when pack order changes.
+ const vocabulary=new Set();
+ for(const source of packs){
+  if(source.language!==pack.language||source.ordinal>pack.ordinal||(source!==pack&&source.chapters))continue;
+  for(const entry of source.words){
+   vocabulary.add(entry.word);
+   for(const form of entry.forms||[]){
+    assert(form.focus&&form.word.includes(form.focus)&&form.meaning);
+    vocabulary.add(form.word)
+   }
+  }
+  for(const name of [...(source.properNames||[]),...(source.cast||[]).map(p=>p.name)]){
+   for(const token of tokens(name))vocabulary.add(token)
+  }
+ }
  // Preserve only the additional forms in the original beach materials.
  // Story vocabulary is never counted as prior knowledge for Beginner.
  const legacyForms={
@@ -65,7 +87,7 @@ if(pack.variant){
   assert.equal(new Set(all.map(e=>e.image||e.id)).size,27);
  }
 }
-if(pack.chapters){
+if(['ceb-beach-story-preview-1','ceb-park-story-3'].includes(pack.id)){
  const park=pack.cover==='park';
  assert.equal(pack.chapters.length,8);
  assert.equal(pack.words.length,park?48:32);
@@ -105,7 +127,23 @@ if(pack.chapters){
   }
  }
 }
-if(pack.cover==='park'){
+if(pack.id==='hu-garden-basic-1'){
+ assert(!pack.chapters);
+ assert.deepEqual([...pack.levels].map((_,i)=>pack.sentences.filter(s=>s.level===i+1).length),[3,3,3,3]);
+ assert(!all.some(e=>e.parts));
+ assert.deepEqual(needed(byId['hu-s-04']),['az','alma','piros']);
+ assert.deepEqual(needed(byId['hu-s-11']),['a','cica','a','kosárban','van']);
+ assert.deepEqual(tokens('Ül a zöld kosárban.'.normalize('NFD')),['ül','a','zöld','kosárban']);
+ for(const word of ['a','az','hol','van']){
+  const card=pack.words.find(e=>e.word===word);
+  assert.equal(term(card,'target','picture'),card.phrase)
+ }
+ for(const person of pack.cast){
+  assert(images[person.portrait]);
+  for(const x of person.examples)assert(pack.sentences.some(s=>s.phrase===x.text))
+ }
+}
+if(pack.language==='ceb'&&pack.cover==='park'){
  const word=name=>pack.words.find(e=>e.word===name);
  const bird=word('langgam'), red=word('pula'), white=word('puti');
  assert.equal(bird.phrase,'usa ka langgam');

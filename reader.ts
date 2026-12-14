@@ -1,7 +1,9 @@
 type Picture = {image:string; alt:string}
+type WordForm = {word:string; focus:string; meaning:string}
+type Character = {name:string; portrait:string; bio:string; examples?:{text:string;focus:string;translation?:string}[]}
 type Entry = {
  id:string; word?:string; meaning?:string; kind:string; level?:number; phrase:string; translation:string;
- image?:string; exampleImage?:Picture; actor?:string; parts?:string[]; focus:string; alt:string; note:string; extra:string[]; alternatives?:string[]; context?:boolean
+ image?:string; exampleImage?:Picture; actor?:string; parts?:string[]; focus:string; alt:string; note:string; extra:string[]; alternatives?:string[]; context?:boolean; forms?:WordForm[]
 }
 type Track='words'|'sentences'
 type Chapter={title:string,tip:string,a:string,enA:string,b:string,enB:string}
@@ -12,7 +14,7 @@ type Round={left:string[],right:string[],done:string[],wrong:string[],pick:Pick|
 type MatchGame={rounds:Round[],index:number,summary:boolean}
 type BankTurn={id:string,tiles:string[],chosen:number[],solved:boolean,wrong:boolean,hint:boolean,error:boolean}
 type BankGame={turns:BankTurn[],index:number,summary:boolean}
-type Lesson={id:string;title:string;titleTranslation:string;language:string;target:string;base:string;baseLanguage:string;ordinal:number;cover:string;route?:string;variant?:string;properNames?:string[];levels:string[];words:Entry[];sentences:Entry[];chapters?:Chapter[];pictureGroups?:string[][];wordPictureGroups?:string[][];cast?:{name:string,portrait:string,bio:string,pronoun:string}[]}
+type Lesson={id:string;title:string;titleTranslation:string;language:string;target:string;base:string;baseLanguage:string;ordinal:number;cover:string;route?:string;variant?:string;properNames?:string[];levels:string[];words:Entry[];sentences:Entry[];chapters?:Chapter[];pictureGroups?:string[][];wordPictureGroups?:string[][];cast?:Character[];castIntro?:string;formTip?:string}
 type Status={part:number,revision:number,seen:string[],match:string[],bank:string[],saved:string[],lang:boolean,mode:string,reverse:boolean,extras:boolean,topic:Track,history:Record<string,MatchGame>,drafts:Record<string,BankGame>}
 declare const packs:Lesson[], images:Record<string,string>, headLogo:string;
 const routeOf=(p:Lesson)=>p.route||p.cover;
@@ -73,7 +75,7 @@ function match(r:Round,choice:Pick){
  if(r.pick.id===choice.id){add(r.done,choice.id);r.pick=null;return 'correct'}
  add(r.wrong,r.pick.id);r.miss=choice;return 'miss'
 }
-function tokens(s:string,language=pack.language){return s.toLocaleLowerCase(language).trim().replace(/[.!?,。？！“”]/gu,'').split(/\s+/u)}
+function tokens(s:string,language=pack.language){return s.normalize('NFC').toLocaleLowerCase(language).trim().replace(/[.!?,。？！“”]/gu,'').split(/\s+/u)}
 function needed(e:Entry,language=pack.language){return e.parts||tokens(e.phrase,language)}
 function newTurn(e:Entry,extras:boolean,language=pack.language):BankTurn{
  const answer=needed(e,language);
@@ -140,6 +142,7 @@ const iconPaths:Record<string,string>={
  pic:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.3"/><path d="m4 18 5-6 3 3 4-5 5 7"/>',
  bulb:'<path d="M9 17h6m-5 4h4M9 17c0-3-4-4-4-8a7 7 0 0 1 14 0c0 4-4 5-4 8"/>',
  reset:'<path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/>',
+ globe:'<circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/>',
  eye:'<path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3"/>',
  settings:'<path d="M4 7h7m4 0h5M4 17h4m4 0h8"/><circle cx="13" cy="7" r="2.4"/><circle cx="10" cy="17" r="2.4"/>'
 }
@@ -215,6 +218,7 @@ function showLesson(next:Lesson,v:View,writeHistory:boolean){
  if(dialog.open)dialog.close();
  current='';curList=[];filterSaved=false;
  if(pack!==next){
+  lastLesson.set(pack.language,pack);
   sessions.set(progressKey(pack),st);
   pack=next;
   ({all,byId}=indexLesson(pack));
@@ -289,14 +293,28 @@ function partPicker(){
  const choice=(label:string,n:number)=>'<option value="'+n+'" '+(st.part===n?'selected':'')+'>'+esc(label)+'</option>';
  return '<label class="part-picker"><select aria-label="Choose part">'+choice('All '+pack.chapters.length+' parts',0)+pack.chapters.map((c,i)=>choice((i+1)+' · '+c.title,i+1)).join('')+'</select>'+ico('down')+'</label>'
 }
-// Each lesson gets one entry. Its first pack is the default format.
-const lessonDefaults=packs.filter((p,i)=>packs.findIndex(q=>q.ordinal===p.ordinal)===i);
+// A course has its own lesson numbering. The first format of each lesson opens by default.
+const courses=new Map<string,Lesson[]>();
+const lastLesson=new Map<string,Lesson>();
+for(const p of packs){
+ if(!courses.has(p.language))courses.set(p.language,[]);
+ courses.get(p.language)!.push(p)
+}
+function languagePicker(){
+ if(courses.size<2)return '';
+ const options=Array.from(courses,([code,[first]])=>'<option value="'+esc(code)+'"'+(code===pack.language?' selected':'')+'>'+esc(first.target)+'</option>');
+ return '<label class="language-picker">'+ico('globe')+'<select aria-label="Learning language">'+options.join('')+'</select>'+ico('down')+'</label>'
+}
+function lessonDefaults(){
+ const course=courses.get(pack.language)!;
+ return course.filter((p,i)=>course.findIndex(q=>q.ordinal===p.ordinal)===i)
+}
 function bookNav(){
  if(packs.length<2)return '';
- const variants=packs.filter(p=>p.ordinal===pack.ordinal);
- const buttons=lessonDefaults.map(p=>b('lesson:'+routeOf(p),'<span>Lesson '+p.ordinal+'</span><strong lang="'+p.language+'">'+esc(p.title)+'</strong>','book-tab',pack.ordinal===p.ordinal?'aria-current="true"':'')).join('');
+ const variants=courses.get(pack.language)!.filter(p=>p.ordinal===pack.ordinal);
+ const buttons=lessonDefaults().map(p=>b('lesson:'+routeOf(p),'<span>Lesson '+p.ordinal+'</span><strong lang="'+p.language+'">'+esc(p.title)+'</strong>','book-tab',pack.ordinal===p.ordinal?'aria-current="true"':'')).join('');
  const styles=variants.length>1?'<div class="version-switch" role="group" aria-label="Lesson format">'+variants.map(p=>b('lesson:'+routeOf(p),esc(p.variant!),'version',press(pack===p))).join('')+'</div>':'';
- return '<div class="book-nav" role="group" aria-label="Choose lesson">'+buttons+styles+'</div>'
+ return '<div class="book-nav" role="group" aria-label="Choose lesson">'+languagePicker()+'<div class="lesson-tabs">'+buttons+'</div>'+styles+'</div>'
 }
 function chapters(entries:Entry[]){
  const isStory=st.topic==='sentences';
@@ -331,11 +349,25 @@ function study(){
   '<div class="tools">'+topicButtons()+partPicker()+'<div class="filters">'+b('translate','<span class="hide-small">Show </span>'+esc(pack.base)+'<span class="switch"></span>','show-lang','role="switch" aria-label="Show '+esc(pack.base)+'" aria-checked="'+st.lang+'"')+'<i></i>'+b('saved',ico(filterSaved?'saved':'save')+'<span>Saved</span>','only-saved',press(filterSaved)+' aria-label="Show saved cards"')+'</div></div>'+
   grid+(pack.chapters&&st.part?'':'<div class="endlinks">'+b('nav:match',ico('match')+'Practice matching','secondary')+b('nav:bank',ico('bank')+'Try word bank','primary')+'</div>')+'</main>'
 }
+function formHelp(e:Entry){
+ const forms:WordForm[]=[];
+ const words=tokens(e.phrase);
+ for(const entry of pack.words){
+  const used=entry.forms?.filter(f=>entry===e||words.includes(f.word));
+  if(used?.length)forms.push({word:entry.word!,meaning:entry.meaning!,focus:''},...used);
+  if(pack.formTip&&e.word&&entry.parts?.[1]===(e.parts?.[1]||e.word)){
+   forms.push({word:entry.word!,focus:entry.focus,meaning:entry.meaning!})
+  }
+ }
+ if(!forms.length)return '';
+ return '<details class="form-help"><summary>Compare word forms</summary>'+forms.map(f=>
+  '<div><strong lang="'+pack.language+'">'+(f.focus?mark(f.word,f.focus):esc(f.word))+'</strong> '+esc(f.meaning)+'</div>'
+ ).join('')+(pack.formTip?'<p>'+esc(pack.formTip)+'</p>':'')+'</details>'
+}
 function focusCard(id:string){
  current=id;const e=byId[id],i=curList.indexOf(id);add(st.seen,id);persist();
  const pinned=st.saved.includes(id);
- const related=(st.lang&&e.word&&pack.chapters)?pack.words.filter(item=>item.parts?.[1]===(e.parts?.[1]||e.word)):[];
- const more=related.length?'<details class="form-help"><summary>Compare word forms</summary>'+related.map(form=>'<div><strong lang="ceb">'+mark(form.word!,form.focus)+'</strong> '+esc(form.meaning)+'</div>').join('')+'<p>Here nag- shows an action in progress and mi- tells what happened. Mag- and mo- can both point ahead. Their meanings can overlap.</p></details>':'';
+ const more=st.lang?formHelp(e):'';
  const title=e.word&&!e.parts?esc(e.word):mark(e.word||e.phrase,e.focus);
  const explain=e.word?'<div class="usage">'+(e.exampleImage?photo(e.exampleImage):'')+'<div lang="'+pack.language+'">'+mark(e.phrase,e.focus)+'</div>'+(st.lang?'<span>'+esc(e.translation)+'</span>':'')+'</div>':'';
  openDlg('<div class="card-layout">'+photo(e)+'<div class="detail"><div class="kicker">'+(e.level?(pack.chapters?'Part ':'Level ')+e.level+' · ':'')+esc(e.kind)+(e.actor?' · '+esc(e.actor):'')+'</div><h2 id="dialog-title" lang="'+pack.language+'">'+title+'</h2>'+(st.lang?'<p class="meaning">'+esc(e.meaning||e.translation)+'</p>':'')+(e.parts?'<div class="split" lang="'+pack.language+'"><em>'+esc(e.parts[0])+'</em> + '+esc(e.parts[1])+'</div>':'')+explain+(st.lang?'<p class="note">'+esc(e.note)+'</p>':b('reveal','Show translation','secondary small'))+more+'</div></div>'+
@@ -414,7 +446,7 @@ function result(score:number,total:number,missed:string[]){
   const target=usePhrase?e.phrase:e.word||e.phrase;
   const meaning=usePhrase?e.translation:e.meaning||e.translation;
   const picture=usePhrase?e.exampleImage||e:e;
-  return b('review:'+id,photo(picture)+'<span><strong>'+esc(target)+'</strong>'+esc(meaning)+'</span>','review');
+  return b('review:'+id,photo(picture)+'<span><strong lang="'+pack.language+'">'+esc(target)+'</strong>'+esc(meaning)+'</span>','review');
  }).join('');
  const options=view==='match'?segment([['text','Translation'],['picture','Pictures']],st.mode,'mode','Match type'):bankOptions();
  return practiceFrame(views[view],'',options,'<div class="result board"><h2>'+(score===total?'Perfect round!':'Practice complete')+'</h2><p>'+score+' of '+total+' correct on the first try without hints.</p>'+bar(score,total)+
@@ -435,17 +467,22 @@ function openDlg(body:string,cls=''){
  if(!dialog.open)dialog.showModal();dialog.scrollTop=0
 }
 function lessons(){
- const rows=lessonDefaults.map(p=>{
+ const rows=lessonDefaults().map(p=>{
   const selected=pack.ordinal===p.ordinal;
   const label='<small>Lesson '+p.ordinal+'</small><strong lang="'+p.language+'">'+esc(p.title)+'</strong>';
   const body='<img data-pic="'+p.cover+'" alt=""><span>'+label+(st.lang?esc(p.titleTranslation):'')+'</span>';
   return b('lesson:'+routeOf(selected?pack:p),body+(selected?ico('check'):''),'lesson-row',selected?'aria-current="true"':'');
  }).join('');
- openDlg('<div class="pad"><h2 id="dialog-title">Lessons</h2>'+rows+'</div>')
+ openDlg('<div class="pad"><h2 id="dialog-title">Lessons</h2>'+languagePicker()+rows+'</div>')
 }
 function cast(){
- const people=pack.cast!.map(p=>'<div class="person"><img data-pic="'+p.portrait+'" alt=""><div><h3>'+esc(p.name)+'</h3>'+(st.lang?'<p>'+esc(p.bio)+'</p>':'')+'<strong lang="ceb">Nagkanta <em>si '+esc(p.name)+'</em>.</strong><br><strong lang="ceb">Nagkanta <em>siya</em>.</strong>'+(st.lang?'<span>'+esc(p.pronoun)+'’s singing.</span>':'')+'</div></div>').join('');
- openDlg('<div class="pad"><h2 id="dialog-title">Meet the friends</h2>'+(st.lang?'<p>All three friends take a turn at the microphone. When you know who’s singing, you can replace <b>si</b> and the name with <b>siya</b>.</p>':'')+people+'</div>','friends')
+ const people=pack.cast!.map(p=>{
+  const examples=(p.examples||[]).map(x=>'<strong lang="'+pack.language+'">'+mark(x.text,x.focus)+'</strong>'+
+   (st.lang&&x.translation?'<span>'+esc(x.translation)+'</span>':'')).join('<br>');
+  return '<div class="person"><img data-pic="'+p.portrait+'" alt=""><div><h3>'+esc(p.name)+'</h3>'+(st.lang?'<p>'+esc(p.bio)+'</p>':'')+examples+'</div></div>'
+ }).join('');
+ const intro=st.lang&&pack.castIntro?'<p>'+esc(pack.castIntro)+'</p>':'';
+ openDlg('<div class="pad"><h2 id="dialog-title">Meet the friends</h2>'+intro+people+'</div>','friends')
 }
 function stats(){
  const part=(label:string,ids:string[])=>'<div class="stat"><strong>'+label+'</strong><span>'+ids.length+' / '+all.length+'</span>'+bar(ids.length,all.length)+'</div>';
@@ -453,8 +490,8 @@ function stats(){
  '<p>Each item counts once per activity, including answers completed with help. '+(storageOK?'Progress stays in this browser.':'Progress lasts while this page stays open.')+'</p>'+b('confirmreset','Reset progress','plain danger')+'</div>')
 }
 function menu(){
- openDlg('<div class="pad"><h2 id="dialog-title">Study offline</h2><p>Download both formats of each lesson, with illustrations and practice. Open it in your browser even without a connection.</p>'+
- b('download',ico('download')+'Download offline copy','primary')+(installEvent?b('install','Install Baybay','secondary'):'')+'<p class="fine">Progress stays in this browser. Each lesson format keeps its own progress.</p></div>')
+ openDlg('<div class="pad"><h2 id="dialog-title">Study offline</h2><p>Download all available lessons and languages, including illustrations and practice. Open it in your browser even without a connection.</p>'+
+ b('download',ico('download')+'Download offline copy','primary')+(installEvent?b('install','Install Baybay','secondary'):'')+'<p class="fine">Progress stays in this browser. Each language, lesson and format keeps its own progress.</p></div>')
 }
 function confirmReset(total:boolean){
  openDlg('<div class="pad"><h2 id="dialog-title">'+(total?'Reset progress?':'Restart this activity?')+'</h2><p>'+(total?'This clears study and practice progress for this lesson in this browser. Your bookmarks will stay.':'This starts the current set again. Your overall progress will stay.')+'</p><div class="btns">'+b('close','Cancel','secondary')+b(total?'reset':'again',total?'Reset progress':'Restart','primary')+'</div></div>')
@@ -463,7 +500,7 @@ function download(){
  const headParts=['meta[charset]','meta[name="viewport"]','title','link[rel="icon"]','#style'];
  const scripts=['content','program','ofl'].map(id=>document.getElementById(id)!.outerHTML).join('');
  const html='<!doctype html><html lang="en" data-start="'+routeOf(pack)+'"><head>'+headParts.map(q=>document.querySelector(q)!.outerHTML).join('')+'</head><body><div id="root"></div><dialog aria-labelledby="dialog-title"></dialog><div role="status" id="announce" class="sr"></div><div id="toast" hidden></div>'+scripts+'</body></html>';
- const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));a.download='Baybay-'+pack.target+'.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));a.download=courses.size>1?'Baybay.html':'Baybay-'+pack.target+'.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
 function retry(){
  if(view==='match'){
@@ -575,6 +612,14 @@ window.addEventListener('beforeinstallprompt',(e)=>{e.preventDefault();installEv
 window.addEventListener('appinstalled',()=>{installEvent=null;toast('Baybay installed')});
 document.addEventListener('change',e=>{
  const target=e.target as HTMLSelectElement;
+ if(target.matches('.language-picker select')){
+  const next=lastLesson.get(target.value)||courses.get(target.value)?.[0];
+  if(next&&next!==pack){
+   showLesson(next,'study',true);
+   document.querySelector<HTMLSelectElement>('.book-nav select')?.focus?.({preventScroll:true})
+  }
+  return
+ }
  if(target.matches('.part-picker select')){st.part=Number(target.value);filterSaved=false;render();document.querySelector<HTMLSelectElement>('.part-picker select')?.focus({preventScroll:true})}
 });
 document.addEventListener('click',e=>{
