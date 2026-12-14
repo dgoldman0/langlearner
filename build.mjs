@@ -20,7 +20,7 @@ function build(paths, preview = false) {
   const output = 'dist/' + src;
   const packs = paths.map(path => JSON.parse(text(path)));
   const [first] = packs;
-  const route = p => p.route || p.cover;
+  const route = p => preview ? p.cover : p.route || p.cover;
   assert.equal(new Set(packs.map(p => p.id)).size, packs.length, 'Duplicate progress key');
   assert.equal(new Set(packs.map(route)).size, packs.length, 'Duplicate route');
   const assets = new Set();
@@ -74,5 +74,5 @@ ${code}
 }
 
 const custom = process.argv.slice(2);
-build(custom.length ? custom : ['data/beach.json','data/park-beginner.json','data/park.json']);
+build(custom.length ? custom : ['data/beach.json','data/beach-story.json','data/park-beginner.json','data/park.json']);
 if (!custom.length) build(['data/beach-story.json'], true);

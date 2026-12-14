@@ -12,7 +12,7 @@ type Round={left:string[],right:string[],done:string[],wrong:string[],pick:Pick|
 type MatchGame={rounds:Round[],index:number,summary:boolean}
 type BankTurn={id:string,tiles:string[],chosen:number[],solved:boolean,wrong:boolean,hint:boolean,error:boolean}
 type BankGame={turns:BankTurn[],index:number,summary:boolean}
-type Lesson={id:string;title:string;titleTranslation:string;language:string;target:string;base:string;baseLanguage:string;ordinal:number;cover:string;route?:string;variant?:string;levels:string[];words:Entry[];sentences:Entry[];chapters?:Chapter[];pictureGroups?:string[][];wordPictureGroups?:string[][];cast?:{name:string,portrait:string,bio:string,pronoun:string}[]}
+type Lesson={id:string;title:string;titleTranslation:string;language:string;target:string;base:string;baseLanguage:string;ordinal:number;cover:string;route?:string;variant?:string;properNames?:string[];levels:string[];words:Entry[];sentences:Entry[];chapters?:Chapter[];pictureGroups?:string[][];wordPictureGroups?:string[][];cast?:{name:string,portrait:string,bio:string,pronoun:string}[]}
 type Status={part:number,revision:number,seen:string[],match:string[],bank:string[],saved:string[],lang:boolean,mode:string,reverse:boolean,extras:boolean,topic:Track,history:Record<string,MatchGame>,drafts:Record<string,BankGame>}
 declare const packs:Lesson[], images:Record<string,string>, headLogo:string;
 const routeOf=(p:Lesson)=>p.route||p.cover;
@@ -73,7 +73,7 @@ function match(r:Round,choice:Pick){
  if(r.pick.id===choice.id){add(r.done,choice.id);r.pick=null;return 'correct'}
  add(r.wrong,r.pick.id);r.miss=choice;return 'miss'
 }
-function tokens(s:string,language=pack.language){return s.toLocaleLowerCase(language).trim().replace(/[.!?,。？！]/gu,'').split(/\s+/u)}
+function tokens(s:string,language=pack.language){return s.toLocaleLowerCase(language).trim().replace(/[.!?,。？！“”]/gu,'').split(/\s+/u)}
 function needed(e:Entry,language=pack.language){return e.parts||tokens(e.phrase,language)}
 function newTurn(e:Entry,extras:boolean,language=pack.language):BankTurn{
  const answer=needed(e,language);
@@ -156,7 +156,10 @@ function mark(text:string,f:string){
 }
 const views={study:'Study',match:'Matching',bank:'Word bank'};
 const originalKey=(p:Lesson)=>'baybay-v1-'+p.id;
-const progressKey=(p:Lesson)=>originalKey(p)+(p.chapters?'-mixed':'');
+// Only the park story migrated from a separate verb track. The beach
+// story uses the same storage key and drafts as its standalone reader.
+const migratedPark=(p:Lesson)=>p.id==='ceb-park-story-3';
+const progressKey=(p:Lesson)=>originalKey(p)+(migratedPark(p)?'-mixed':'');
 const sessions=new Map<string,Status>();
 let st=initial(),view:View='study',filterSaved=false,current='',curList:string[]=[],db:IDBDatabase|undefined,storageOK=true;
 // Only a top-level hosted page needs navigable URLs. Files and embedded readers
@@ -217,7 +220,7 @@ function showLesson(next:Lesson,v:View,writeHistory:boolean){
   ({all,byId}=indexLesson(pack));
   st=sessions.get(progressKey(pack))||initial(pack);
   const t=document.querySelector<HTMLElement>('#toast');if(t)t.hidden=true;
-  say(pack.title);
+  say([pack.title,pack.variant].filter(Boolean).join(', '));
  }
  view=v;
  document.title='Baybay · '+pack.title+(pack.variant?' · '+pack.variant:'')+' | '+pack.target;
@@ -240,11 +243,11 @@ async function init(){
   const state={...initial(p),...savedRow?.state};
   // Keep bookmarks, completed items and the unchanged story sessions.
   // Earlier word banks used different prompts and had a separate track.
-  if(p.chapters&&(savedRow?.state?.revision??0)<2){
+  if(migratedPark(p)&&(savedRow?.state?.revision??0)<2){
    state.drafts=Object.fromEntries(Object.entries(state.drafts).filter(([name])=>name.startsWith('sentences-')));
    state.history=Object.fromEntries(Object.entries(state.history).filter(([name])=>name.startsWith('sentences-')));
   }
-  if(p.chapters&&state.revision<3){
+  if(migratedPark(p)&&state.revision<3){
    // Color and object cards now occupy distinct picture rounds.
    for(const name of Object.keys(state.history))if(name.startsWith('words-picture'))delete state.history[name];
   }
@@ -323,7 +326,7 @@ function study(){
   const group=entries.filter(e=>e.level===i+1);if(!group.length)return;
   grid+='<section class="level"><h2><span>Level '+(i+1)+'</span>'+esc(t)+'</h2><div class="grid sentences">'+group.map(card).join('')+'</div></section>'
  });
- return '<main class="wrap lesson'+(pack.chapters?' morphology':pack.variant?' simple-park':'')+'">'+bookNav()+'<section class="hero"><img data-pic="'+pack.cover+'" alt=""><div><div class="kicker">'+esc(pack.target)+' <i></i> Lesson '+pack.ordinal+'</div><h1 lang="'+pack.language+'">'+esc(pack.title)+'</h1><p>'+(st.lang?esc(pack.titleTranslation):'')+'</p></div>'+(pack.cast?b('cast',ico('friends')+'Meet the friends','meet'):'')+'</section>'+
+ return '<main class="wrap lesson'+(pack.chapters?' morphology':pack.cover==='park'?' simple-park':'')+'">'+bookNav()+'<section class="hero"><img data-pic="'+pack.cover+'" alt=""><div><div class="kicker">'+esc(pack.target)+' <i></i> Lesson '+pack.ordinal+'</div><h1 lang="'+pack.language+'">'+esc(pack.title)+'</h1><p>'+(st.lang?esc(pack.titleTranslation):'')+'</p></div>'+(pack.cast?b('cast',ico('friends')+'Meet the friends','meet'):'')+'</section>'+
   '<div class="tools">'+topicButtons()+partPicker()+'<div class="filters">'+b('translate','<span class="hide-small">Show </span>'+esc(pack.base)+'<span class="switch"></span>','show-lang','role="switch" aria-label="Show '+esc(pack.base)+'" aria-checked="'+st.lang+'"')+'<i></i>'+b('saved',ico(filterSaved?'saved':'save')+'<span>Saved</span>','only-saved',press(filterSaved)+' aria-label="Show saved cards"')+'</div></div>'+
   grid+(pack.chapters&&st.part?'':'<div class="endlinks">'+b('nav:match',ico('match')+'Practice matching','secondary')+b('nav:bank',ico('bank')+'Try word bank','primary')+'</div>')+'</main>'
 }
@@ -375,7 +378,9 @@ function matching(){
  return practiceFrame('Matching',instructions,opts,
   '<section class="board">'+tracker('Round '+(g.index+1)+' of '+g.rounds.length,n,total,n+' of '+total+' pairs','matching')+grid+'<div class="feed">'+outcome+'</div></section>')
 }
-function tileLabel(value:string){return pack.cast?.find(p=>p.name.toLowerCase()===value)?.name||value}
+function tileLabel(value:string){
+ return pack.properNames?.find(name=>name.toLowerCase()===value)||pack.cast?.find(p=>p.name.toLowerCase()===value)?.name||value
+}
 function bankOptions(){
  const label=st.topic==='words'&&pack.chapters?'choices':'words';
  return segment([['exact','Exact '+label],['extra','Extra '+label]],st.extras?'extra':'exact','amount','Word bank size')
@@ -442,8 +447,8 @@ function stats(){
  '<p>Each item counts once per activity, including answers completed with help. '+(storageOK?'Progress stays in this browser.':'Progress lasts while this page stays open.')+'</p>'+b('confirmreset','Reset progress','plain danger')+'</div>')
 }
 function menu(){
- openDlg('<div class="pad"><h2 id="dialog-title">Study offline</h2><p>Download the beach lesson and both versions of the park lesson, with illustrations and practice. Open it in your browser even without a connection.</p>'+
- b('download',ico('download')+'Download offline copy','primary')+(installEvent?b('install','Install Baybay','secondary'):'')+'<p class="fine">Progress stays in this browser. The two park versions keep separate progress.</p></div>')
+ openDlg('<div class="pad"><h2 id="dialog-title">Study offline</h2><p>Download both formats of each lesson, with illustrations and practice. Open it in your browser even without a connection.</p>'+
+ b('download',ico('download')+'Download offline copy','primary')+(installEvent?b('install','Install Baybay','secondary'):'')+'<p class="fine">Progress stays in this browser. Each lesson format keeps its own progress.</p></div>')
 }
 function confirmReset(total:boolean){
  openDlg('<div class="pad"><h2 id="dialog-title">'+(total?'Reset progress?':'Restart this activity?')+'</h2><p>'+(total?'This clears study and practice progress for this lesson in this browser. Your bookmarks will stay.':'This starts the current set again. Your overall progress will stay.')+'</p><div class="btns">'+b('close','Cancel','secondary')+b(total?'reset':'again',total?'Reset progress':'Restart','primary')+'</div></div>')

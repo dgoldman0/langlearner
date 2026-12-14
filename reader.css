@@ -491,13 +491,13 @@ dialog .close{position:absolute;top:13px;right:13px;background:#ffffffea;color:#
  .morphology .tools:has(.part-picker) .topic{font-size:.92rem}
 }
 
-/* The two park formats share one lesson number. */
+/* One format switch for each lesson. */
 .version-switch{display:flex;gap:3px;margin-left:auto;padding:3px;border-radius:12px;background:#e7efed}
 .version{font:700 .95rem/1.2 DM,sans-serif;min-height:36px;padding:8px 17px;color:#3c5b61;border-radius:9px}
 .version[aria-pressed=true]{color:#00665c;background:#fff;box-shadow:0 1px 4px #113d4622}
 .version:hover{color:#005d54}
 @media(min-width:956px){
- .chapter .grid.vocabulary{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+ .chapter .grid.vocabulary:has(> :nth-child(6)){grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
  .chapter .vocabulary .term{font-size:clamp(1.15rem,1.7vw,1.42rem)}
  .chapter .vocabulary .cap{padding:13px 12px 15px}
 }

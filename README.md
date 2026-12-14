@@ -11,7 +11,7 @@ node build.mjs
 node test-navigation.mjs
 ```
 
-Open `dist/Baybay-Cebuano.html` directly for the main reader or `dist/Sa-baybayon-story.html` for the separate beach story. Both files work offline. You can also serve the site locally.
+Open `dist/Baybay-Cebuano.html` directly for both lessons in both formats or `dist/Sa-baybayon-story.html` for the separate beach story. Both files work offline. You can also serve the site locally.
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
@@ -19,7 +19,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 | Lesson | Simple mode | Story mode |
 | --- | --- | --- |
-| 1 · Sa baybayon · At the beach | [15 words and 12 sentences](http://127.0.0.1:8000/#beach) | [32 words and 32 scenes](http://127.0.0.1:8000/beach-story/) |
+| 1 · Sa baybayon · At the beach | [15 words and 12 sentences](http://127.0.0.1:8000/#beach) | [32 words and 32 scenes](http://127.0.0.1:8000/#beach-story) |
 | 2 · Sa parke · At the park | [15 words and 12 sentences](http://127.0.0.1:8000/#park) | [48 words and 32 scenes](http://127.0.0.1:8000/#park-story) |
 
 Append `/match` or `/bank` to a main reader hash for a practice activity, for example `#park/bank`. The in-app download opens at the selected lesson. Each format keeps its own progress and bookmarks in the browser. A downloaded file and a hosted page may use separate storage. If storage is blocked, progress lasts for the open session.
@@ -30,14 +30,14 @@ Append `/match` or `/bank` to a main reader hash for a practice activity, for ex
 
 **Story mode** returns to the setting in eight connected parts. On the beach, Maya follows a blue fish. At the park, Maya, Lito and Nica meet a puppy and search for their ball. Story cards introduce more expressions. Optional comparisons explore how forms such as *nagdagan* and *midagan* differ in context.
 
-Both formats are planned for each lesson. How to connect them is still an open design question. The original beach grid opens first. The beach story remains a separate preview. The park keeps its existing Beginner and Full story selector. There is no required order between modes.
+Select **Beginner** or **Full story** above the illustration in either lesson. The original beach grid opens first. Each lesson opens in Beginner when selected by its lesson tab. You can switch formats at any time. The [standalone beach story](http://127.0.0.1:8000/beach-story/) still works and shares beach story progress on the same site.
 
 Matching pairs Cebuano with English or an illustration. Word banks offer the exact tiles or two extra choices. Hints and missed-item review are available. Accepted word orders are explicit examples. Free response is deferred.
 
 ## Project map
 
 - [AGENTS.md](AGENTS.md) records the teaching decisions, artwork criteria and checks for future work.
-- [data](data) holds the four lesson packs and reusable WebP illustrations. The main build uses [beach.json](data/beach.json), [park-beginner.json](data/park-beginner.json) and [park.json](data/park.json). The independent [beach story](beach-story) uses [beach-story.json](data/beach-story.json).
+- [data](data) holds the four lesson packs and reusable WebP illustrations. The main build uses [beach.json](data/beach.json), [beach-story.json](data/beach-story.json), [park-beginner.json](data/park-beginner.json) and [park.json](data/park.json). The [standalone beach reader](beach-story) uses the same story data.
 - [reader.ts](reader.ts) and [reader.css](reader.css) implement the main reader. [build.mjs](build.mjs) runs each reader’s exercise tests, then embeds the content, fonts and illustrations. [test-navigation.mjs](test-navigation.mjs) checks hosted, embedded and downloaded behavior with simulated browser interfaces.
 - [sample/Sa-baybayon.pdf](sample/Sa-baybayon.pdf) is the eight-page picture reader, with compressed illustrations for viewing. The [source pack](sample/Cebuano-pack) contains the 27 original PNGs, bilingual lists, glossary, illustration prompts, frequency tables and source notes. Corpus rankings describe two Bible translations. They inform authoring and stay out of the interactive lessons.
 

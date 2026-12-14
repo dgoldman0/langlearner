@@ -33,6 +33,16 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
   const check=(p)=>{
    assert(document.title.includes(p.title));
    assert(root.innerHTML.includes(p.title));
+   const variants=packs.filter(q=>q.ordinal===p.ordinal);
+   if(variants.length>1){
+    const group=root.innerHTML.split('aria-label="Lesson format">')[1]?.split('</div>')[0];
+    assert(group,'Missing selector for '+p.title);
+    assert.deepEqual(variants.map(q=>q.variant),['Beginner','Full story']);
+    for(const q of variants){
+     const button=group.split('data-act="lesson:'+(q.route||q.cover)+'"')[1]?.split('</button>')[0];
+     assert(button?.includes('aria-pressed="'+(p===q)+'"')&&button.endsWith('>'+q.variant),q.title+' '+q.variant);
+    }
+   }
    assert(root.innerHTML.includes('data-act="topic:sentences"'));
    assert(root.innerHTML.includes((p.chapters?'Story':'Sentences')+' <span>'+p.sentences.length+'</span>'));
    assert(!root.innerHTML.includes('topic:verbs'));
@@ -53,6 +63,21 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
    continue;
   }
   check(first);
+  if(packs.length===4){
+   assert.deepEqual(packs.map(p=>p.route||p.cover),['beach','beach-story','park','park-story']);
+   // Both beach formats contain this card. Saving it in one must not save it in the other.
+   click('pin:w-bata');
+   click('lesson:beach-story');check(packs[1]);
+   assert(root.innerHTML.includes('aria-label="Save bata"'));
+   click('part:2');assert.equal(root.innerHTML.split('<article ').length-1,4);
+   click('nav:bank');click('put:0');
+   click('lesson:beach');check(first);
+   assert(root.innerHTML.includes('aria-label="Unsave bata"'));
+   click('lesson:beach-story');click('nav:bank');
+   assert(root.innerHTML.includes('data-act="take:0"'));
+   click('nav:study');click('part:0');
+   click('lesson:beach');check(first);
+  }
   click('pin:'+first.words[0].id);
   click('nav:bank');click('put:0');
   for(const p of packs.slice(1)){
@@ -80,8 +105,9 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
   if(mode!=='browser'||start)assert.equal(attempts,0);
   else if(packs.length>1){
    assert(attempts>0);hash='#'+first.cover;window.onpopstate();check(first);
-   hash='#'+packs[1].cover+'/bank';window.onhashchange();
+   hash='#'+(packs[1].route||packs[1].cover)+'/bank';window.onhashchange();
    assert(document.title.includes(packs[1].title));assert(root.innerHTML.includes('Check answer'));
+   if(packs[1].variant)assert(document.title.includes(packs[1].variant));
   }
  }
  console.log('Passed view switches, grids, disabled storage, drafts and bookmarks for',file)

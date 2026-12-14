@@ -2,7 +2,7 @@
 
 ## Teaching priorities
 
-Start with simple mode. The original **Sa baybayon** grid is Lesson 1 and the model for a quick first pass. Keep it easy to reach and usable on its own. Prepare both a simple lesson and a richer story for each setting. The relationship between the two modes is still open. Preserve the current entry points and separate progress while that decision is pending.
+Start with simple mode. The original **Sa baybayon** grid is Lesson 1 and the model for a quick first pass. Keep it easy to reach and usable on its own. Prepare both a simple lesson and a richer story for each setting. Use the same Beginner and Full story selector on both lessons for now. Keep Beginner first, use a distinct route for each format, and preserve independent progress. The separate beach story URL remains available for existing links.
 
 - In simple mode, lead with pictures and short Cebuano text. Show English immediately underneath by default and keep the translation toggle. Move from short familiar patterns to one change at a time, then combine them. The current lessons use 15 words and four groups of three sentences.
 - Use vocabulary introduced in the same or earlier simple lessons for new examples, exercises and extra tiles. A story-only word does not count as taught. Lesson 1 has a legacy set of additional forms documented in the sample glossary. Preserve the original lesson when working on later ones.
@@ -13,7 +13,7 @@ Start with simple mode. The original **Sa baybayon** grid is Lesson 1 and the mo
 
 ## Files and artwork
 
-Edit the packs in `data/`, the main `reader.ts` and `reader.css`, or the independent preview source in `beach-story/`. The build embeds fonts, artwork and lesson data. Treat `dist/` as generated output. Keep the offline copies self-contained.
+Edit the packs in `data/`, the main `reader.ts` and `reader.css`, or the standalone preview source in `beach-story/`. The build embeds fonts, artwork and lesson data. Treat `dist/` as generated output. Keep the offline copies self-contained.
 
 - Each card has a stable ID, a WebP key (defaulting to its ID), descriptive alt text, an example and a translation. Check the actual image as well as its filename. Match number, action and subject. A singular noun should show one subject.
 - Choose a distinct, familiar object for each color. In the park vocabulary, use one bird for *langgam*, a ripe tomato for *pula* and a white egg for *puti*. Keep the two singing birds in the sentence about two birds. When an example uses a different object, supply its own picture and alt text. Check each picture round for ambiguous options.

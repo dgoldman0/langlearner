@@ -47,6 +47,13 @@ for (const topic of tracks) {
 }
 if(pack.variant){
  const vocabulary=new Set(packs.slice(0,packs.indexOf(pack)+1).filter(p=>p===pack||!p.chapters).flatMap(p=>p.words.map(e=>e.word)));
+ // Preserve only the additional forms in the original beach materials.
+ // Story vocabulary is never counted as prior knowledge for Beginner.
+ const legacyForms={
+  'ceb-beach-1':'kinhason nagdagan naglakaw asul naglukso naglangoy milukso naglingkod nakita mipakpak kay mikatawa nabasa mipauli dihang misalop',
+  'ceb-beach-story-preview-1':'nagdagan naglakaw kabhang mikatawa nabasa si maya milukso na tunob'
+ };
+ for(const form of legacyForms[pack.id]?.split(' ')||[])vocabulary.add(form);
  for(const e of (pack.chapters?pack.words:all)){
   const text=tokens(e.phrase).concat(e.parts?[]:e.extra);
   for(const token of text)assert(vocabulary.has(token),e.id+' uses an untaught word: '+token);
@@ -59,24 +66,28 @@ if(pack.variant){
  }
 }
 if(pack.chapters){
- assert.equal(pack.words.length,48);
- assert.equal(pack.words.filter(e=>e.parts).length,16);
+ const park=pack.cover==='park';
+ assert.equal(pack.chapters.length,8);
+ assert.equal(pack.words.length,park?48:32);
+ assert.equal(pack.words.filter(e=>e.parts).length,park?16:0);
+ if(!park)assert.deepEqual(tokens('“Ako na pud!”'),['ako','na','pud']);
  assert.equal(pack.sentences.length,32);
  assert.equal(new Set(all.map(e=>e.image||e.id)).size,all.length);
  assert.equal(new Set(all.map(e=>e.phrase)).size,all.length);
  for(const topic of ['words','sentences']){
   for(let part=1;part<=pack.chapters.length;part++){
+   const sixWords=park&&topic==='words';
    for(const mode of ['text','picture']){
     const game=newMatch(topic,mode,part);
-    assert.equal(game.rounds.length,topic==='words'?2:1);
+    assert.equal(game.rounds.length,sixWords?2:1);
     for(const r of game.rounds){
-     assert.equal(r.left.length,topic==='words'?3:4);
+     assert.equal(r.left.length,sixWords?3:4);
      assert(r.left.every(id=>byId[id].level===part));
     }
    }
    for(const extra of [false,true]){
     const g=newBank(topic,extra,part);
-    assert.equal(g.turns.length,topic==='words'?6:4);
+    assert.equal(g.turns.length,sixWords?6:4);
     assert(g.turns.every(t=>byId[t.id].level===part));
     for(const t of g.turns){
      const e=byId[t.id];

@@ -8,6 +8,9 @@
   "titleTranslation": "At the beach",
   "ordinal": 1,
   "cover": "beach",
+  "variant": "Full story",
+  "route": "beach-story",
+  "properNames": ["Maya"],
   "levels": [
     "Down to the water",
     "Through clear water",
