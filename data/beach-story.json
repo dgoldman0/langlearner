@@ -1,0 +1,1126 @@
+{
+  "id": "ceb-beach-story-preview-1",
+  "target": "Cebuano",
+  "language": "ceb",
+  "base": "English",
+  "baseLanguage": "en",
+  "title": "Sa baybayon",
+  "titleTranslation": "At the beach",
+  "ordinal": 1,
+  "cover": "beach",
+  "levels": [
+    "Down to the water",
+    "Through clear water",
+    "One fish, two fish",
+    "Where did it go?",
+    "A surprise for Maya",
+    "My turn!",
+    "Ready, set…",
+    "A picture in the sand"
+  ],
+  "words": [
+    {
+      "id": "w-baybayon",
+      "word": "baybayon",
+      "meaning": "beach",
+      "kind": "Place",
+      "level": 1,
+      "phrase": "sa baybayon",
+      "translation": "at the beach",
+      "alt": "A curving beach with golden sand, a palm tree and a red hibiscus.",
+      "note": "Baybayon is the shore. Look at the strip of sand where the sea meets the land.",
+      "extra": [
+        "ang",
+        "bato"
+      ],
+      "context": false,
+      "focus": "baybayon"
+    },
+    {
+      "id": "w-bata",
+      "word": "bata",
+      "meaning": "child",
+      "kind": "Noun",
+      "phrase": "ang bata sa baybayon",
+      "translation": "the child at the beach",
+      "alt": "A smiling child in red shorts stands barefoot on the beach.",
+      "focus": "bata",
+      "note": "Ang bata introduces the child. Add sa baybayon to tell us where she is.",
+      "extra": [
+        "isda",
+        "bato"
+      ],
+      "context": true,
+      "level": 1
+    },
+    {
+      "id": "w-siya",
+      "word": "siya",
+      "meaning": "he or she",
+      "kind": "Pronoun",
+      "phrase": "Siya ang nagdagan.",
+      "translation": "She’s the one running.",
+      "alt": "A hand points to the girl as she runs on the sand.",
+      "focus": "siya",
+      "note": "You can refer to someone by name or use siya. The person pointing is talking about Maya.",
+      "extra": [
+        "bata",
+        "naglakaw"
+      ],
+      "context": true,
+      "level": 1
+    },
+    {
+      "id": "w-dagat",
+      "word": "dagat",
+      "meaning": "sea",
+      "kind": "Noun",
+      "phrase": "ang dagat",
+      "translation": "the sea",
+      "alt": "Gentle waves roll toward a beach with an island in the distance.",
+      "focus": "dagat",
+      "note": "Use sa dagat to say “in the sea.”",
+      "extra": [
+        "bato",
+        "tubig"
+      ],
+      "context": false,
+      "level": 1
+    },
+    {
+      "id": "w-bato",
+      "word": "bato",
+      "meaning": "rock",
+      "kind": "Noun",
+      "phrase": "ang bato",
+      "translation": "the rock",
+      "alt": "A single rounded gray rock rests on the sand.",
+      "focus": "bato",
+      "note": "Sa bato means “on the rock” in the picture of the child sitting.",
+      "extra": [
+        "adlaw",
+        "tubig"
+      ],
+      "context": false,
+      "level": 2
+    },
+    {
+      "id": "w-sa",
+      "word": "sa",
+      "meaning": "in, on, at",
+      "kind": "Location marker",
+      "phrase": "sa tubig",
+      "translation": "in the water",
+      "alt": "A girl stands knee-deep in clear water.",
+      "focus": "sa",
+      "note": "In this phrase, sa introduces the place where the child is standing.",
+      "extra": [
+        "ang",
+        "bato"
+      ],
+      "context": true,
+      "level": 2
+    },
+    {
+      "id": "w-tubig",
+      "word": "tubig",
+      "meaning": "water",
+      "kind": "Noun",
+      "phrase": "ang tubig",
+      "translation": "the water",
+      "alt": "Water pours into a clear drinking glass.",
+      "focus": "tubig",
+      "note": "Sa tubig means “in the water.”",
+      "extra": [
+        "adlaw",
+        "isda"
+      ],
+      "context": false,
+      "level": 2
+    },
+    {
+      "id": "w-tin-aw",
+      "word": "tin-aw",
+      "meaning": "clear",
+      "kind": "Description",
+      "level": 2,
+      "phrase": "tin-aw nga tubig",
+      "translation": "clear water",
+      "alt": "Smooth, colorful pebbles are visible through a layer of clear water.",
+      "note": "Nga connects a description to a noun. Compare this phrase with the sentence Tin-aw ang tubig.",
+      "extra": [
+        "asul",
+        "ka"
+      ],
+      "context": false,
+      "focus": "tin-aw"
+    },
+    {
+      "id": "w-usa",
+      "word": "usa",
+      "meaning": "one",
+      "kind": "Numeral",
+      "phrase": "usa ka kabhang",
+      "translation": "one shell",
+      "alt": "One coral-pink shell lies on the sand.",
+      "focus": "usa",
+      "note": "Ka goes between usa, “one,” and kabhang, “shell.”",
+      "extra": [
+        "duha",
+        "isda"
+      ],
+      "context": false,
+      "level": 3
+    },
+    {
+      "id": "w-duha",
+      "word": "duha",
+      "meaning": "two",
+      "kind": "Numeral",
+      "phrase": "duha ka kabhang",
+      "translation": "two shells",
+      "alt": "Two pink shells lie next to each other on the sand.",
+      "focus": "duha",
+      "note": "Compare usa ka kabhang and duha ka kabhang. The number changes and the noun stays the same.",
+      "extra": [
+        "usa",
+        "bato"
+      ],
+      "context": false,
+      "level": 3
+    },
+    {
+      "id": "w-ka",
+      "word": "ka",
+      "meaning": "links a number to a noun",
+      "kind": "Numeral linker",
+      "phrase": "duha ka isda",
+      "translation": "two fish",
+      "alt": "Exactly two blue fish swim side by side.",
+      "focus": "ka",
+      "note": "Use ka to link a number with a noun. In other sentences ka can mean “you.”",
+      "extra": [
+        "nga",
+        "bata"
+      ],
+      "context": true,
+      "level": 3
+    },
+    {
+      "id": "w-mga",
+      "word": "mga",
+      "meaning": "marks a plural",
+      "kind": "Plural marker",
+      "phrase": "mga isda",
+      "translation": "fish (more than one)",
+      "alt": "A school of yellow, red and blue fish swims together.",
+      "focus": "mga",
+      "note": "Read mga as “ma-nga,” with the ng sound in “sing.” Here it tells you there is more than one fish.",
+      "extra": [
+        "duha",
+        "bata"
+      ],
+      "context": true,
+      "level": 3
+    },
+    {
+      "id": "w-isda",
+      "word": "isda",
+      "meaning": "fish",
+      "kind": "Noun",
+      "phrase": "usa ka isda",
+      "translation": "one fish",
+      "alt": "One bright blue fish with a forked tail faces left.",
+      "focus": "isda",
+      "note": "Isda stays the same in usa ka isda and duha ka isda. The number changes.",
+      "extra": [
+        "bata",
+        "bato"
+      ],
+      "context": false,
+      "level": 4
+    },
+    {
+      "id": "w-asa",
+      "word": "asa",
+      "meaning": "where",
+      "kind": "Question word",
+      "level": 4,
+      "phrase": "Asa ang isda?",
+      "translation": "Where is the fish?",
+      "alt": "Maya holds out one hand and looks around with a questioning expression.",
+      "note": "Use asa to ask about a place. Replace isda with bato to ask where the rock is.",
+      "extra": [
+        "ug",
+        "kay"
+      ],
+      "context": true,
+      "focus": "asa"
+    },
+    {
+      "id": "w-luyo",
+      "word": "luyo",
+      "meaning": "back, rear",
+      "kind": "Location",
+      "level": 4,
+      "phrase": "sa luyo sa bato",
+      "translation": "behind the rock",
+      "alt": "Only a blue tail is visible behind a large rock.",
+      "note": "Use sa luyo sa for “behind.” The next word names the thing that hides the fish.",
+      "extra": [
+        "ang",
+        "dagat"
+      ],
+      "context": true,
+      "focus": "luyo"
+    },
+    {
+      "id": "w-naghulat",
+      "word": "naghulat",
+      "meaning": "is waiting",
+      "kind": "Action",
+      "level": 4,
+      "phrase": "Naghulat ang bata.",
+      "translation": "The child is waiting.",
+      "alt": "Maya sits on the sand with her arms around her knees, looking out to sea.",
+      "note": "Add nag- to hulat, “wait,” to picture Maya waiting. Try finding nag- in the first part too.",
+      "extra": [
+        "isda",
+        "naglukso"
+      ],
+      "context": false,
+      "focus": "naghulat"
+    },
+    {
+      "id": "w-asul",
+      "word": "asul",
+      "meaning": "blue",
+      "kind": "Color",
+      "level": 5,
+      "phrase": "asul nga kabhang",
+      "translation": "a blue shell",
+      "alt": "A single deep blue seashell lies on the sand.",
+      "note": "Try swapping kabhang, “shell,” for isda. You can still describe its color with asul nga.",
+      "extra": [
+        "ka",
+        "bato"
+      ],
+      "context": false,
+      "focus": "asul"
+    },
+    {
+      "id": "w-nga",
+      "word": "nga",
+      "meaning": "links a description to a noun",
+      "kind": "Linker",
+      "phrase": "asul nga isda",
+      "translation": "a blue fish",
+      "alt": "A vivid blue fish stands out against a cream background.",
+      "focus": "nga",
+      "note": "Nga connects the color asul with the noun isda.",
+      "extra": [
+        "ka",
+        "tubig"
+      ],
+      "context": true,
+      "level": 5
+    },
+    {
+      "id": "w-ug",
+      "word": "ug",
+      "meaning": "and",
+      "kind": "Conjunction",
+      "phrase": "ang isda ug ang bato",
+      "translation": "the fish and the rock",
+      "alt": "A blue fish swims above a round gray rock.",
+      "focus": "ug",
+      "note": "Ug joins the fish and the rock. It can also connect two events.",
+      "extra": [
+        "sa",
+        "ka"
+      ],
+      "context": true,
+      "alternatives": [
+        "ang bato ug ang isda"
+      ],
+      "level": 5
+    },
+    {
+      "id": "w-kay",
+      "word": "kay",
+      "meaning": "because",
+      "kind": "Reason",
+      "level": 5,
+      "phrase": "Mikatawa siya kay nabasa siya.",
+      "translation": "She laughed because she got wet.",
+      "alt": "Maya laughs as she looks at her wet shirt.",
+      "note": "After kay comes the reason. Nabasa siya means “she got wet.”",
+      "extra": [
+        "ug",
+        "misalom"
+      ],
+      "context": true,
+      "focus": "kay"
+    },
+    {
+      "id": "w-ako",
+      "word": "ako",
+      "meaning": "I, me",
+      "kind": "Pronoun",
+      "level": 6,
+      "phrase": "Ako si Maya.",
+      "translation": "I’m Maya.",
+      "alt": "Maya smiles and points her thumb at herself.",
+      "note": "Maya uses ako for herself. When someone else talks about Maya, they can use siya.",
+      "extra": [
+        "siya",
+        "ang"
+      ],
+      "context": true,
+      "focus": "ako"
+    },
+    {
+      "id": "w-ang",
+      "word": "ang",
+      "meaning": "marks the topic",
+      "kind": "Topic marker",
+      "phrase": "ang bata",
+      "translation": "the child",
+      "alt": "A smiling girl wears a yellow shirt and a red flower in her hair.",
+      "focus": "ang",
+      "note": "Ang introduces the person or thing in focus. Compare ang bata for “the child” with si Maya for the same child by name.",
+      "extra": [
+        "sa",
+        "tubig"
+      ],
+      "context": true,
+      "level": 6
+    },
+    {
+      "id": "w-naglukso",
+      "word": "naglukso",
+      "meaning": "is jumping",
+      "kind": "Action",
+      "level": 6,
+      "phrase": "Naglukso si Maya.",
+      "translation": "Maya is jumping.",
+      "alt": "Maya jumps over a little wave with her arms stretched out.",
+      "note": "Find lukso after nag-. You will see the same root in milukso when the fish takes a turn.",
+      "extra": [
+        "naglakaw",
+        "ang"
+      ],
+      "context": false,
+      "focus": "naglukso"
+    },
+    {
+      "id": "w-usab",
+      "word": "usab",
+      "meaning": "again, also",
+      "kind": "Repetition",
+      "level": 6,
+      "phrase": "Milukso na usab ang isda.",
+      "translation": "The fish jumped yet again.",
+      "alt": "A blue fish leaps above the waves in golden light.",
+      "note": "Here na usab tells us about another jump. Pag-usab also means “again.”",
+      "extra": [
+        "naghulat",
+        "bata"
+      ],
+      "context": true,
+      "focus": "usab"
+    },
+    {
+      "id": "w-mikaway",
+      "word": "mikaway",
+      "meaning": "waved",
+      "kind": "Action",
+      "level": 7,
+      "phrase": "Mikaway ang bata.",
+      "translation": "The child waved.",
+      "alt": "A smiling Maya raises one open hand to wave.",
+      "note": "Kaway is the wave of a hand. Compare mikaway with milukso. Which part stays the same?",
+      "extra": [
+        "isda",
+        "misalom"
+      ],
+      "context": false,
+      "focus": "mikaway"
+    },
+    {
+      "id": "w-misalom",
+      "word": "misalom",
+      "meaning": "dove underwater",
+      "kind": "Action",
+      "level": 7,
+      "phrase": "Misalom ang asul nga isda.",
+      "translation": "The blue fish dove underwater.",
+      "alt": "A blue fish dives headfirst under the surface, leaving bubbles.",
+      "note": "Salom is the dive. The fish goes below the surface before it jumps back out.",
+      "extra": [
+        "bata",
+        "ug"
+      ],
+      "context": false,
+      "focus": "misalom"
+    },
+    {
+      "id": "w-andam",
+      "word": "andam",
+      "meaning": "ready",
+      "kind": "Description",
+      "level": 7,
+      "phrase": "Andam na ang bata.",
+      "translation": "The child is ready now.",
+      "alt": "Maya leans forward with her hands on her knees at a line in the sand.",
+      "note": "Andam comes first here, just as asul does in Asul ang isda.",
+      "extra": [
+        "isda",
+        "ka"
+      ],
+      "context": true,
+      "focus": "andam"
+    },
+    {
+      "id": "w-dungan",
+      "word": "dungan",
+      "meaning": "at the same time",
+      "kind": "Timing",
+      "level": 7,
+      "phrase": "Dungan nga milukso ang duha ka isda.",
+      "translation": "The two fish jumped at the same time.",
+      "alt": "Two blue fish leap together above the waves.",
+      "note": "Duha tells you how many fish there are. Dungan tells you the two jumps happened at the same time.",
+      "extra": [
+        "usa",
+        "mga"
+      ],
+      "context": true,
+      "focus": "dungan"
+    },
+    {
+      "id": "w-balas",
+      "word": "balas",
+      "meaning": "sand",
+      "kind": "Noun",
+      "level": 8,
+      "phrase": "mga tunob sa balas",
+      "translation": "footprints in the sand",
+      "alt": "Bare footprints press into the golden sand at the edge of the water.",
+      "note": "Tunob here means “footprint.” Mga tells you that more than one print is visible.",
+      "extra": [
+        "bato",
+        "ang"
+      ],
+      "context": true,
+      "focus": "balas"
+    },
+    {
+      "id": "w-drowing",
+      "word": "drowing",
+      "meaning": "drawing",
+      "kind": "Noun",
+      "level": 8,
+      "phrase": "ang drowing sa isda",
+      "translation": "the drawing of the fish",
+      "alt": "A fish is outlined in wet sand near the foam.",
+      "note": "Drowing names the picture. Add nag- to describe the person drawing it.",
+      "extra": [
+        "bata",
+        "ug"
+      ],
+      "context": true,
+      "focus": "drowing"
+    },
+    {
+      "id": "w-adlaw",
+      "word": "adlaw",
+      "meaning": "sun",
+      "kind": "Noun",
+      "phrase": "ang adlaw",
+      "translation": "the sun",
+      "alt": "The sun shines in a blue sky over a palm leaf.",
+      "focus": "adlaw",
+      "note": "Adlaw can also mean “day.” Here you can see the sun.",
+      "extra": [
+        "bata",
+        "bato"
+      ],
+      "context": false,
+      "level": 8
+    },
+    {
+      "id": "w-mipauli",
+      "word": "mipauli",
+      "meaning": "went home",
+      "kind": "Action",
+      "level": 8,
+      "phrase": "Mipauli si Maya.",
+      "translation": "Maya went home.",
+      "alt": "Maya walks toward a warmly lit wooden house at dusk.",
+      "note": "Pauli gives you the idea of heading home. The last line adds when she went home.",
+      "extra": [
+        "milukso",
+        "ang"
+      ],
+      "context": false,
+      "focus": "mipauli"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "scene-1",
+      "level": 1,
+      "phrase": "Naa si Maya sa baybayon.",
+      "translation": "Maya is at the beach.",
+      "focus": "si Maya",
+      "kind": "Meeting Maya",
+      "alt": "Maya stands between palm trees at the entrance to a sunny beach.",
+      "note": "Si introduces her name. Sa introduces the place, baybayon.",
+      "extra": [
+        "ang",
+        "isda"
+      ],
+      "alternatives": [
+        "Naa sa baybayon si Maya."
+      ]
+    },
+    {
+      "id": "s-01",
+      "level": 1,
+      "phrase": "Naglakaw siya.",
+      "translation": "She’s walking.",
+      "kind": "Walking",
+      "focus": "Naglakaw",
+      "alt": "The girl walks along the sand at an easy pace.",
+      "note": "The first word tells you what she is doing. Siya tells you who is doing it.",
+      "extra": [
+        "nagdagan",
+        "naglukso"
+      ]
+    },
+    {
+      "id": "s-02",
+      "level": 1,
+      "phrase": "Nagdagan siya.",
+      "translation": "She’s running.",
+      "kind": "Running",
+      "focus": "Nagdagan",
+      "alt": "The girl sprints along the water’s edge, kicking up sand.",
+      "note": "Swap naglakaw for nagdagan to change walking to running.",
+      "extra": [
+        "naglakaw",
+        "naglukso"
+      ]
+    },
+    {
+      "id": "scene-4",
+      "level": 1,
+      "phrase": "Mihunong siya sa daplin sa dagat.",
+      "translation": "She stopped at the water’s edge.",
+      "focus": "Mihunong",
+      "kind": "A change of pace",
+      "alt": "A trail of bare footprints ends where Maya stops beside the waves.",
+      "note": "Hunong means “stop.” Sa daplin sa dagat tells you where her footprints end.",
+      "extra": [
+        "naglakaw",
+        "bata"
+      ]
+    },
+    {
+      "id": "s-07",
+      "level": 2,
+      "phrase": "Naglingkod ang bata sa bato.",
+      "translation": "The child is sitting on a rock.",
+      "kind": "Place",
+      "focus": "sa bato",
+      "alt": "The girl sits on a gray boulder by the sea.",
+      "note": "Sa bato tells you where the child is sitting.",
+      "extra": [
+        "isda",
+        "tubig"
+      ],
+      "alternatives": [
+        "Naglingkod sa bato ang bata."
+      ]
+    },
+    {
+      "id": "scene-6",
+      "level": 2,
+      "phrase": "Tin-aw ang tubig.",
+      "translation": "The water is clear.",
+      "focus": "Tin-aw",
+      "kind": "Describing the water",
+      "alt": "A starfish and tiny pebbles show through the clear water.",
+      "note": "Put the description first. You can use this pattern again with asul, “blue.”",
+      "extra": [
+        "bato",
+        "isda"
+      ]
+    },
+    {
+      "id": "scene-7",
+      "level": 2,
+      "phrase": "Naay isda sa tubig!",
+      "translation": "There’s a fish in the water!",
+      "focus": "Naay",
+      "kind": "Spotting something",
+      "alt": "A little blue fish swims among green blades of seagrass.",
+      "note": "Use naay to point out something new. You may also see it written naa’y.",
+      "extra": [
+        "bata",
+        "ang"
+      ]
+    },
+    {
+      "id": "s-09",
+      "level": 2,
+      "phrase": "Nakita sa bata ang asul nga isda.",
+      "translation": "The child saw the blue fish.",
+      "kind": "Description",
+      "focus": "asul nga isda",
+      "alt": "The girl peers over the rock and sees a blue fish in the shallows.",
+      "note": "Here sa bata identifies who saw the fish. Ang asul nga isda identifies what the child saw.",
+      "extra": [
+        "duha",
+        "naglingkod"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "s-04",
+      "level": 3,
+      "phrase": "Asul ang isda.",
+      "translation": "The fish is blue.",
+      "kind": "Describing color",
+      "focus": "Asul",
+      "alt": "A single blue fish is shown in profile.",
+      "note": "Asul comes first here. Compare the sentence with asul nga isda, “a blue fish.”",
+      "extra": [
+        "bata",
+        "duha"
+      ]
+    },
+    {
+      "id": "s-05",
+      "level": 3,
+      "phrase": "Naglangoy ang isda.",
+      "translation": "The fish is swimming.",
+      "kind": "One swimmer",
+      "focus": "ang isda",
+      "alt": "One blue fish swims over orange coral.",
+      "note": "Here ang isda picks out the blue fish. Now watch what happens when a second swimmer joins it.",
+      "extra": [
+        "milukso",
+        "bata"
+      ]
+    },
+    {
+      "id": "s-08",
+      "level": 3,
+      "phrase": "Naglangoy ang duha ka isda sa dagat.",
+      "translation": "The two fish are swimming in the sea.",
+      "kind": "Number",
+      "focus": "duha ka isda",
+      "alt": "A blue fish and a yellow fish swim together in the sea.",
+      "note": "Duha ka isda tells you exactly how many. Look for the yellow fish beside the blue one.",
+      "extra": [
+        "usa",
+        "bato"
+      ],
+      "alternatives": [
+        "Naglangoy sa dagat ang duha ka isda."
+      ]
+    },
+    {
+      "id": "s-06",
+      "level": 3,
+      "phrase": "Naglangoy ang mga isda.",
+      "translation": "The fish are swimming.",
+      "kind": "Several swimmers",
+      "focus": "mga",
+      "alt": "Five blue fish swim together above the coral.",
+      "note": "Compare Naglangoy ang isda with this line. Mga tells you that several fish are swimming.",
+      "extra": [
+        "duha",
+        "ka"
+      ]
+    },
+    {
+      "id": "scene-13",
+      "level": 4,
+      "phrase": "Mipalayo ang mga isda.",
+      "translation": "The fish moved away.",
+      "focus": "Mipalayo",
+      "kind": "Moving away",
+      "alt": "A school of fish recedes into the blue beyond the reef.",
+      "note": "Layo means “far.” Mipalayo tells us that the fish moved farther away.",
+      "extra": [
+        "milukso",
+        "ka"
+      ]
+    },
+    {
+      "id": "scene-14",
+      "level": 4,
+      "phrase": "Asa na ang asul nga isda?",
+      "translation": "Where’s the blue fish now?",
+      "focus": "Asa na",
+      "kind": "Asking where",
+      "alt": "Maya shades her eyes and searches the sea.",
+      "note": "Asa asks “where?” Here na adds “now.” The color tells us which fish Maya wants to find.",
+      "extra": [
+        "duha",
+        "sa"
+      ]
+    },
+    {
+      "id": "scene-15",
+      "level": 4,
+      "phrase": "Nagtago ang isda sa luyo sa bato.",
+      "translation": "The fish is hiding behind the rock.",
+      "focus": "sa luyo sa bato",
+      "kind": "A hiding place",
+      "alt": "One blue fish peeks out from behind a round rock.",
+      "note": "The answer to asa is a place. For a new hiding place, keep sa luyo sa and change the last word.",
+      "extra": [
+        "bata",
+        "tubig"
+      ],
+      "alternatives": [
+        "Nagtago sa luyo sa bato ang isda."
+      ]
+    },
+    {
+      "id": "scene-16",
+      "level": 4,
+      "phrase": "Naghulat si Maya.",
+      "translation": "Maya is waiting.",
+      "focus": "Naghulat",
+      "kind": "Waiting",
+      "alt": "Maya rests her chin on her hand and watches the still water.",
+      "note": "Hulat means “wait.” What do you think Maya is waiting for?",
+      "extra": [
+        "sa",
+        "milukso"
+      ]
+    },
+    {
+      "id": "scene-17",
+      "level": 5,
+      "phrase": "Mitungha pag-usab ang asul nga isda!",
+      "translation": "The blue fish appeared again!",
+      "focus": "pag-usab",
+      "kind": "Reappearing",
+      "alt": "The blue fish pokes its head above the surface in a circle of ripples.",
+      "note": "Pag-usab means “again.” Asul nga isda names the fish Maya was looking for.",
+      "extra": [
+        "mga",
+        "ug"
+      ],
+      "alternatives": [
+        "Mitungha ang asul nga isda pag-usab."
+      ]
+    },
+    {
+      "id": "s-10",
+      "level": 5,
+      "phrase": "Milukso ang isda ug mipakpak ang bata.",
+      "translation": "The fish jumped and the child clapped.",
+      "kind": "Two actions",
+      "focus": "ug",
+      "alt": "A blue fish leaps out of the water and the girl claps.",
+      "note": "Ug joins two actions. The fish jumped and the child clapped.",
+      "extra": [
+        "kay",
+        "mikatawa"
+      ]
+    },
+    {
+      "id": "scene-19",
+      "level": 5,
+      "phrase": "Mibalik ang isda sa tubig.",
+      "translation": "The fish went back into the water.",
+      "focus": "Mibalik",
+      "kind": "Returning",
+      "alt": "A blue tail sticks up in a splash as the fish slips back into the sea.",
+      "note": "Balik means “return.” Follow sa tubig to find out where the fish went.",
+      "extra": [
+        "dagat",
+        "naglakaw"
+      ],
+      "alternatives": [
+        "Mibalik sa tubig ang isda."
+      ]
+    },
+    {
+      "id": "s-11",
+      "level": 5,
+      "phrase": "Mikatawa ang bata kay nabasa siya.",
+      "translation": "The child laughed because she got wet.",
+      "kind": "Cause",
+      "focus": "kay",
+      "alt": "The girl laughs as a spray of water splashes her face.",
+      "note": "Kay introduces the reason the child laughed.",
+      "extra": [
+        "ug",
+        "mipakpak"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "scene-21",
+      "level": 6,
+      "phrase": "“Ako na pud!”",
+      "translation": "“My turn!”",
+      "focus": "Ako",
+      "kind": "Taking a turn",
+      "alt": "Maya eagerly points to herself.",
+      "note": "Maya is speaking now. Ako means “I.” Here na pud gives the sense of “now it’s my turn.”",
+      "extra": [
+        "siya",
+        "ang"
+      ]
+    },
+    {
+      "id": "scene-22",
+      "level": 6,
+      "phrase": "Mibarog si Maya.",
+      "translation": "Maya stood up.",
+      "focus": "Mibarog",
+      "kind": "Getting up",
+      "alt": "Maya stands up beside the rock at the water’s edge.",
+      "note": "The child was sitting on the rock. Barog means “stand.”",
+      "extra": [
+        "naglingkod",
+        "sa"
+      ]
+    },
+    {
+      "id": "s-03",
+      "level": 6,
+      "phrase": "Naglukso siya.",
+      "translation": "She’s jumping.",
+      "kind": "Jumping",
+      "focus": "Naglukso",
+      "alt": "The girl jumps with her arms raised and both feet off the ground.",
+      "note": "Recognize lukso? The fish jumped first. Now we see Maya in the middle of her jump.",
+      "extra": [
+        "naglakaw",
+        "nagdagan"
+      ]
+    },
+    {
+      "id": "scene-24",
+      "level": 6,
+      "phrase": "Milukso pag-usab ang isda.",
+      "translation": "The fish jumped again.",
+      "focus": "Milukso",
+      "kind": "Another jump",
+      "alt": "The blue fish leaps high out of the sea in an arc of sparkling drops.",
+      "note": "Compare naglukso in the last picture with milukso here. This time the fish takes a turn.",
+      "extra": [
+        "bata",
+        "kay"
+      ],
+      "alternatives": [
+        "Milukso ang isda pag-usab."
+      ]
+    },
+    {
+      "id": "scene-25",
+      "level": 7,
+      "phrase": "Mikaway si Maya sa isda.",
+      "translation": "Maya waved to the fish.",
+      "focus": "Mikaway",
+      "kind": "A signal",
+      "alt": "Maya waves to the blue fish in the shallows.",
+      "note": "Si Maya tells us who waved. Sa isda tells us who the wave was for.",
+      "extra": [
+        "ang",
+        "bato"
+      ],
+      "alternatives": [
+        "Mikaway sa isda si Maya."
+      ]
+    },
+    {
+      "id": "scene-26",
+      "level": 7,
+      "phrase": "Misalom ang isda.",
+      "translation": "The fish dove underwater.",
+      "focus": "Misalom",
+      "kind": "Diving",
+      "alt": "The fish dives toward coral with a trail of bubbles behind it.",
+      "note": "Salom means “dive.” The fish goes down just before its next jump.",
+      "extra": [
+        "bata",
+        "mipakpak"
+      ]
+    },
+    {
+      "id": "scene-27",
+      "level": 7,
+      "phrase": "Andam na si Maya.",
+      "translation": "Maya is ready now.",
+      "focus": "Andam na",
+      "kind": "Getting ready",
+      "alt": "Maya bends her knees, ready to spring up from the sand.",
+      "note": "Na adds “now” to the description. Compare Andam si Maya, “Maya is ready.”",
+      "extra": [
+        "ang",
+        "usab"
+      ]
+    },
+    {
+      "id": "scene-28",
+      "level": 7,
+      "phrase": "Dungan silang milukso!",
+      "translation": "They jumped together!",
+      "focus": "Dungan",
+      "kind": "At the same time",
+      "alt": "Maya and the little blue fish leap side by side, both in the air at sunset.",
+      "note": "Sila means “they.” In silang milukso the ending -ng links sila to the action. Who are the two jumpers?",
+      "extra": [
+        "siya",
+        "naghulat"
+      ]
+    },
+    {
+      "id": "scene-29",
+      "level": 8,
+      "phrase": "Nagdrowing si Maya og isda sa balas.",
+      "translation": "Maya is drawing a fish in the sand.",
+      "focus": "og isda",
+      "kind": "Making a picture",
+      "alt": "Maya uses a small stick to draw a fish on the beach.",
+      "note": "Og introduces what Maya is drawing. Sa tells you where she is drawing it.",
+      "extra": [
+        "ka",
+        "tubig"
+      ],
+      "alternatives": [
+        "Nagdrowing og isda si Maya sa balas.",
+        "Nagdrowing og isda sa balas si Maya.",
+        "Nagdrowing si Maya sa balas og isda."
+      ]
+    },
+    {
+      "id": "scene-30",
+      "level": 8,
+      "phrase": "Sa drowing, dungan silang milukso.",
+      "translation": "In the drawing, they jumped together.",
+      "focus": "Sa drowing",
+      "kind": "Remembering the jump",
+      "alt": "A figure with arms in the air and a fish jump side by side in the sand drawing.",
+      "note": "Maya drew more than a fish. Can you find her in the picture? Read the last three words again and picture their jump.",
+      "extra": [
+        "ang",
+        "bato"
+      ],
+      "alternatives": [
+        "Dungan silang milukso sa drowing."
+      ]
+    },
+    {
+      "id": "scene-31",
+      "level": 8,
+      "phrase": "Mikaway si Maya sa iyang bag-ong higala.",
+      "translation": "Maya waved to her new friend.",
+      "focus": "iyang bag-ong higala",
+      "kind": "Saying goodbye",
+      "alt": "Maya waves from the shore as the blue fish leaps against the sunset.",
+      "note": "Who is Maya’s new friend? Iyang means “her” here. The ending -ng links bag-o, “new,” to higala, “friend.”",
+      "extra": [
+        "ang",
+        "mga"
+      ],
+      "alternatives": [
+        "Mikaway sa iyang bag-ong higala si Maya."
+      ]
+    },
+    {
+      "id": "s-12",
+      "level": 8,
+      "phrase": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "translation": "The child went home when the sun set.",
+      "kind": "Time",
+      "focus": "sa dihang",
+      "alt": "At sunset the girl walks along a path to a house with light in the windows.",
+      "note": "Sa dihang tells us when Maya went home. Misalop ang adlaw means “the sun set.”",
+      "extra": [
+        "kay",
+        "naglakaw"
+      ],
+      "alternatives": [
+        "Sa dihang misalop ang adlaw, mipauli ang bata."
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Down to the water",
+      "tip": "Maya reaches the shore. After you meet her by name, follow siya through the next three pictures.",
+      "a": "Naglakaw si Maya.",
+      "enA": "Maya is walking.",
+      "b": "Naglakaw siya.",
+      "enB": "She’s walking."
+    },
+    {
+      "title": "Through clear water",
+      "tip": "Look for sa before a place. In English the little word changes depending on where Maya or the fish is.",
+      "a": "sa bato",
+      "enA": "on the rock",
+      "b": "sa tubig",
+      "enB": "in the water"
+    },
+    {
+      "title": "One fish, two fish",
+      "tip": "Count the swimmers. Put ka after a number. Use mga when you want to say there’s more than one without saying how many.",
+      "a": "duha ka isda",
+      "enA": "two fish",
+      "b": "mga isda",
+      "enB": "fish, more than one"
+    },
+    {
+      "title": "Where did it go?",
+      "tip": "Maya loses sight of the blue fish. Can you find it before she does? Ask where with asa and answer with a place.",
+      "a": "Asa ang isda?",
+      "enA": "Where’s the fish?",
+      "b": "Naa sa luyo sa bato.",
+      "enB": "It’s behind the rock."
+    },
+    {
+      "title": "A surprise for Maya",
+      "tip": "The fish makes a splash. Use ug to connect two things that happen. Use kay to tell us why Maya laughs.",
+      "a": "Milukso ang isda ug mipakpak si Maya.",
+      "enA": "The fish jumped and Maya clapped.",
+      "b": "Mikatawa si Maya kay nabasa siya.",
+      "enB": "Maya laughed because she got wet."
+    },
+    {
+      "title": "My turn!",
+      "tip": "Maya copies the fish. Find lukso in both lines. One picture catches a jump in progress. The other tells what happened.",
+      "a": "Naglukso ang bata.",
+      "enA": "The child is jumping.",
+      "b": "Milukso ang bata.",
+      "enB": "The child jumped."
+    },
+    {
+      "title": "Ready, set…",
+      "tip": "Watch the timing. Usab tells you a jump happens again. Dungan tells you two jumps happen at the same time.",
+      "a": "Milukso pag-usab ang isda.",
+      "enA": "The fish jumped again.",
+      "b": "Dungan silang milukso.",
+      "enB": "They jumped together."
+    },
+    {
+      "title": "A picture in the sand",
+      "tip": "Look at Maya’s drawing. Who is beside the fish? Then find sa dihang to learn when she went home.",
+      "a": "Mipauli si Maya.",
+      "enA": "Maya went home.",
+      "b": "Mipauli si Maya sa dihang misalop ang adlaw.",
+      "enB": "Maya went home when the sun set."
+    }
+  ]
+}

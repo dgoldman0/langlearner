@@ -1,0 +1,16 @@
+id	cebuano	rank	per_million	meaning_here	role	example	english	image	alt
+w-sa	sa	1	115296.225	marks a place	Location marker	sa tubig	in the water	images/w-sa.png	A girl stands knee-deep in clear water.
+w-ug	ug	2	61324.004	and	Conjunction	ang isda ug ang bato	the fish and the rock	images/w-ug.png	A blue fish swims above a round gray rock.
+w-ang	ang	3	49780.148	marks the topic	Topic marker	ang bata	the child	images/w-ang.png	A smiling girl wears a yellow shirt and a red flower in her hair.
+w-nga	nga	4	49223.166	links a description to a noun	Linker	asul nga isda	a blue fish	images/w-nga.png	A vivid blue fish stands out against a cream background.
+w-mga	mga	5	39281.939	marks a plural	Plural marker	mga isda	fish (more than one)	images/w-mga.png	A school of yellow, red and blue fish swims together.
+w-ka	ka	6	14984.429	links a number to a noun	Numeral linker	duha ka isda	two fish	images/w-ka.png	Exactly two blue fish swim side by side.
+w-siya	siya	10	10610.175	she or he	Pronoun	Siya ang nagdagan.	She’s the one running.	images/w-siya.png	A hand points to the girl as she runs on the sand.
+w-usa	usa	11	8576.763	one	Numeral	usa ka kinhason	one seashell	images/w-usa.png	One coral-pink shell lies on the sand.
+w-adlaw	adlaw	64	2452.808	sun	Noun	ang adlaw	the sun	images/w-adlaw.png	The sun shines in a blue sky over a palm leaf.
+w-duha	duha	137	782.811	two	Numeral	duha ka kinhason	two seashells	images/w-duha.png	Two pink shells lie next to each other on the sand.
+w-tubig	tubig	155	648.072	water	Noun	ang tubig	the water	images/w-tubig.png	Water pours into a clear drinking glass.
+w-bato	bato	174	555.084	rock	Noun	ang bato	the rock	images/w-bato.png	A single rounded gray rock rests on the sand.
+w-dagat	dagat	220	422.243	sea	Noun	ang dagat	the sea	images/w-dagat.png	Gentle waves roll toward a beach with an island in the distance.
+w-bata	bata	246	381.442	child	Noun	ang bata	the child	images/w-bata.png	A smiling child in red shorts stands barefoot on the beach.
+w-isda	isda	865	88.244	fish	Noun	usa ka isda	one fish	images/w-isda.png	One bright blue fish with a forked tail faces left.

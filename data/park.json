@@ -1,0 +1,1514 @@
+{
+  "id": "ceb-park-story-3",
+  "target": "Cebuano",
+  "language": "ceb",
+  "base": "English",
+  "baseLanguage": "en",
+  "title": "Sa parke",
+  "titleTranslation": "At the park",
+  "ordinal": 2,
+  "cover": "park",
+  "levels": [
+    "Friends at the gate",
+    "What’s in the trees?",
+    "A little visitor",
+    "Whose ball is it?",
+    "The chase",
+    "Where did it go?",
+    "A sudden shower",
+    "One more song"
+  ],
+  "cast": [
+    {
+      "name": "Maya",
+      "portrait": "p-04",
+      "pronoun": "She",
+      "bio": "Maya loves chasing butterflies. At the beach, she tried to keep up with a jumping fish."
+    },
+    {
+      "name": "Lito",
+      "portrait": "p-08",
+      "pronoun": "He",
+      "bio": "Lito spots every puddle on the path. He likes to see how high he can jump."
+    },
+    {
+      "name": "Nica",
+      "portrait": "p-12",
+      "pronoun": "She",
+      "bio": "Nica brings her radio to the park. She makes up a new ribbon dance for every song."
+    }
+  ],
+  "words": [
+    {
+      "id": "pw-01",
+      "word": "parke",
+      "meaning": "park",
+      "kind": "Place",
+      "level": 1,
+      "phrase": "sa parke",
+      "translation": "in the park",
+      "focus": "parke",
+      "note": "Sa introduces a place. Compare sa dagat, “in the sea.”",
+      "extra": [
+        "ang",
+        "dagat"
+      ],
+      "alt": "A sunny park with a gazebo, trees and paths.",
+      "context": false
+    },
+    {
+      "id": "pw-02",
+      "word": "agianan",
+      "meaning": "path",
+      "kind": "Place",
+      "level": 1,
+      "phrase": "ang agianan",
+      "translation": "the path",
+      "focus": "agianan",
+      "note": "Compare ang agianan, “the path,” with sa agianan, “along the path.”",
+      "extra": [
+        "sa",
+        "kahoy"
+      ],
+      "alt": "A brick path winds between flower beds.",
+      "context": false
+    },
+    {
+      "id": "v-nagdagan",
+      "image": "p-01",
+      "actor": "Maya",
+      "word": "nagdagan",
+      "meaning": "is running",
+      "kind": "In progress",
+      "phrase": "Nagdagan siya sa parke.",
+      "translation": "She’s running in the park.",
+      "alt": "Maya runs along a path in the sunny park.",
+      "focus": "nag",
+      "note": "The action is underway. It can also be underway at a moment in the past.",
+      "parts": [
+        "nag-",
+        "dagan"
+      ],
+      "extra": [
+        "mi-",
+        "lukso"
+      ],
+      "context": false,
+      "level": 1
+    },
+    {
+      "id": "pw-03",
+      "word": "higala",
+      "meaning": "friend",
+      "kind": "Person",
+      "level": 1,
+      "phrase": "duha ka higala",
+      "translation": "two friends",
+      "focus": "higala",
+      "note": "Use duha ka when you can count exactly two. Use mga higala for friends in general.",
+      "extra": [
+        "mga",
+        "bata"
+      ],
+      "alt": "Maya and Nica smile with their arms around each other.",
+      "context": true
+    },
+    {
+      "id": "pw-04",
+      "word": "sila",
+      "meaning": "they",
+      "kind": "Pronoun",
+      "level": 1,
+      "phrase": "Naglakaw sila.",
+      "translation": "They’re walking.",
+      "focus": "sila",
+      "note": "One person can be siya. A whole group can be sila, with the same verb naglakaw.",
+      "extra": [
+        "siya",
+        "midagan"
+      ],
+      "alt": "All three friends walk along the path together.",
+      "context": true
+    },
+    {
+      "id": "v-naglukso",
+      "image": "p-02",
+      "actor": "Lito",
+      "word": "naglukso",
+      "meaning": "is jumping",
+      "kind": "In progress",
+      "phrase": "Naglukso siya sa parke.",
+      "translation": "He’s jumping in the park.",
+      "alt": "Lito jumps over a puddle with both arms in the air in the sunny park.",
+      "focus": "nag",
+      "note": "The action is underway. It can also be underway at a moment in the past.",
+      "parts": [
+        "nag-",
+        "lukso"
+      ],
+      "extra": [
+        "mi-",
+        "sayaw"
+      ],
+      "context": false,
+      "level": 1
+    },
+    {
+      "id": "pw-05",
+      "word": "kahoy",
+      "meaning": "tree",
+      "kind": "Noun",
+      "level": 2,
+      "phrase": "usa ka kahoy",
+      "translation": "one tree",
+      "focus": "kahoy",
+      "note": "Kahoy can also mean wood. Usa ka singles out one tree in this picture.",
+      "extra": [
+        "duha",
+        "bulak"
+      ],
+      "alt": "A single broad tree casts shade on the grass.",
+      "context": false
+    },
+    {
+      "id": "pw-06",
+      "word": "langgam",
+      "meaning": "bird",
+      "kind": "Noun",
+      "level": 2,
+      "phrase": "duha ka langgam",
+      "translation": "two birds",
+      "focus": "langgam",
+      "note": "The number changes, but langgam keeps its shape. Compare usa ka langgam.",
+      "extra": [
+        "tulo",
+        "mga"
+      ],
+      "alt": "Two blue birds perch side by side on a branch.",
+      "context": false
+    },
+    {
+      "id": "v-nagsayaw",
+      "image": "p-03",
+      "actor": "Nica",
+      "word": "nagsayaw",
+      "meaning": "is dancing",
+      "kind": "In progress",
+      "phrase": "Nagsayaw siya sa parke.",
+      "translation": "She’s dancing in the park.",
+      "alt": "Nica dances with an orange ribbon beside a radio in the sunny park.",
+      "focus": "nag",
+      "note": "The action is underway. It can also be underway at a moment in the past.",
+      "parts": [
+        "nag-",
+        "sayaw"
+      ],
+      "extra": [
+        "mi-",
+        "kanta"
+      ],
+      "context": false,
+      "level": 2
+    },
+    {
+      "id": "pw-07",
+      "word": "bulak",
+      "meaning": "flower",
+      "kind": "Noun",
+      "level": 2,
+      "phrase": "ang pula nga bulak",
+      "translation": "the red flower",
+      "focus": "bulak",
+      "note": "Nga links the color to bulak. Pula ang bulak is a complete sentence meaning “The flower is red.”",
+      "extra": [
+        "sa",
+        "puti"
+      ],
+      "alt": "A red hibiscus in bloom.",
+      "context": false
+    },
+    {
+      "id": "pw-08",
+      "word": "tulo",
+      "meaning": "three",
+      "kind": "Number",
+      "level": 2,
+      "phrase": "Tulo sila.",
+      "translation": "There are three of them.",
+      "focus": "tulo",
+      "note": "Count the butterflies. Tulo gives the number and sila refers to the group.",
+      "extra": [
+        "duha",
+        "siya"
+      ],
+      "alt": "Three yellow butterflies flutter over a shrub.",
+      "context": true
+    },
+    {
+      "id": "v-nagkanta",
+      "image": "p-04",
+      "actor": "Maya",
+      "word": "nagkanta",
+      "meaning": "is singing",
+      "kind": "In progress",
+      "phrase": "Nagkanta ang bata.",
+      "translation": "The child is singing.",
+      "alt": "Maya sings into a microphone in the sunny park.",
+      "focus": "nag",
+      "note": "The action is underway. It can also be underway at a moment in the past.",
+      "parts": [
+        "nag-",
+        "kanta"
+      ],
+      "extra": [
+        "mi-",
+        "dagan"
+      ],
+      "context": false,
+      "level": 2
+    },
+    {
+      "id": "pw-09",
+      "word": "iro",
+      "meaning": "dog",
+      "kind": "Noun",
+      "level": 3,
+      "phrase": "ang iro",
+      "translation": "the dog",
+      "focus": "iro",
+      "note": "Replace iro with bata to change “the dog” to “the child.”",
+      "extra": [
+        "sa",
+        "bata"
+      ],
+      "alt": "A small white dog with brown ears and a red collar sits on the path.",
+      "context": false
+    },
+    {
+      "id": "pw-10",
+      "word": "gamay",
+      "meaning": "small",
+      "kind": "Description",
+      "level": 3,
+      "phrase": "Gamay ang langgam.",
+      "translation": "The bird is small.",
+      "focus": "gamay",
+      "note": "The chick fits in one hand. Compare gamay nga langgam, “a small bird.”",
+      "extra": [
+        "iro",
+        "nga"
+      ],
+      "alt": "A tiny yellow chick fits in the palm of a hand.",
+      "context": true
+    },
+    {
+      "id": "v-midagan",
+      "image": "p-05",
+      "actor": "Lito",
+      "word": "midagan",
+      "meaning": "ran",
+      "kind": "Past event",
+      "phrase": "Midagan siya sa agianan.",
+      "translation": "He ran along the path.",
+      "alt": "Lito runs along a path beneath the flowering tree.",
+      "focus": "mi",
+      "note": "Look back at what happened. You can tell the whole event in one verb.",
+      "parts": [
+        "mi-",
+        "dagan"
+      ],
+      "extra": [
+        "nag-",
+        "sayaw"
+      ],
+      "context": false,
+      "level": 3
+    },
+    {
+      "id": "pw-11",
+      "word": "sapatos",
+      "meaning": "shoes",
+      "kind": "Noun",
+      "level": 3,
+      "phrase": "ang mga sapatos",
+      "translation": "the shoes",
+      "focus": "sapatos",
+      "note": "Mga tells us there is more than one shoe.",
+      "extra": [
+        "sa",
+        "bata"
+      ],
+      "alt": "A pair of white sneakers with red laces.",
+      "context": false
+    },
+    {
+      "id": "pw-12",
+      "word": "puti",
+      "meaning": "white",
+      "kind": "Color",
+      "level": 3,
+      "phrase": "Puti ang bulak.",
+      "translation": "The flower is white.",
+      "focus": "puti",
+      "note": "Compare puti nga bulak, “a white flower.” Ang introduces the flower you’re describing in a sentence.",
+      "extra": [
+        "pula",
+        "nga"
+      ],
+      "alt": "A white hibiscus stands out against green leaves.",
+      "context": true
+    },
+    {
+      "id": "v-milukso",
+      "image": "p-06",
+      "actor": "Nica",
+      "word": "milukso",
+      "meaning": "jumped",
+      "kind": "Past event",
+      "phrase": "Milukso siya.",
+      "translation": "She jumped.",
+      "alt": "Nica jumps over a puddle with both arms in the air beneath the flowering tree.",
+      "focus": "mi",
+      "note": "Look back at what happened. You can tell the whole event in one verb.",
+      "parts": [
+        "mi-",
+        "lukso"
+      ],
+      "extra": [
+        "nag-",
+        "kanta"
+      ],
+      "context": false,
+      "level": 3
+    },
+    {
+      "id": "pw-13",
+      "word": "bola",
+      "meaning": "ball",
+      "kind": "Noun",
+      "level": 4,
+      "phrase": "ang pula nga bola",
+      "translation": "the red ball",
+      "focus": "bola",
+      "note": "Pula nga tells you which ball. Compare Pula ang bola, “The ball is red.”",
+      "extra": [
+        "sa",
+        "puti"
+      ],
+      "alt": "A bright red ball rests on the lawn.",
+      "context": false
+    },
+    {
+      "id": "pw-14",
+      "word": "pula",
+      "meaning": "red",
+      "kind": "Color",
+      "level": 4,
+      "phrase": "pula nga langgam",
+      "translation": "a red bird",
+      "focus": "pula",
+      "note": "Change langgam to bulak and you have “a red flower.”",
+      "extra": [
+        "ka",
+        "puti"
+      ],
+      "alt": "A bright red bird perches on a branch.",
+      "context": true,
+      "image": "lesson2-redbird"
+    },
+    {
+      "id": "v-mikanta",
+      "image": "p-08",
+      "actor": "Lito",
+      "word": "mikanta",
+      "meaning": "sang",
+      "kind": "Past event",
+      "phrase": "Mikanta siya.",
+      "translation": "He sang.",
+      "alt": "Lito sings into a microphone beneath the flowering tree.",
+      "focus": "mi",
+      "note": "Look back at what happened. You can tell the whole event in one verb.",
+      "parts": [
+        "mi-",
+        "kanta"
+      ],
+      "extra": [
+        "nag-",
+        "lukso"
+      ],
+      "context": false,
+      "level": 4
+    },
+    {
+      "id": "pw-15",
+      "word": "kinsa",
+      "meaning": "who",
+      "kind": "Question",
+      "level": 4,
+      "phrase": "Kinsa ang nagkanta?",
+      "translation": "Who’s singing?",
+      "focus": "kinsa",
+      "note": "Kinsa asks for a person. In this picture the singer is Lito.",
+      "extra": [
+        "asa",
+        "nagsayaw"
+      ],
+      "alt": "Maya points to Lito as he sings into a microphone.",
+      "context": true
+    },
+    {
+      "id": "pw-16",
+      "word": "nagdula",
+      "meaning": "is playing",
+      "kind": "Action",
+      "level": 4,
+      "phrase": "Nagdula ang mga bata.",
+      "translation": "The children are playing.",
+      "focus": "nagdula",
+      "note": "The root dula means “play.” Add nag- to show the game in progress.",
+      "extra": [
+        "sa",
+        "naglakaw"
+      ],
+      "alt": "Nica plays hopscotch while Maya claps.",
+      "context": true
+    },
+    {
+      "id": "v-misayaw",
+      "image": "p-07",
+      "actor": "Maya",
+      "word": "misayaw",
+      "meaning": "danced",
+      "kind": "Past event",
+      "phrase": "Misayaw siya.",
+      "translation": "She danced.",
+      "alt": "Maya dances with an orange ribbon beside a radio beneath the flowering tree.",
+      "focus": "mi",
+      "note": "Look back at what happened. You can tell the whole event in one verb.",
+      "parts": [
+        "mi-",
+        "sayaw"
+      ],
+      "extra": [
+        "nag-",
+        "dagan"
+      ],
+      "context": false,
+      "level": 4
+    },
+    {
+      "id": "pw-17",
+      "word": "dagan",
+      "meaning": "run",
+      "kind": "Action root",
+      "level": 5,
+      "phrase": "Midagan ang bata.",
+      "translation": "The child ran.",
+      "focus": "dagan",
+      "note": "Dagan means “run.” Compare midagan, “ran,” with nagdagan, “is running.”",
+      "extra": [
+        "nagdagan",
+        "iro"
+      ],
+      "alt": "Lito runs down a sunlit path.",
+      "context": true
+    },
+    {
+      "id": "pw-18",
+      "word": "lukso",
+      "meaning": "jump",
+      "kind": "Action root",
+      "level": 5,
+      "phrase": "Milukso ang iro.",
+      "translation": "The dog jumped.",
+      "focus": "lukso",
+      "note": "At the beach the fish jumped. Keep milukso and change ang isda to ang iro.",
+      "extra": [
+        "naglakaw",
+        "bata"
+      ],
+      "alt": "The dog jumps over a shallow puddle.",
+      "context": true
+    },
+    {
+      "id": "v-mosayaw",
+      "image": "p-15",
+      "actor": "Nica",
+      "word": "mosayaw",
+      "meaning": "will dance",
+      "kind": "Future event",
+      "phrase": "Mosayaw siya.",
+      "translation": "She’ll dance.",
+      "alt": "Nica dances with an orange ribbon beside a radio at sunset.",
+      "focus": "mo",
+      "note": "Say what someone will do next, taking the action as a whole.",
+      "parts": [
+        "mo-",
+        "sayaw"
+      ],
+      "extra": [
+        "mag-",
+        "kanta"
+      ],
+      "context": false,
+      "level": 5
+    },
+    {
+      "id": "pw-19",
+      "word": "nagligid",
+      "meaning": "is rolling",
+      "kind": "Action",
+      "level": 5,
+      "phrase": "Nagligid ang bola.",
+      "translation": "The ball is rolling.",
+      "focus": "nagligid",
+      "note": "Ligid is the root. Nagligid shows the roll in progress.",
+      "extra": [
+        "nagdagan",
+        "iro"
+      ],
+      "alt": "A red ball rolls down a grassy slope.",
+      "context": true
+    },
+    {
+      "id": "pw-20",
+      "word": "migukod",
+      "meaning": "chased",
+      "kind": "Action",
+      "level": 5,
+      "phrase": "Migukod ang iro sa bola.",
+      "translation": "The dog chased the ball.",
+      "focus": "migukod",
+      "note": "The root gukod means “chase.” Ang iro names the one chasing and sa bola tells you what it chased.",
+      "extra": [
+        "bata",
+        "kay"
+      ],
+      "alt": "A little dog runs after a rolling red ball on the grass.",
+      "context": true,
+      "image": "lesson2-chase",
+      "alternatives": [
+        "Migukod sa bola ang iro."
+      ]
+    },
+    {
+      "id": "v-mokanta",
+      "image": "p-16",
+      "actor": "Lito",
+      "word": "mokanta",
+      "meaning": "will sing",
+      "kind": "Future event",
+      "phrase": "Mokanta siya.",
+      "translation": "He’ll sing.",
+      "alt": "Lito sings into a microphone at sunset.",
+      "focus": "mo",
+      "note": "Say what someone will do next, taking the action as a whole.",
+      "parts": [
+        "mo-",
+        "kanta"
+      ],
+      "extra": [
+        "mag-",
+        "dagan"
+      ],
+      "context": false,
+      "level": 5
+    },
+    {
+      "id": "pw-21",
+      "word": "asa",
+      "meaning": "where",
+      "kind": "Question",
+      "level": 6,
+      "phrase": "Asa ang mga bata?",
+      "translation": "Where are the children?",
+      "focus": "asa",
+      "note": "Asa asks for a place. Replace ang mga bata with ang bola to ask about the ball.",
+      "extra": [
+        "kinsa",
+        "sa"
+      ],
+      "alt": "Maya looks around with her palms turned up.",
+      "context": true
+    },
+    {
+      "id": "pw-22",
+      "word": "bangko",
+      "meaning": "bench",
+      "kind": "Noun",
+      "level": 6,
+      "phrase": "sa bangko",
+      "translation": "on the bench",
+      "focus": "bangko",
+      "note": "In the park, bangko is a seat. Compare sa ilalom sa bangko, “under the bench.”",
+      "extra": [
+        "ang",
+        "kahoy"
+      ],
+      "alt": "An empty wooden park bench with dark green legs.",
+      "context": false
+    },
+    {
+      "id": "v-magdagan",
+      "image": "p-09",
+      "actor": "Nica",
+      "word": "magdagan",
+      "meaning": "will be running",
+      "kind": "Future activity",
+      "phrase": "Magdagan siya sa parke.",
+      "translation": "She’ll be running in the park.",
+      "alt": "Nica runs along a path by the gazebo.",
+      "focus": "mag",
+      "note": "Picture spending time on an activity that lies ahead.",
+      "parts": [
+        "mag-",
+        "dagan"
+      ],
+      "extra": [
+        "mo-",
+        "kanta"
+      ],
+      "context": false,
+      "level": 6
+    },
+    {
+      "id": "pw-23",
+      "word": "ilalom",
+      "meaning": "under",
+      "kind": "Position",
+      "level": 6,
+      "phrase": "sa ilalom sa kahoy",
+      "translation": "under the tree",
+      "focus": "ilalom",
+      "note": "Keep sa on both sides of ilalom. Change the last word to move from under a tree to under a bench.",
+      "extra": [
+        "luyo",
+        "bangko"
+      ],
+      "alt": "Nica reads in the shade under a tree.",
+      "context": true
+    },
+    {
+      "id": "pw-24",
+      "word": "luyo",
+      "meaning": "behind",
+      "kind": "Position",
+      "level": 6,
+      "phrase": "sa luyo sa bangko",
+      "translation": "behind the bench",
+      "focus": "luyo",
+      "note": "Sa luyo sa tells you to look behind something. Compare sa ilalom sa, “under.”",
+      "extra": [
+        "ilalom",
+        "kahoy"
+      ],
+      "alt": "The puppy peeks over the back of a bench.",
+      "context": true
+    },
+    {
+      "id": "v-maglukso",
+      "image": "p-10",
+      "actor": "Maya",
+      "word": "maglukso",
+      "meaning": "will be jumping",
+      "kind": "Future activity",
+      "phrase": "Maglukso siya sa parke.",
+      "translation": "She’ll be jumping in the park.",
+      "alt": "Maya jumps over a puddle with both arms in the air by the gazebo.",
+      "focus": "mag",
+      "note": "Picture spending time on an activity that lies ahead.",
+      "parts": [
+        "mag-",
+        "lukso"
+      ],
+      "extra": [
+        "mo-",
+        "dagan"
+      ],
+      "context": false,
+      "level": 6
+    },
+    {
+      "id": "pw-25",
+      "word": "ulan",
+      "meaning": "rain",
+      "kind": "Noun",
+      "level": 7,
+      "phrase": "ang ulan",
+      "translation": "the rain",
+      "focus": "ulan",
+      "note": "Ulan names the rain. The rain in the picture is falling over the park.",
+      "extra": [
+        "sa",
+        "dagat"
+      ],
+      "alt": "Rain falls heavily over the park.",
+      "context": false
+    },
+    {
+      "id": "pw-26",
+      "word": "payong",
+      "meaning": "umbrella",
+      "kind": "Noun",
+      "level": 7,
+      "phrase": "ang payong",
+      "translation": "the umbrella",
+      "focus": "payong",
+      "note": "Add sa parke to place the umbrella in the park.",
+      "extra": [
+        "sa",
+        "bola"
+      ],
+      "alt": "An open yellow umbrella rests on a path.",
+      "context": false
+    },
+    {
+      "id": "v-modagan",
+      "image": "p-13",
+      "actor": "Maya",
+      "word": "modagan",
+      "meaning": "will run",
+      "kind": "Future event",
+      "phrase": "Modagan siya.",
+      "translation": "She’ll run.",
+      "alt": "Maya runs along a path at sunset.",
+      "focus": "mo",
+      "note": "Say what someone will do next, taking the action as a whole.",
+      "parts": [
+        "mo-",
+        "dagan"
+      ],
+      "extra": [
+        "mag-",
+        "lukso"
+      ],
+      "context": false,
+      "level": 7
+    },
+    {
+      "id": "pw-27",
+      "word": "basa",
+      "meaning": "wet",
+      "kind": "Description",
+      "level": 7,
+      "phrase": "Basa ang iro.",
+      "translation": "The dog is wet.",
+      "focus": "basa",
+      "note": "Basa describes the dog. Compare Basa ang bata, “The child is wet.”",
+      "extra": [
+        "puti",
+        "mga"
+      ],
+      "alt": "A drenched puppy shakes water from its coat.",
+      "context": true
+    },
+    {
+      "id": "pw-28",
+      "word": "kay",
+      "meaning": "because",
+      "kind": "Connector",
+      "level": 7,
+      "phrase": "Midagan siya kay basa siya.",
+      "translation": "He ran because he was wet.",
+      "focus": "kay",
+      "note": "The words after kay give the reason. Basa siya means “He is wet.”",
+      "extra": [
+        "ug",
+        "mikanta"
+      ],
+      "alt": "Lito runs in the rain, shielding his head with his hands.",
+      "context": true
+    },
+    {
+      "id": "v-molukso",
+      "image": "p-14",
+      "actor": "Lito",
+      "word": "molukso",
+      "meaning": "will jump",
+      "kind": "Future event",
+      "phrase": "Molukso siya.",
+      "translation": "He’ll jump.",
+      "alt": "Lito jumps over a puddle with both arms in the air at sunset.",
+      "focus": "mo",
+      "note": "Say what someone will do next, taking the action as a whole.",
+      "parts": [
+        "mo-",
+        "lukso"
+      ],
+      "extra": [
+        "mag-",
+        "sayaw"
+      ],
+      "context": false,
+      "level": 7
+    },
+    {
+      "id": "pw-29",
+      "word": "kanta",
+      "meaning": "sing",
+      "kind": "Action root",
+      "level": 8,
+      "phrase": "Nagkanta siya sa bangko.",
+      "translation": "She’s singing on the bench.",
+      "focus": "kanta",
+      "note": "Kanta is the root. The ending sa bangko tells us where Maya is singing.",
+      "extra": [
+        "misayaw",
+        "sila"
+      ],
+      "alt": "Maya sings from a bench.",
+      "context": true
+    },
+    {
+      "id": "pw-30",
+      "word": "sayaw",
+      "meaning": "dance",
+      "kind": "Action root",
+      "level": 8,
+      "phrase": "Nagsayaw ang bata.",
+      "translation": "The child is dancing.",
+      "focus": "sayaw",
+      "note": "Sayaw names the action. Compare nagsayaw, “is dancing,” with misayaw, “danced.”",
+      "extra": [
+        "mikanta",
+        "sa"
+      ],
+      "alt": "Nica dances with a long ribbon inside the gazebo.",
+      "context": true
+    },
+    {
+      "id": "v-magsayaw",
+      "image": "p-11",
+      "actor": "Lito",
+      "word": "magsayaw",
+      "meaning": "will be dancing",
+      "kind": "Future activity",
+      "phrase": "Magsayaw siya sa parke.",
+      "translation": "He’ll be dancing in the park.",
+      "alt": "Lito dances with an orange ribbon beside a radio by the gazebo.",
+      "focus": "mag",
+      "note": "Picture spending time on an activity that lies ahead.",
+      "parts": [
+        "mag-",
+        "sayaw"
+      ],
+      "extra": [
+        "mo-",
+        "lukso"
+      ],
+      "context": false,
+      "level": 8
+    },
+    {
+      "id": "pw-31",
+      "word": "mipauli",
+      "meaning": "went home",
+      "kind": "Action",
+      "level": 8,
+      "phrase": "Mipauli ang duha ka higala.",
+      "translation": "The two friends went home.",
+      "focus": "mipauli",
+      "note": "Mi- plus pauli gives mipauli. Here the two friends are Maya and Lito.",
+      "extra": [
+        "tulo",
+        "mibalik"
+      ],
+      "alt": "Maya and Lito walk toward a house at sunset.",
+      "context": true
+    },
+    {
+      "id": "pw-32",
+      "word": "mibalik",
+      "meaning": "came back",
+      "kind": "Action",
+      "level": 8,
+      "phrase": "Mibalik ang iro.",
+      "translation": "The dog came back.",
+      "focus": "mibalik",
+      "note": "Balik means “return.” The prefix mi- tells us the return happened.",
+      "extra": [
+        "midagan",
+        "bata"
+      ],
+      "alt": "The puppy comes running back to a pair of welcoming hands.",
+      "context": true
+    },
+    {
+      "id": "v-magkanta",
+      "image": "p-12",
+      "actor": "Nica",
+      "word": "magkanta",
+      "meaning": "will be singing",
+      "kind": "Future activity",
+      "phrase": "Magkanta siya sa parke.",
+      "translation": "She’ll be singing in the park.",
+      "alt": "Nica sings into a microphone by the gazebo.",
+      "focus": "mag",
+      "note": "Picture spending time on an activity that lies ahead.",
+      "parts": [
+        "mag-",
+        "kanta"
+      ],
+      "extra": [
+        "mo-",
+        "sayaw"
+      ],
+      "context": false,
+      "level": 8
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ps-01",
+      "level": 1,
+      "phrase": "Naa si Maya sa parke.",
+      "translation": "Maya is at the park.",
+      "focus": "Naa",
+      "kind": "Location",
+      "note": "Naa tells us where to find someone. Si goes with Maya’s name, and sa introduces the place.",
+      "extra": [
+        "ang",
+        "nica"
+      ],
+      "alt": "Maya waves from the flower-covered park entrance.",
+      "alternatives": [
+        "Naa sa parke si Maya."
+      ]
+    },
+    {
+      "id": "ps-02",
+      "level": 1,
+      "phrase": "Naglakaw si Lito sa agianan.",
+      "translation": "Lito is walking along the path.",
+      "focus": "Nag",
+      "kind": "Action",
+      "note": "Si Lito names the walker. Sa agianan adds the place, “along the path.”",
+      "extra": [
+        "nagdagan",
+        "maya"
+      ],
+      "alt": "Lito strolls along a brick path.",
+      "alternatives": [
+        "Sa agianan naglakaw si Lito."
+      ]
+    },
+    {
+      "id": "ps-03",
+      "level": 1,
+      "phrase": "Nagdagan si Nica.",
+      "translation": "Nica is running.",
+      "focus": "Nag",
+      "kind": "Action",
+      "note": "The first word describes running. Compare Nagdagan siya, “She’s running.”",
+      "extra": [
+        "midagan",
+        "lito"
+      ],
+      "alt": "Nica races across the lawn."
+    },
+    {
+      "id": "ps-04",
+      "level": 1,
+      "phrase": "Mga higala sila.",
+      "translation": "They’re friends.",
+      "focus": "sila",
+      "kind": "Group",
+      "note": "Mga higala names the group. Sila stands for Maya, Lito and Nica together.",
+      "extra": [
+        "siya",
+        "ka"
+      ],
+      "alt": "Maya, Nica and Lito smile with their arms around one another."
+    },
+    {
+      "id": "ps-05",
+      "level": 2,
+      "phrase": "Naa sa kahoy ang duha ka langgam.",
+      "translation": "The two birds are in the tree.",
+      "focus": "duha ka",
+      "kind": "Counting",
+      "note": "You counted fish with duha ka isda. Keep duha ka and put langgam in place of isda.",
+      "extra": [
+        "tulo",
+        "mga"
+      ],
+      "alt": "Two blue birds sit on a tree branch.",
+      "alternatives": [
+        "Naa ang duha ka langgam sa kahoy."
+      ]
+    },
+    {
+      "id": "ps-06",
+      "level": 2,
+      "phrase": "Naglupad ang mga langgam.",
+      "translation": "The birds are flying.",
+      "focus": "mga",
+      "kind": "Plural",
+      "note": "The number is no longer important. Mga tells us there is more than one. Lupad means fly.",
+      "extra": [
+        "ka",
+        "milupad"
+      ],
+      "alt": "Two blue birds take flight above the trees."
+    },
+    {
+      "id": "ps-07",
+      "level": 2,
+      "phrase": "Naay tulo ka pula nga bulak.",
+      "translation": "There are three red flowers.",
+      "focus": "Naay",
+      "kind": "Introducing things",
+      "note": "Naay introduces something new. Read the rest in two groups, tulo ka for the count and pula nga bulak for the description.",
+      "extra": [
+        "duha",
+        "puti"
+      ],
+      "alt": "Three red flowers grow together on a bush."
+    },
+    {
+      "id": "ps-08",
+      "level": 2,
+      "phrase": "Nakita ni Maya ang usa ka alibangbang.",
+      "translation": "Maya saw a butterfly.",
+      "focus": "ni Maya",
+      "kind": "Seeing",
+      "note": "At the beach it was Nakita sa bata, “The child saw.” Use ni before the name of the person who saw it.",
+      "extra": [
+        "si",
+        "duha"
+      ],
+      "alt": "Maya watches a blue butterfly land on her finger."
+    },
+    {
+      "id": "ps-09",
+      "level": 3,
+      "phrase": "Naay gamay nga iro sa ilalom sa kahoy.",
+      "translation": "There’s a little dog under the tree.",
+      "focus": "gamay nga iro",
+      "kind": "Description",
+      "note": "Gamay ang iro says “The dog is small.” Gamay nga iro lets you use “a little dog” inside a longer sentence.",
+      "extra": [
+        "luyo",
+        "dako"
+      ],
+      "alt": "A little white dog sits in the shade of a spreading tree.",
+      "alternatives": [
+        "Sa ilalom sa kahoy naay gamay nga iro."
+      ]
+    },
+    {
+      "id": "ps-10",
+      "level": 3,
+      "phrase": "Naa ang iro sa tupad sa sapatos ni Maya.",
+      "translation": "The dog is beside Maya’s shoes.",
+      "focus": "sa tupad sa",
+      "kind": "Position",
+      "note": "Read sa tupad sa as one unit meaning “beside.” Ni Maya belongs with sapatos and tells us whose shoes they are.",
+      "extra": [
+        "luyo",
+        "nica"
+      ],
+      "alt": "The puppy sits beside Maya’s red and white sneakers.",
+      "alternatives": [
+        "Naa sa tupad sa sapatos ni Maya ang iro."
+      ]
+    },
+    {
+      "id": "ps-11",
+      "level": 3,
+      "phrase": "Gisimhot sa iro ang puti nga bulak.",
+      "translation": "The dog sniffed the white flower.",
+      "focus": "Gisimhot",
+      "kind": "Action and object",
+      "note": "Simhot means sniff. Sa iro identifies the one doing the sniffing. Ang marks the flower that the dog sniffed.",
+      "extra": [
+        "pula",
+        "kahoy"
+      ],
+      "alt": "The puppy sniffs a white hibiscus."
+    },
+    {
+      "id": "ps-12",
+      "level": 3,
+      "phrase": "Midagan ang iro padulong kang Lito.",
+      "translation": "The dog ran toward Lito.",
+      "focus": "padulong kang",
+      "kind": "Direction",
+      "note": "Padulong means “toward.” Before a person’s name use kang. For a place you might say padulong sa parke.",
+      "extra": [
+        "si",
+        "nica"
+      ],
+      "alt": "The dog runs toward Lito’s open arms."
+    },
+    {
+      "id": "ps-13",
+      "level": 4,
+      "phrase": "Kang kinsa kining bola?",
+      "translation": "Whose ball is this?",
+      "focus": "Kang kinsa",
+      "kind": "Nica asks",
+      "note": "Kinsa asks “who?” Kang kinsa asks who something belongs to. Kining links kini, “this,” to the thing Nica is holding.",
+      "extra": [
+        "asa",
+        "payong"
+      ],
+      "alt": "Nica holds up the ball and asks a question."
+    },
+    {
+      "id": "ps-14",
+      "level": 4,
+      "phrase": "Akoa kini.",
+      "translation": "It’s mine.",
+      "focus": "Akoa",
+      "kind": "Lito replies",
+      "note": "Lito can answer with akoa because everyone already knows which object he means. Akoa means “mine.”",
+      "extra": [
+        "imoha",
+        "sila"
+      ],
+      "alt": "Lito points to himself and holds the ball close."
+    },
+    {
+      "id": "ps-15",
+      "level": 4,
+      "phrase": "Magdula ta!",
+      "translation": "Let’s play!",
+      "focus": "Mag",
+      "kind": "Maya invites",
+      "note": "Dula is the action. Magdula ta invites the person listening to join in. Ta includes both speaker and listener.",
+      "extra": [
+        "nagdula",
+        "sila"
+      ],
+      "alt": "Maya stretches out a hand, inviting the others to play."
+    },
+    {
+      "id": "ps-16",
+      "level": 4,
+      "phrase": "Nagdula sila og bola.",
+      "translation": "They’re playing ball.",
+      "focus": "Nag",
+      "kind": "The game begins",
+      "note": "Magdula ta was the invitation. Now the game is underway. Og introduces what the friends are playing with.",
+      "extra": [
+        "magdula",
+        "ta"
+      ],
+      "alt": "The three children pass the ball between them."
+    },
+    {
+      "id": "ps-17",
+      "level": 5,
+      "phrase": "Mipatid si Lito sa bola.",
+      "translation": "Lito kicked the ball.",
+      "focus": "Mi",
+      "kind": "A single event",
+      "note": "Patid means kick. Mi- presents the kick as an event in the story. Si Lito names the kicker.",
+      "extra": [
+        "nagpatid",
+        "nica"
+      ],
+      "alt": "Lito kicks the red ball with his yellow sneaker."
+    },
+    {
+      "id": "ps-18",
+      "level": 5,
+      "phrase": "Miligid ang bola sa agianan.",
+      "translation": "The ball rolled along the path.",
+      "focus": "Mi",
+      "kind": "A change of view",
+      "note": "Compare Nagligid ang bola, “The ball is rolling.” Miligid tells what happened next.",
+      "extra": [
+        "nagligid",
+        "bangko"
+      ],
+      "alt": "The ball rolls along the curving brick path.",
+      "alternatives": [
+        "Sa agianan miligid ang bola."
+      ]
+    },
+    {
+      "id": "ps-19",
+      "level": 5,
+      "phrase": "Milukso ang iro ug migukod sa bola.",
+      "translation": "The dog jumped and chased the ball.",
+      "focus": "ug",
+      "kind": "Two actions",
+      "note": "Ug joins milukso and migukod. Both actions belong to the dog, so you only have to say ang iro once.",
+      "extra": [
+        "kay",
+        "mikanta"
+      ],
+      "alt": "The puppy leaps over a rock in pursuit of the red ball."
+    },
+    {
+      "id": "ps-20",
+      "level": 5,
+      "phrase": "Nagdagan si Maya samtang nangita si Lito sa bola.",
+      "translation": "Maya was running while Lito was looking for the ball.",
+      "focus": "samtang",
+      "kind": "At the same time",
+      "note": "Samtang lets you follow two people at once. Nagdagan shows an action in progress even though we’re looking back at the chase.",
+      "extra": [
+        "kay",
+        "nica"
+      ],
+      "alt": "Maya runs while Lito scans the park.",
+      "alternatives": [
+        "Samtang nangita si Lito sa bola nagdagan si Maya."
+      ]
+    },
+    {
+      "id": "ps-21",
+      "level": 6,
+      "phrase": "Asa na ang bola?",
+      "translation": "Where’s the ball now?",
+      "focus": "Asa",
+      "kind": "Lito asks",
+      "note": "Asa asks for a place. Na adds the sense of “now” after something has changed. A moment ago they could see the ball.",
+      "extra": [
+        "kinsa",
+        "mga"
+      ],
+      "alt": "Lito holds up his empty hands and asks Nica a question."
+    },
+    {
+      "id": "ps-22",
+      "level": 6,
+      "phrase": "Naa ba sa luyo sa kahoy ang bola?",
+      "translation": "Is the ball behind the tree?",
+      "focus": "ba",
+      "kind": "Maya checks",
+      "note": "Ba turns the guess into a yes-or-no question. Try taking it out to make a statement.",
+      "extra": [
+        "ilalom",
+        "bangko"
+      ],
+      "alt": "Maya peers behind a tree trunk.",
+      "alternatives": [
+        "Naa ba ang bola sa luyo sa kahoy?"
+      ]
+    },
+    {
+      "id": "ps-23",
+      "level": 6,
+      "phrase": "Wala. Naa sa ilalom sa bangko!",
+      "translation": "No. It’s under the bench!",
+      "focus": "sa ilalom sa",
+      "kind": "The answer",
+      "note": "Wala rules out the first hiding place. We already know what the friends are looking for, so the answer can leave out ang bola.",
+      "extra": [
+        "luyo",
+        "kahoy"
+      ],
+      "alt": "The dog finds the red ball under a wooden bench."
+    },
+    {
+      "id": "ps-24",
+      "level": 6,
+      "phrase": "Gikuha ni Nica ang bola.",
+      "translation": "Nica picked up the ball.",
+      "focus": "Gikuha",
+      "kind": "Finding the ball",
+      "note": "Kuha means take or get. Compare Gisimhot sa iro with Gikuha ni Nica. A name takes ni where the common noun had sa.",
+      "extra": [
+        "si",
+        "maya"
+      ],
+      "alt": "Nica kneels to pick up the red ball."
+    },
+    {
+      "id": "ps-25",
+      "level": 7,
+      "phrase": "Kalit nga miulan.",
+      "translation": "Suddenly it rained.",
+      "focus": "miulan",
+      "kind": "Weather",
+      "note": "Ulan is rain. Miulan can be a whole sentence on its own. English adds “it” when talking about weather.",
+      "extra": [
+        "miinit",
+        "kay"
+      ],
+      "alt": "Dark clouds gather and rain splashes into the fountain."
+    },
+    {
+      "id": "ps-26",
+      "level": 7,
+      "phrase": "Gibuksan ni Nica ang iyang payong.",
+      "translation": "Nica opened her umbrella.",
+      "focus": "iyang",
+      "kind": "Possession",
+      "note": "Iyang comes before the thing someone owns. The picture tells us it means “her” here. It can also mean “his.”",
+      "extra": [
+        "si",
+        "bola"
+      ],
+      "alt": "Nica opens a bright yellow umbrella."
+    },
+    {
+      "id": "ps-27",
+      "level": 7,
+      "phrase": "Midagan ang mga bata kay kusog ang ulan.",
+      "translation": "The children ran because the rain was heavy.",
+      "focus": "kay",
+      "kind": "A reason",
+      "note": "What happened? Midagan ang mga bata. Why? Kay kusog ang ulan. Kay connects the action and the reason.",
+      "extra": [
+        "apan",
+        "uga"
+      ],
+      "alt": "The children run through heavy rain toward the gazebo."
+    },
+    {
+      "id": "ps-28",
+      "level": 7,
+      "phrase": "Nabasa ang iro, apan uga ang bola.",
+      "translation": "The dog got wet, but the ball is dry.",
+      "focus": "apan",
+      "kind": "Contrast",
+      "note": "Basa describes being wet. Nabasa describes getting wet. Apan joins the two different outcomes.",
+      "extra": [
+        "kay",
+        "ulan"
+      ],
+      "alt": "A dripping puppy sits beside the dry ball under the gazebo roof."
+    },
+    {
+      "id": "ps-29",
+      "level": 8,
+      "phrase": "Nagkanta si Maya samtang nagsayaw si Nica.",
+      "translation": "Maya is singing while Nica is dancing.",
+      "focus": "samtang",
+      "kind": "Two activities",
+      "note": "Find nag- twice. Maya and Nica are doing different things at the same time, just as Maya and Lito did during the chase.",
+      "extra": [
+        "ug",
+        "lito"
+      ],
+      "alt": "Maya sings into a microphone as Nica dances with a ribbon.",
+      "alternatives": [
+        "Samtang nagsayaw si Nica nagkanta si Maya."
+      ]
+    },
+    {
+      "id": "ps-30",
+      "level": 8,
+      "phrase": "Mokanta si Lito unya.",
+      "translation": "Lito will sing later.",
+      "focus": "Mo",
+      "kind": "A turn to come",
+      "note": "Maya is singing now. Lito has yet to take his turn. The root kanta stays the same in nagkanta and mokanta.",
+      "extra": [
+        "mikanta",
+        "gahapon"
+      ],
+      "alt": "Lito holds the microphone in his lap as he waits for his turn.",
+      "alternatives": [
+        "Unya mokanta si Lito."
+      ]
+    },
+    {
+      "id": "ps-31",
+      "level": 8,
+      "phrase": "Mipauli sila sa dihang misalop ang adlaw.",
+      "translation": "They went home when the sun set.",
+      "focus": "sa dihang",
+      "kind": "A point in time",
+      "note": "At the beach one child went home. Here sila refers to the whole group. Sa dihang means “when.”",
+      "extra": [
+        "mobalik",
+        "kay"
+      ],
+      "alt": "The friends head home as the sun sets beyond the gate.",
+      "alternatives": [
+        "Sa dihang misalop ang adlaw mipauli sila."
+      ]
+    },
+    {
+      "id": "ps-32",
+      "level": 8,
+      "phrase": "Mobalik sila ugma aron magdula pag-usab.",
+      "translation": "They’ll come back tomorrow to play again.",
+      "focus": "aron",
+      "kind": "A plan and its purpose",
+      "note": "Mo- points ahead to their return. Aron introduces their purpose, magdula pag-usab. Ugma means tomorrow, and pag-usab means again.",
+      "extra": [
+        "mibalik",
+        "gahapon"
+      ],
+      "alt": "The friends come back through the park gate with their ball in the morning.",
+      "alternatives": [
+        "Ugma mobalik sila aron magdula pag-usab."
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Friends at the gate",
+      "tip": "Follow the three friends. Use siya for one person and sila for the group.",
+      "a": "Naglakaw si Lito.",
+      "enA": "Lito is walking.",
+      "b": "Naglakaw sila.",
+      "enB": "They’re walking."
+    },
+    {
+      "title": "What’s in the trees?",
+      "tip": "Use ka after a number. Use mga for more than one when you leave the count open.",
+      "a": "duha ka langgam",
+      "enA": "two birds",
+      "b": "mga langgam",
+      "enB": "birds"
+    },
+    {
+      "title": "A little visitor",
+      "tip": "Compare a description with a complete sentence. Watch where gamay goes in each.",
+      "a": "Gamay ang iro.",
+      "enA": "The dog is small.",
+      "b": "ang gamay nga iro",
+      "enB": "the small dog"
+    },
+    {
+      "title": "Whose ball is it?",
+      "tip": "Listen for the question about the ball, then the invitation to play.",
+      "a": "Magdula ta!",
+      "enA": "Let’s play!",
+      "b": "Nagdula sila.",
+      "enB": "They’re playing."
+    },
+    {
+      "title": "The chase",
+      "tip": "Follow the kick, the roll and the jump. Which action is still in progress as the friends look for the ball?",
+      "a": "Nagligid ang bola.",
+      "enA": "The ball is rolling.",
+      "b": "Miligid ang bola.",
+      "enB": "The ball rolled."
+    },
+    {
+      "title": "Where did it go?",
+      "tip": "Ask where with asa. Add ba to check a guess about the hiding place.",
+      "a": "Asa ang bola?",
+      "enA": "Where’s the ball?",
+      "b": "Naa ba sa bangko?",
+      "enB": "Is it on the bench?"
+    },
+    {
+      "title": "A sudden shower",
+      "tip": "Look for the reason the children ran. Then see what got wet and what stayed dry.",
+      "a": "Basa ang iro.",
+      "enA": "The dog is wet.",
+      "b": "Nabasa ang iro.",
+      "enB": "The dog got wet."
+    },
+    {
+      "title": "One more song",
+      "tip": "Listen for two actions happening together. Then find the friends’ plan for tomorrow.",
+      "a": "Nagkanta si Maya.",
+      "enA": "Maya is singing.",
+      "b": "Mokanta si Maya.",
+      "enB": "Maya will sing."
+    }
+  ],
+  "variant": "Full story",
+  "route": "park-story"
+}

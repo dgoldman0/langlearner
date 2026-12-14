@@ -1,0 +1,465 @@
+{
+  "id": "ceb-beach-1",
+  "target": "Cebuano",
+  "language": "ceb",
+  "base": "English",
+  "baseLanguage": "en",
+  "title": "Sa baybayon",
+  "titleTranslation": "At the beach",
+  "ordinal": 1,
+  "cover": "beach",
+  "levels": [
+    "Three ways to move",
+    "One fish or many?",
+    "Adding detail",
+    "Two events together"
+  ],
+  "words": [
+    {
+      "id": "w-dagat",
+      "word": "dagat",
+      "meaning": "sea",
+      "kind": "Noun",
+      "phrase": "ang dagat",
+      "translation": "the sea",
+      "alt": "Gentle waves roll toward a beach with an island in the distance.",
+      "focus": "dagat",
+      "note": "Use sa dagat to say “in the sea.”",
+      "extra": [
+        "bato",
+        "tubig"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-adlaw",
+      "word": "adlaw",
+      "meaning": "sun",
+      "kind": "Noun",
+      "phrase": "ang adlaw",
+      "translation": "the sun",
+      "alt": "The sun shines in a blue sky over a palm leaf.",
+      "focus": "adlaw",
+      "note": "Adlaw can also mean “day.” Here you can see the sun.",
+      "extra": [
+        "bata",
+        "bato"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-isda",
+      "word": "isda",
+      "meaning": "fish",
+      "kind": "Noun",
+      "phrase": "usa ka isda",
+      "translation": "one fish",
+      "alt": "One bright blue fish with a forked tail faces left.",
+      "focus": "isda",
+      "note": "Isda stays the same in usa ka isda and duha ka isda. The number changes.",
+      "extra": [
+        "bata",
+        "bato"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-bata",
+      "word": "bata",
+      "meaning": "child",
+      "kind": "Noun",
+      "phrase": "ang bata",
+      "translation": "the child",
+      "alt": "A smiling child in red shorts stands barefoot on the beach.",
+      "focus": "bata",
+      "note": "In this scene, bata refers to the girl on the beach.",
+      "extra": [
+        "isda",
+        "bato"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-tubig",
+      "word": "tubig",
+      "meaning": "water",
+      "kind": "Noun",
+      "phrase": "ang tubig",
+      "translation": "the water",
+      "alt": "Water pours into a clear drinking glass.",
+      "focus": "tubig",
+      "note": "Sa tubig means “in the water.”",
+      "extra": [
+        "adlaw",
+        "isda"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-bato",
+      "word": "bato",
+      "meaning": "rock",
+      "kind": "Noun",
+      "phrase": "ang bato",
+      "translation": "the rock",
+      "alt": "A single rounded gray rock rests on the sand.",
+      "focus": "bato",
+      "note": "Sa bato means “on the rock” in the picture of the child sitting.",
+      "extra": [
+        "adlaw",
+        "tubig"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-usa",
+      "word": "usa",
+      "meaning": "one",
+      "kind": "Numeral",
+      "phrase": "usa ka kinhason",
+      "translation": "one seashell",
+      "alt": "One coral-pink shell lies on the sand.",
+      "focus": "usa",
+      "note": "Put ka between the number and the thing you are counting.",
+      "extra": [
+        "duha",
+        "isda"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-duha",
+      "word": "duha",
+      "meaning": "two",
+      "kind": "Numeral",
+      "phrase": "duha ka kinhason",
+      "translation": "two seashells",
+      "alt": "Two pink shells lie next to each other on the sand.",
+      "focus": "duha",
+      "note": "Compare usa ka kinhason with duha ka kinhason. Only the number changes.",
+      "extra": [
+        "usa",
+        "bato"
+      ],
+      "context": false
+    },
+    {
+      "id": "w-siya",
+      "word": "siya",
+      "meaning": "he or she",
+      "kind": "Pronoun",
+      "phrase": "Siya ang nagdagan.",
+      "translation": "She’s the one running.",
+      "alt": "A hand points to the girl as she runs on the sand.",
+      "focus": "siya",
+      "note": "Siya can refer to any one person. Here it refers to the girl.",
+      "extra": [
+        "bata",
+        "naglakaw"
+      ],
+      "context": true
+    },
+    {
+      "id": "w-sa",
+      "word": "sa",
+      "meaning": "in, on, at",
+      "kind": "Location marker",
+      "phrase": "sa tubig",
+      "translation": "in the water",
+      "alt": "A girl stands knee-deep in clear water.",
+      "focus": "sa",
+      "note": "In this phrase, sa introduces the place where the child is standing.",
+      "extra": [
+        "ang",
+        "bato"
+      ],
+      "context": true
+    },
+    {
+      "id": "w-ug",
+      "word": "ug",
+      "meaning": "and",
+      "kind": "Conjunction",
+      "phrase": "ang isda ug ang bato",
+      "translation": "the fish and the rock",
+      "alt": "A blue fish swims above a round gray rock.",
+      "focus": "ug",
+      "note": "Ug joins the fish and the rock. It can also connect two events.",
+      "extra": [
+        "sa",
+        "ka"
+      ],
+      "context": true,
+      "alternatives": [
+        "ang bato ug ang isda"
+      ]
+    },
+    {
+      "id": "w-ang",
+      "word": "ang",
+      "meaning": "topic marker",
+      "kind": "Topic marker",
+      "phrase": "ang bata",
+      "translation": "the child",
+      "alt": "A smiling girl wears a yellow shirt and a red flower in her hair.",
+      "focus": "ang",
+      "note": "Ang introduces the person or thing in focus. Here it introduces bata.",
+      "extra": [
+        "sa",
+        "tubig"
+      ],
+      "context": true
+    },
+    {
+      "id": "w-nga",
+      "word": "nga",
+      "meaning": "descriptive linker",
+      "kind": "Linker",
+      "phrase": "asul nga isda",
+      "translation": "a blue fish",
+      "alt": "A vivid blue fish stands out against a cream background.",
+      "focus": "nga",
+      "note": "Nga connects the color asul with the noun isda.",
+      "extra": [
+        "ka",
+        "tubig"
+      ],
+      "context": true
+    },
+    {
+      "id": "w-mga",
+      "word": "mga",
+      "meaning": "plural marker",
+      "kind": "Plural marker",
+      "phrase": "mga isda",
+      "translation": "fish (more than one)",
+      "alt": "A school of yellow, red and blue fish swims together.",
+      "focus": "mga",
+      "note": "Say ma-nga, with the ng sound in “sing.” Mga tells us there is more than one.",
+      "extra": [
+        "duha",
+        "bata"
+      ],
+      "context": true
+    },
+    {
+      "id": "w-ka",
+      "word": "ka",
+      "meaning": "number linker",
+      "kind": "Numeral linker",
+      "phrase": "duha ka isda",
+      "translation": "two fish",
+      "alt": "Exactly two blue fish swim side by side.",
+      "focus": "ka",
+      "note": "Use ka to link a number with a noun. In other sentences ka can mean “you.”",
+      "extra": [
+        "nga",
+        "bata"
+      ],
+      "context": true
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-01",
+      "level": 1,
+      "phrase": "Naglakaw siya.",
+      "translation": "She’s walking.",
+      "kind": "Walking",
+      "focus": "Naglakaw",
+      "alt": "The girl walks along the sand at an easy pace.",
+      "note": "The first word tells you what she is doing. Siya tells you who is doing it.",
+      "extra": [
+        "nagdagan",
+        "naglukso"
+      ]
+    },
+    {
+      "id": "s-02",
+      "level": 1,
+      "phrase": "Nagdagan siya.",
+      "translation": "She’s running.",
+      "kind": "Running",
+      "focus": "Nagdagan",
+      "alt": "The girl sprints along the water’s edge, kicking up sand.",
+      "note": "Swap naglakaw for nagdagan to change walking to running.",
+      "extra": [
+        "naglakaw",
+        "naglukso"
+      ]
+    },
+    {
+      "id": "s-03",
+      "level": 1,
+      "phrase": "Naglukso siya.",
+      "translation": "She’s jumping.",
+      "kind": "Jumping",
+      "focus": "Naglukso",
+      "alt": "The girl jumps with her arms raised and both feet off the ground.",
+      "note": "The root lukso means “jump.” Look for it again when the fish jumps.",
+      "extra": [
+        "naglakaw",
+        "nagdagan"
+      ]
+    },
+    {
+      "id": "s-04",
+      "level": 2,
+      "phrase": "Asul ang isda.",
+      "translation": "The fish is blue.",
+      "kind": "Describing color",
+      "focus": "Asul",
+      "alt": "A single blue fish is shown in profile.",
+      "note": "Asul comes first here. Compare the sentence with asul nga isda, “a blue fish.”",
+      "extra": [
+        "bata",
+        "duha"
+      ]
+    },
+    {
+      "id": "s-05",
+      "level": 2,
+      "phrase": "Naglangoy ang isda.",
+      "translation": "The fish is swimming.",
+      "kind": "One swimmer",
+      "focus": "ang isda",
+      "alt": "One blue fish swims over orange coral.",
+      "note": "This scene shows one fish. The next one shows several.",
+      "extra": [
+        "milukso",
+        "bata"
+      ]
+    },
+    {
+      "id": "s-06",
+      "level": 2,
+      "phrase": "Naglangoy ang mga isda.",
+      "translation": "The fish are swimming.",
+      "kind": "Several swimmers",
+      "focus": "mga",
+      "alt": "Five blue fish swim together above the coral.",
+      "note": "Mga marks the plural. The words around it stay the same.",
+      "extra": [
+        "duha",
+        "ka"
+      ]
+    },
+    {
+      "id": "s-07",
+      "level": 3,
+      "phrase": "Naglingkod ang bata sa bato.",
+      "translation": "The child is sitting on a rock.",
+      "kind": "Place",
+      "focus": "sa bato",
+      "alt": "The girl sits on a gray boulder by the sea.",
+      "note": "Sa bato tells you where the child is sitting.",
+      "extra": [
+        "isda",
+        "tubig"
+      ],
+      "alternatives": [
+        "Naglingkod sa bato ang bata."
+      ]
+    },
+    {
+      "id": "s-08",
+      "level": 3,
+      "phrase": "Naglangoy ang duha ka isda sa dagat.",
+      "translation": "The two fish are swimming in the sea.",
+      "kind": "Number",
+      "focus": "duha ka isda",
+      "alt": "A blue fish and a yellow fish swim together in the sea.",
+      "note": "Duha ka isda gives a specific number. Sa dagat tells you where the fish are.",
+      "extra": [
+        "usa",
+        "bato"
+      ],
+      "alternatives": [
+        "Naglangoy sa dagat ang duha ka isda."
+      ]
+    },
+    {
+      "id": "s-09",
+      "level": 3,
+      "phrase": "Nakita sa bata ang asul nga isda.",
+      "translation": "The child saw the blue fish.",
+      "kind": "Description",
+      "focus": "asul nga isda",
+      "alt": "The girl peers over the rock and sees a blue fish in the shallows.",
+      "note": "Here sa bata identifies who saw the fish. Ang asul nga isda identifies what the child saw.",
+      "extra": [
+        "duha",
+        "naglingkod"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "s-10",
+      "level": 4,
+      "phrase": "Milukso ang isda ug mipakpak ang bata.",
+      "translation": "The fish jumped and the child clapped.",
+      "kind": "Two actions",
+      "focus": "ug",
+      "alt": "A blue fish leaps out of the water and the girl claps.",
+      "note": "Ug joins two actions. The fish jumped and the child clapped.",
+      "extra": [
+        "kay",
+        "mikatawa"
+      ]
+    },
+    {
+      "id": "s-11",
+      "level": 4,
+      "phrase": "Mikatawa ang bata kay nabasa siya.",
+      "translation": "The child laughed because she got wet.",
+      "kind": "Cause",
+      "focus": "kay",
+      "alt": "The girl laughs as a spray of water splashes her face.",
+      "note": "Kay introduces the reason the child laughed.",
+      "extra": [
+        "ug",
+        "mipakpak"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "s-12",
+      "level": 4,
+      "phrase": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "translation": "The child went home when the sun set.",
+      "kind": "Time",
+      "focus": "sa dihang",
+      "alt": "At sunset the girl walks along a path to a house with light in the windows.",
+      "note": "Sa dihang tells you when the child went home.",
+      "extra": [
+        "kay",
+        "naglakaw"
+      ],
+      "alternatives": [
+        "Sa dihang misalop ang adlaw, mipauli ang bata."
+      ]
+    }
+  ],
+  "pictureGroups": [
+    [
+      "s-01",
+      "s-02",
+      "s-03"
+    ],
+    [
+      "s-04",
+      "s-07",
+      "s-11"
+    ],
+    [
+      "s-05",
+      "s-06",
+      "s-08"
+    ],
+    [
+      "s-09",
+      "s-10",
+      "s-12"
+    ]
+  ]
+}

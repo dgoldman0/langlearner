@@ -1,0 +1,13 @@
+id	level	order	cebuano	english	focus	skill	word_ids	image	alt
+s-01	1	1	Naglakaw siya.	She’s walking.	Naglakaw	Walking	w-siya	images/s-01.png	The girl walks along the sand at an easy pace.
+s-02	1	2	Nagdagan siya.	She’s running.	Nagdagan	Running	w-siya	images/s-02.png	The girl sprints along the water’s edge, kicking up sand.
+s-03	1	3	Naglukso siya.	She’s jumping.	Naglukso	Jumping	w-siya	images/s-03.png	The girl jumps with her arms raised and both feet off the ground.
+s-04	2	4	Asul ang isda.	The fish is blue.	Asul	Describing color	w-ang w-isda	images/s-04.png	A single blue fish is shown in profile.
+s-05	2	5	Naglangoy ang isda.	The fish is swimming.	ang isda	One swimmer	w-ang w-isda	images/s-05.png	One blue fish swims over orange coral.
+s-06	2	6	Naglangoy ang mga isda.	The fish are swimming.	mga	Several swimmers	w-ang w-mga w-isda	images/s-06.png	Five blue fish swim together above the coral.
+s-07	3	7	Naglingkod ang bata sa bato.	The child is sitting on a rock.	sa bato	Place	w-sa w-ang w-bato w-bata	images/s-07.png	The girl sits on a gray boulder by the sea.
+s-08	3	8	Naglangoy ang duha ka isda sa dagat.	The two fish are swimming in the sea.	duha ka isda	Number	w-sa w-ang w-ka w-duha w-dagat w-isda	images/s-08.png	A blue fish and a yellow fish swim together in the sea.
+s-09	3	9	Nakita sa bata ang asul nga isda.	The child saw the blue fish.	asul nga isda	Description	w-sa w-ang w-nga w-bata w-isda	images/s-09.png	The girl peers over the rock and sees a blue fish in the shallows.
+s-10	4	10	Milukso ang isda ug mipakpak ang bata.	The fish jumped and the child clapped.	ug	Two actions	w-ug w-ang w-bata w-isda	images/s-10.png	A blue fish leaps out of the water and the girl claps.
+s-11	4	11	Mikatawa ang bata kay nabasa siya.	The child laughed because she got wet.	kay	Cause	w-ang w-siya w-bata	images/s-11.png	The girl laughs as a spray of water splashes her face.
+s-12	4	12	Mipauli ang bata sa dihang misalop ang adlaw.	The child went home when the sun set.	sa dihang	Time	w-sa w-ang w-adlaw w-bata	images/s-12.png	At sunset the girl walks along a path to a house with light in the windows.

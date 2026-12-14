@@ -1,0 +1,549 @@
+{
+  "title": "Sa baybayon",
+  "language": "ceb",
+  "translation_language": "en",
+  "frequency_source": "https://github.com/unicode-org/unilex/blob/b3a9ae27a0c29eac217bb15a75c6f8d8efb15d17/data/frequency/ceb.txt",
+  "corpus_tokens": 1053894,
+  "frequency_note": "Written Cebuano, Bible translations. Rates combine case variants. Ties share rank.",
+  "level_note": "Practice sequence by sentence structure. No age norms.",
+  "levels": [
+    {
+      "level": 1,
+      "title": "Three ways to move",
+      "prompt": "Watch the girl. The action changes each time, and siya still refers to her.",
+      "practice": "Act out one of the three sentences. Have a partner say which one you chose."
+    },
+    {
+      "level": 2,
+      "title": "One fish or many?",
+      "prompt": "Look for the one word that changes how many fish are swimming.",
+      "practice": "Read the last two lines again. Cover mga in the last line and match it to a picture."
+    },
+    {
+      "level": 3,
+      "title": "Adding detail",
+      "prompt": "Find the place, the number and the color in these three scenes.",
+      "practice": "Point to the two fish. Which one did the child see in the last picture?"
+    },
+    {
+      "level": 4,
+      "title": "Two events together",
+      "prompt": "The words in color tell you how the two parts of each sentence fit together.",
+      "practice": "Retell the last three scenes. Use ug for “and,” kay for “because” and sa dihang for “when.”"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-sa",
+      "cebuano": "sa",
+      "rank": 1,
+      "per_million": 115296.225,
+      "meaning_here": "marks a place",
+      "role": "Location marker",
+      "example": "sa tubig",
+      "english": "in the water",
+      "image": "images/w-sa.png",
+      "alt": "A girl stands knee-deep in clear water."
+    },
+    {
+      "id": "w-ug",
+      "cebuano": "ug",
+      "rank": 2,
+      "per_million": 61324.004,
+      "meaning_here": "and",
+      "role": "Conjunction",
+      "example": "ang isda ug ang bato",
+      "english": "the fish and the rock",
+      "image": "images/w-ug.png",
+      "alt": "A blue fish swims above a round gray rock."
+    },
+    {
+      "id": "w-ang",
+      "cebuano": "ang",
+      "rank": 3,
+      "per_million": 49780.148,
+      "meaning_here": "marks the topic",
+      "role": "Topic marker",
+      "example": "ang bata",
+      "english": "the child",
+      "image": "images/w-ang.png",
+      "alt": "A smiling girl wears a yellow shirt and a red flower in her hair."
+    },
+    {
+      "id": "w-nga",
+      "cebuano": "nga",
+      "rank": 4,
+      "per_million": 49223.166,
+      "meaning_here": "links a description to a noun",
+      "role": "Linker",
+      "example": "asul nga isda",
+      "english": "a blue fish",
+      "image": "images/w-nga.png",
+      "alt": "A vivid blue fish stands out against a cream background."
+    },
+    {
+      "id": "w-mga",
+      "cebuano": "mga",
+      "rank": 5,
+      "per_million": 39281.939,
+      "meaning_here": "marks a plural",
+      "role": "Plural marker",
+      "example": "mga isda",
+      "english": "fish (more than one)",
+      "image": "images/w-mga.png",
+      "alt": "A school of yellow, red and blue fish swims together."
+    },
+    {
+      "id": "w-ka",
+      "cebuano": "ka",
+      "rank": 6,
+      "per_million": 14984.429,
+      "meaning_here": "links a number to a noun",
+      "role": "Numeral linker",
+      "example": "duha ka isda",
+      "english": "two fish",
+      "image": "images/w-ka.png",
+      "alt": "Exactly two blue fish swim side by side."
+    },
+    {
+      "id": "w-siya",
+      "cebuano": "siya",
+      "rank": 10,
+      "per_million": 10610.175,
+      "meaning_here": "she or he",
+      "role": "Pronoun",
+      "example": "Siya ang nagdagan.",
+      "english": "She’s the one running.",
+      "image": "images/w-siya.png",
+      "alt": "A hand points to the girl as she runs on the sand."
+    },
+    {
+      "id": "w-usa",
+      "cebuano": "usa",
+      "rank": 11,
+      "per_million": 8576.763,
+      "meaning_here": "one",
+      "role": "Numeral",
+      "example": "usa ka kinhason",
+      "english": "one seashell",
+      "image": "images/w-usa.png",
+      "alt": "One coral-pink shell lies on the sand."
+    },
+    {
+      "id": "w-adlaw",
+      "cebuano": "adlaw",
+      "rank": 64,
+      "per_million": 2452.808,
+      "meaning_here": "sun",
+      "role": "Noun",
+      "example": "ang adlaw",
+      "english": "the sun",
+      "image": "images/w-adlaw.png",
+      "alt": "The sun shines in a blue sky over a palm leaf."
+    },
+    {
+      "id": "w-duha",
+      "cebuano": "duha",
+      "rank": 137,
+      "per_million": 782.811,
+      "meaning_here": "two",
+      "role": "Numeral",
+      "example": "duha ka kinhason",
+      "english": "two seashells",
+      "image": "images/w-duha.png",
+      "alt": "Two pink shells lie next to each other on the sand."
+    },
+    {
+      "id": "w-tubig",
+      "cebuano": "tubig",
+      "rank": 155,
+      "per_million": 648.072,
+      "meaning_here": "water",
+      "role": "Noun",
+      "example": "ang tubig",
+      "english": "the water",
+      "image": "images/w-tubig.png",
+      "alt": "Water pours into a clear drinking glass."
+    },
+    {
+      "id": "w-bato",
+      "cebuano": "bato",
+      "rank": 174,
+      "per_million": 555.084,
+      "meaning_here": "rock",
+      "role": "Noun",
+      "example": "ang bato",
+      "english": "the rock",
+      "image": "images/w-bato.png",
+      "alt": "A single rounded gray rock rests on the sand."
+    },
+    {
+      "id": "w-dagat",
+      "cebuano": "dagat",
+      "rank": 220,
+      "per_million": 422.243,
+      "meaning_here": "sea",
+      "role": "Noun",
+      "example": "ang dagat",
+      "english": "the sea",
+      "image": "images/w-dagat.png",
+      "alt": "Gentle waves roll toward a beach with an island in the distance."
+    },
+    {
+      "id": "w-bata",
+      "cebuano": "bata",
+      "rank": 246,
+      "per_million": 381.442,
+      "meaning_here": "child",
+      "role": "Noun",
+      "example": "ang bata",
+      "english": "the child",
+      "image": "images/w-bata.png",
+      "alt": "A smiling child in red shorts stands barefoot on the beach."
+    },
+    {
+      "id": "w-isda",
+      "cebuano": "isda",
+      "rank": 865,
+      "per_million": 88.244,
+      "meaning_here": "fish",
+      "role": "Noun",
+      "example": "usa ka isda",
+      "english": "one fish",
+      "image": "images/w-isda.png",
+      "alt": "One bright blue fish with a forked tail faces left."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-01",
+      "level": 1,
+      "order": 1,
+      "cebuano": "Naglakaw siya.",
+      "english": "She’s walking.",
+      "focus": "Naglakaw",
+      "skill": "Walking",
+      "word_ids": [
+        "w-siya"
+      ],
+      "image": "images/s-01.png",
+      "alt": "The girl walks along the sand at an easy pace."
+    },
+    {
+      "id": "s-02",
+      "level": 1,
+      "order": 2,
+      "cebuano": "Nagdagan siya.",
+      "english": "She’s running.",
+      "focus": "Nagdagan",
+      "skill": "Running",
+      "word_ids": [
+        "w-siya"
+      ],
+      "image": "images/s-02.png",
+      "alt": "The girl sprints along the water’s edge, kicking up sand."
+    },
+    {
+      "id": "s-03",
+      "level": 1,
+      "order": 3,
+      "cebuano": "Naglukso siya.",
+      "english": "She’s jumping.",
+      "focus": "Naglukso",
+      "skill": "Jumping",
+      "word_ids": [
+        "w-siya"
+      ],
+      "image": "images/s-03.png",
+      "alt": "The girl jumps with her arms raised and both feet off the ground."
+    },
+    {
+      "id": "s-04",
+      "level": 2,
+      "order": 4,
+      "cebuano": "Asul ang isda.",
+      "english": "The fish is blue.",
+      "focus": "Asul",
+      "skill": "Describing color",
+      "word_ids": [
+        "w-ang",
+        "w-isda"
+      ],
+      "image": "images/s-04.png",
+      "alt": "A single blue fish is shown in profile."
+    },
+    {
+      "id": "s-05",
+      "level": 2,
+      "order": 5,
+      "cebuano": "Naglangoy ang isda.",
+      "english": "The fish is swimming.",
+      "focus": "ang isda",
+      "skill": "One swimmer",
+      "word_ids": [
+        "w-ang",
+        "w-isda"
+      ],
+      "image": "images/s-05.png",
+      "alt": "One blue fish swims over orange coral."
+    },
+    {
+      "id": "s-06",
+      "level": 2,
+      "order": 6,
+      "cebuano": "Naglangoy ang mga isda.",
+      "english": "The fish are swimming.",
+      "focus": "mga",
+      "skill": "Several swimmers",
+      "word_ids": [
+        "w-ang",
+        "w-mga",
+        "w-isda"
+      ],
+      "image": "images/s-06.png",
+      "alt": "Five blue fish swim together above the coral."
+    },
+    {
+      "id": "s-07",
+      "level": 3,
+      "order": 7,
+      "cebuano": "Naglingkod ang bata sa bato.",
+      "english": "The child is sitting on a rock.",
+      "focus": "sa bato",
+      "skill": "Place",
+      "word_ids": [
+        "w-sa",
+        "w-ang",
+        "w-bato",
+        "w-bata"
+      ],
+      "image": "images/s-07.png",
+      "alt": "The girl sits on a gray boulder by the sea."
+    },
+    {
+      "id": "s-08",
+      "level": 3,
+      "order": 8,
+      "cebuano": "Naglangoy ang duha ka isda sa dagat.",
+      "english": "The two fish are swimming in the sea.",
+      "focus": "duha ka isda",
+      "skill": "Number",
+      "word_ids": [
+        "w-sa",
+        "w-ang",
+        "w-ka",
+        "w-duha",
+        "w-dagat",
+        "w-isda"
+      ],
+      "image": "images/s-08.png",
+      "alt": "A blue fish and a yellow fish swim together in the sea."
+    },
+    {
+      "id": "s-09",
+      "level": 3,
+      "order": 9,
+      "cebuano": "Nakita sa bata ang asul nga isda.",
+      "english": "The child saw the blue fish.",
+      "focus": "asul nga isda",
+      "skill": "Description",
+      "word_ids": [
+        "w-sa",
+        "w-ang",
+        "w-nga",
+        "w-bata",
+        "w-isda"
+      ],
+      "image": "images/s-09.png",
+      "alt": "The girl peers over the rock and sees a blue fish in the shallows."
+    },
+    {
+      "id": "s-10",
+      "level": 4,
+      "order": 10,
+      "cebuano": "Milukso ang isda ug mipakpak ang bata.",
+      "english": "The fish jumped and the child clapped.",
+      "focus": "ug",
+      "skill": "Two actions",
+      "word_ids": [
+        "w-ug",
+        "w-ang",
+        "w-bata",
+        "w-isda"
+      ],
+      "image": "images/s-10.png",
+      "alt": "A blue fish leaps out of the water and the girl claps."
+    },
+    {
+      "id": "s-11",
+      "level": 4,
+      "order": 11,
+      "cebuano": "Mikatawa ang bata kay nabasa siya.",
+      "english": "The child laughed because she got wet.",
+      "focus": "kay",
+      "skill": "Cause",
+      "word_ids": [
+        "w-ang",
+        "w-siya",
+        "w-bata"
+      ],
+      "image": "images/s-11.png",
+      "alt": "The girl laughs as a spray of water splashes her face."
+    },
+    {
+      "id": "s-12",
+      "level": 4,
+      "order": 12,
+      "cebuano": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "english": "The child went home when the sun set.",
+      "focus": "sa dihang",
+      "skill": "Time",
+      "word_ids": [
+        "w-sa",
+        "w-ang",
+        "w-adlaw",
+        "w-bata"
+      ],
+      "image": "images/s-12.png",
+      "alt": "At sunset the girl walks along a path to a house with light in the windows."
+    }
+  ],
+  "glossary": [
+    {
+      "cebuano": "kay",
+      "meaning_here": "because",
+      "rank": 14,
+      "per_million": 6812.829,
+      "example": "Mikatawa ang bata kay nabasa siya.",
+      "image": "images/s-11.png"
+    },
+    {
+      "cebuano": "nakita",
+      "meaning_here": "saw",
+      "rank": 149,
+      "per_million": 687.924,
+      "example": "Nakita sa bata ang asul nga isda.",
+      "image": "images/s-09.png"
+    },
+    {
+      "cebuano": "dihang",
+      "meaning_here": "when, in the expression sa dihang",
+      "rank": 731,
+      "per_million": 106.272,
+      "example": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "image": "images/s-12.png"
+    },
+    {
+      "cebuano": "naglingkod",
+      "meaning_here": "is sitting",
+      "rank": 958,
+      "per_million": 77.806,
+      "example": "Naglingkod ang bata sa bato.",
+      "image": "images/s-07.png"
+    },
+    {
+      "cebuano": "mipauli",
+      "meaning_here": "went home",
+      "rank": 1063,
+      "per_million": 68.318,
+      "example": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "image": "images/s-12.png"
+    },
+    {
+      "cebuano": "naglakaw",
+      "meaning_here": "is walking",
+      "rank": 1283,
+      "per_million": 54.085,
+      "example": "Naglakaw siya.",
+      "image": "images/s-01.png"
+    },
+    {
+      "cebuano": "baybayon",
+      "meaning_here": "beach, shore",
+      "rank": 1696,
+      "per_million": 37.005,
+      "example": "Sa baybayon",
+      "image": "images/w-dagat.png"
+    },
+    {
+      "cebuano": "milukso",
+      "meaning_here": "jumped",
+      "rank": 6164,
+      "per_million": 5.693,
+      "example": "Milukso ang isda ug mipakpak ang bata.",
+      "image": "images/s-10.png"
+    },
+    {
+      "cebuano": "misalop",
+      "meaning_here": "set, as the sun did",
+      "rank": 6845,
+      "per_million": 4.744,
+      "example": "Mipauli ang bata sa dihang misalop ang adlaw.",
+      "image": "images/s-12.png"
+    },
+    {
+      "cebuano": "mikatawa",
+      "meaning_here": "laughed",
+      "rank": 7809,
+      "per_million": 3.795,
+      "example": "Mikatawa ang bata kay nabasa siya.",
+      "image": "images/s-11.png"
+    },
+    {
+      "cebuano": "nabasa",
+      "meaning_here": "got wet",
+      "rank": 7809,
+      "per_million": 3.795,
+      "example": "Mikatawa ang bata kay nabasa siya.",
+      "image": "images/s-11.png"
+    },
+    {
+      "cebuano": "nagdagan",
+      "meaning_here": "is running",
+      "rank": 9135,
+      "per_million": 2.846,
+      "example": "Nagdagan siya.",
+      "image": "images/s-02.png"
+    },
+    {
+      "cebuano": "naglukso",
+      "meaning_here": "is jumping",
+      "rank": 11192,
+      "per_million": 1.897,
+      "example": "Naglukso siya.",
+      "image": "images/s-03.png"
+    },
+    {
+      "cebuano": "asul",
+      "meaning_here": "blue",
+      "rank": null,
+      "per_million": null,
+      "example": "Asul ang isda.",
+      "image": "images/s-04.png"
+    },
+    {
+      "cebuano": "kinhason",
+      "meaning_here": "seashell",
+      "rank": null,
+      "per_million": null,
+      "example": "usa ka kinhason",
+      "image": "images/w-usa.png"
+    },
+    {
+      "cebuano": "mipakpak",
+      "meaning_here": "clapped",
+      "rank": null,
+      "per_million": null,
+      "example": "Milukso ang isda ug mipakpak ang bata.",
+      "image": "images/s-10.png"
+    },
+    {
+      "cebuano": "naglangoy",
+      "meaning_here": "is swimming or are swimming",
+      "rank": null,
+      "per_million": null,
+      "example": "Naglangoy ang isda.",
+      "image": "images/s-05.png"
+    }
+  ]
+}

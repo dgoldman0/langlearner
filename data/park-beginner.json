@@ -1,0 +1,518 @@
+{
+  "id": "ceb-park-basic-1",
+  "title": "Sa parke",
+  "titleTranslation": "At the park",
+  "language": "ceb",
+  "base": "English",
+  "baseLanguage": "en",
+  "target": "Cebuano",
+  "ordinal": 2,
+  "cover": "park",
+  "variant": "Beginner",
+  "levels": [
+    "Three actions with nag-",
+    "One child or several?",
+    "Two colors, one sentence",
+    "Where is it happening?"
+  ],
+  "words": [
+    {
+      "id": "basic-parke",
+      "image": "pw-01",
+      "word": "parke",
+      "meaning": "park",
+      "kind": "Place",
+      "phrase": "sa parke",
+      "translation": "in the park",
+      "note": "Use sa before a place. Compare sa dagat, “in the sea.”",
+      "extra": [
+        "ang",
+        "agianan"
+      ],
+      "alt": "A sunny park with a gazebo, trees and paths.",
+      "focus": "parke",
+      "context": false
+    },
+    {
+      "id": "basic-agianan",
+      "image": "pw-02",
+      "word": "agianan",
+      "meaning": "path",
+      "kind": "Place",
+      "phrase": "ang agianan",
+      "translation": "the path",
+      "note": "Ang points out the path. Sa agianan tells you where someone walks.",
+      "extra": [
+        "sa",
+        "parke"
+      ],
+      "alt": "A brick path winds between flower beds.",
+      "focus": "agianan",
+      "context": false
+    },
+    {
+      "id": "basic-kahoy",
+      "image": "pw-05",
+      "word": "kahoy",
+      "meaning": "tree",
+      "kind": "Noun",
+      "phrase": "sa kahoy",
+      "translation": "in the tree",
+      "note": "Here sa names the place where you can find the birds.",
+      "extra": [
+        "ang",
+        "agianan"
+      ],
+      "alt": "A single broad tree casts shade on the grass.",
+      "focus": "kahoy",
+      "context": false
+    },
+    {
+      "id": "basic-iro",
+      "image": "pw-09",
+      "word": "iro",
+      "meaning": "dog",
+      "kind": "Noun",
+      "phrase": "ang iro",
+      "translation": "the dog",
+      "note": "Swap bata for iro in ang bata. The first word stays the same.",
+      "extra": [
+        "sa",
+        "bola"
+      ],
+      "alt": "A small white dog with brown ears and a red collar sits on the path.",
+      "focus": "iro",
+      "context": false
+    },
+    {
+      "id": "basic-bola",
+      "image": "pw-13",
+      "word": "bola",
+      "meaning": "ball",
+      "kind": "Noun",
+      "phrase": "ang bola",
+      "translation": "the ball",
+      "note": "Use ang bola when you mean the particular ball in the picture.",
+      "extra": [
+        "sa",
+        "iro"
+      ],
+      "alt": "A bright red ball rests on the lawn.",
+      "focus": "bola",
+      "context": false
+    },
+    {
+      "id": "basic-langgam",
+      "image": "pw-06",
+      "word": "langgam",
+      "meaning": "bird",
+      "kind": "Noun",
+      "phrase": "duha ka langgam",
+      "translation": "two birds",
+      "note": "Ka links duha to what you are counting, just as in duha ka isda.",
+      "extra": [
+        "usa",
+        "mga"
+      ],
+      "alt": "Two blue birds perch side by side on a branch.",
+      "focus": "langgam",
+      "context": false
+    },
+    {
+      "id": "basic-bulak",
+      "image": "lesson2-yellow",
+      "word": "bulak",
+      "meaning": "flower",
+      "kind": "Noun",
+      "phrase": "ang bulak",
+      "translation": "the flower",
+      "note": "To point out several flowers, add mga before bulak.",
+      "extra": [
+        "sa",
+        "kahoy"
+      ],
+      "alt": "One yellow hibiscus blooms against green leaves.",
+      "focus": "bulak",
+      "context": false
+    },
+    {
+      "id": "basic-pula",
+      "image": "lesson2-redbird",
+      "word": "pula",
+      "meaning": "red",
+      "kind": "Color",
+      "phrase": "pula nga langgam",
+      "translation": "a red bird",
+      "note": "Nga links a color to a noun. Try pula nga bola for “a red ball.”",
+      "extra": [
+        "ka",
+        "puti"
+      ],
+      "alt": "A scarlet bird sits on a branch among green leaves.",
+      "focus": "pula",
+      "context": true
+    },
+    {
+      "id": "basic-puti",
+      "image": "pw-12",
+      "word": "puti",
+      "meaning": "white",
+      "kind": "Color",
+      "phrase": "puti nga bulak",
+      "translation": "a white flower",
+      "note": "Puti nga bulak names a flower. Puti ang bulak says that the flower is white.",
+      "extra": [
+        "pula",
+        "ka"
+      ],
+      "alt": "A white hibiscus stands out against green leaves.",
+      "focus": "puti",
+      "context": true
+    },
+    {
+      "id": "basic-sila",
+      "image": "pw-04",
+      "word": "sila",
+      "meaning": "they",
+      "kind": "Pronoun",
+      "phrase": "Naglakaw sila.",
+      "translation": "They’re walking.",
+      "note": "Switch siya to sila when more than one person is walking.",
+      "extra": [
+        "siya",
+        "nagdagan"
+      ],
+      "alt": "All three friends walk along the path together.",
+      "focus": "sila",
+      "context": true
+    },
+    {
+      "id": "basic-naglakaw",
+      "image": "ps-02",
+      "word": "naglakaw",
+      "meaning": "is walking",
+      "kind": "Action",
+      "phrase": "Naglakaw siya.",
+      "translation": "He’s walking.",
+      "note": "The ending lakaw gives the action. Keep siya and change the action on the next card.",
+      "extra": [
+        "nagdagan",
+        "sila"
+      ],
+      "alt": "Lito strolls along a brick path.",
+      "focus": "naglakaw",
+      "context": false
+    },
+    {
+      "id": "basic-nagdagan",
+      "image": "ps-03",
+      "word": "nagdagan",
+      "meaning": "is running",
+      "kind": "Action",
+      "phrase": "Nagdagan siya.",
+      "translation": "She’s running.",
+      "note": "Compare naglakaw with nagdagan. Both begin with nag- and describe movement in progress.",
+      "extra": [
+        "naglakaw",
+        "sila"
+      ],
+      "alt": "Nica races across the lawn.",
+      "focus": "nagdagan",
+      "context": false
+    },
+    {
+      "id": "basic-naglukso",
+      "image": "p-05",
+      "word": "naglukso",
+      "meaning": "is jumping",
+      "kind": "Action",
+      "phrase": "Naglukso ang bata.",
+      "translation": "The child is jumping.",
+      "note": "Ang bata names the jumper. Replace it with siya to say “He’s jumping.”",
+      "extra": [
+        "sa",
+        "nagdagan"
+      ],
+      "alt": "Lito runs along a path beneath the flowering tree.",
+      "focus": "naglukso",
+      "context": false
+    },
+    {
+      "id": "basic-nagkanta",
+      "image": "p-16",
+      "word": "nagkanta",
+      "meaning": "is singing",
+      "kind": "Action",
+      "phrase": "Nagkanta ang bata.",
+      "translation": "The child is singing.",
+      "note": "Look for kanta after nag-. Change the singer to ang langgam, “the bird.”",
+      "extra": [
+        "nagsayaw",
+        "langgam"
+      ],
+      "alt": "Lito sings into a microphone at sunset.",
+      "focus": "nagkanta",
+      "context": false
+    },
+    {
+      "id": "basic-nagsayaw",
+      "image": "p-09",
+      "word": "nagsayaw",
+      "meaning": "is dancing",
+      "kind": "Action",
+      "phrase": "Nagsayaw ang bata.",
+      "translation": "The child is dancing.",
+      "note": "Change nagkanta to nagsayaw to switch from singing to dancing.",
+      "extra": [
+        "nagkanta",
+        "sa"
+      ],
+      "alt": "Nica runs along a path by the gazebo.",
+      "focus": "nagsayaw",
+      "context": false
+    }
+  ],
+  "sentences": [
+    {
+      "id": "basic-s1",
+      "level": 1,
+      "image": "p-04",
+      "phrase": "Nagkanta siya.",
+      "translation": "She’s singing.",
+      "kind": "Singing",
+      "focus": "Nagkanta",
+      "note": "Listen for kanta in nagkanta. Siya refers to Maya in this picture.",
+      "extra": [
+        "nagsayaw",
+        "sila"
+      ],
+      "alt": "Maya sings into a microphone in the sunny park."
+    },
+    {
+      "id": "basic-s2",
+      "level": 1,
+      "image": "p-07",
+      "phrase": "Nagsayaw siya.",
+      "translation": "She’s dancing.",
+      "kind": "Dancing",
+      "focus": "Nagsayaw",
+      "note": "The first word changed. Siya still points to Maya.",
+      "extra": [
+        "nagkanta",
+        "sila"
+      ],
+      "alt": "Maya dances with an orange ribbon beside a radio beneath the flowering tree."
+    },
+    {
+      "id": "basic-s3",
+      "level": 1,
+      "image": "p-10",
+      "phrase": "Naglukso siya.",
+      "translation": "She’s jumping.",
+      "kind": "Jumping",
+      "focus": "Naglukso",
+      "note": "All three actions begin with nag-. Here lukso tells us that Maya is jumping.",
+      "extra": [
+        "naglakaw",
+        "sila"
+      ],
+      "alt": "Maya jumps over a puddle with both arms in the air by the gazebo."
+    },
+    {
+      "id": "basic-s4",
+      "level": 2,
+      "image": "lesson2-maya",
+      "phrase": "Naglakaw ang bata.",
+      "translation": "The child is walking.",
+      "kind": "One walker",
+      "focus": "ang bata",
+      "note": "Ang bata identifies the child. You can also say Naglakaw siya.",
+      "extra": [
+        "nagdagan",
+        "sa"
+      ],
+      "alt": "Maya takes an easy step across the sunlit lawn."
+    },
+    {
+      "id": "basic-s5",
+      "level": 2,
+      "image": "ps-31",
+      "phrase": "Naglakaw ang mga bata.",
+      "translation": "The children are walking.",
+      "kind": "Several walkers",
+      "focus": "mga",
+      "note": "Insert mga to change one child into several. Naglakaw stays the same.",
+      "extra": [
+        "duha",
+        "ka"
+      ],
+      "alt": "The friends head home as the sun sets beyond the gate."
+    },
+    {
+      "id": "basic-s6",
+      "level": 2,
+      "image": "ps-32",
+      "phrase": "Nagdagan sila.",
+      "translation": "They’re running.",
+      "kind": "A group",
+      "focus": "sila",
+      "note": "Sila can stand in for ang mga bata. The group has picked up speed.",
+      "extra": [
+        "naglakaw",
+        "siya"
+      ],
+      "alt": "The friends come back through the park gate with their ball in the morning."
+    },
+    {
+      "id": "basic-s7",
+      "level": 3,
+      "image": "lesson2-redball",
+      "phrase": "Pula ang bola.",
+      "translation": "The ball is red.",
+      "kind": "A color",
+      "focus": "Pula",
+      "note": "Say the color first, then ang and the thing you are describing.",
+      "extra": [
+        "puti",
+        "bulak"
+      ],
+      "alt": "A single red rubber ball rests in short grass."
+    },
+    {
+      "id": "basic-s8",
+      "level": 3,
+      "image": "lesson2-white",
+      "phrase": "Puti ang bulak.",
+      "translation": "The flower is white.",
+      "kind": "Another color",
+      "focus": "Puti",
+      "note": "Compare puti nga bulak, “a white flower,” with Puti ang bulak, “The flower is white.”",
+      "extra": [
+        "pula",
+        "bola"
+      ],
+      "alt": "A large white hibiscus blooms in the sun."
+    },
+    {
+      "id": "basic-s9",
+      "level": 3,
+      "image": "lesson2-pair",
+      "phrase": "Pula ang bola ug puti ang bulak.",
+      "translation": "The ball is red and the flower is white.",
+      "kind": "Joining descriptions",
+      "focus": "ug",
+      "note": "Ug joins the two sentences you just learned. See if you can find each one.",
+      "extra": [
+        "nga",
+        "sa"
+      ],
+      "alt": "A red ball sits beside a white hibiscus.",
+      "alternatives": [
+        "Puti ang bulak ug pula ang bola."
+      ]
+    },
+    {
+      "id": "basic-s10",
+      "level": 4,
+      "image": "lesson2-nica",
+      "phrase": "Naglakaw siya sa agianan.",
+      "translation": "She’s walking along the path.",
+      "kind": "Adding a place",
+      "focus": "sa agianan",
+      "note": "Start with Naglakaw siya. Add sa agianan to say where.",
+      "extra": [
+        "nagdagan",
+        "sila"
+      ],
+      "alt": "Nica walks along the winding brick path.",
+      "alternatives": [
+        "Sa agianan siya naglakaw."
+      ]
+    },
+    {
+      "id": "basic-s11",
+      "level": 4,
+      "image": "pw-18",
+      "phrase": "Naglukso ang iro sa parke.",
+      "translation": "The dog is jumping in the park.",
+      "kind": "Changing the jumper",
+      "focus": "sa parke",
+      "note": "Replace ang bata with ang iro. Then add sa parke.",
+      "extra": [
+        "naglakaw",
+        "agianan"
+      ],
+      "alt": "The dog jumps over a shallow puddle.",
+      "alternatives": [
+        "Naglukso sa parke ang iro.",
+        "Sa parke naglukso ang iro."
+      ]
+    },
+    {
+      "id": "basic-s12",
+      "level": 4,
+      "image": "lesson2-twobirds",
+      "phrase": "Nagkanta ang duha ka langgam sa kahoy.",
+      "translation": "The two birds are singing in the tree.",
+      "kind": "Adding a number and place",
+      "focus": "duha ka langgam",
+      "note": "Read the line in three groups. Nagkanta gives the action, ang duha ka langgam names the singers, and sa kahoy gives their location.",
+      "extra": [
+        "usa",
+        "mga"
+      ],
+      "alt": "Two blue birds sing together on a branch.",
+      "alternatives": [
+        "Nagkanta sa kahoy ang duha ka langgam.",
+        "Sa kahoy nagkanta ang duha ka langgam."
+      ]
+    }
+  ],
+  "pictureGroups": [
+    [
+      "basic-s1",
+      "basic-s2",
+      "basic-s3"
+    ],
+    [
+      "basic-s4",
+      "basic-s5",
+      "basic-s6"
+    ],
+    [
+      "basic-s7",
+      "basic-s8",
+      "basic-s12"
+    ],
+    [
+      "basic-s9",
+      "basic-s10",
+      "basic-s11"
+    ]
+  ],
+  "wordPictureGroups": [
+    [
+      "basic-parke",
+      "basic-iro",
+      "basic-pula",
+      "basic-nagkanta"
+    ],
+    [
+      "basic-agianan",
+      "basic-bola",
+      "basic-puti",
+      "basic-naglukso"
+    ],
+    [
+      "basic-sila",
+      "basic-langgam",
+      "basic-nagsayaw",
+      "basic-kahoy"
+    ],
+    [
+      "basic-naglakaw",
+      "basic-nagdagan",
+      "basic-bulak"
+    ]
+  ]
+}
