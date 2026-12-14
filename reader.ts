@@ -75,7 +75,7 @@ function match(r:Round,choice:Pick){
  if(r.pick.id===choice.id){add(r.done,choice.id);r.pick=null;return 'correct'}
  add(r.wrong,r.pick.id);r.miss=choice;return 'miss'
 }
-function tokens(s:string,language=pack.language){return s.normalize('NFC').toLocaleLowerCase(language).trim().replace(/[.!?,。？！“”]/gu,'').split(/\s+/u)}
+function tokens(s:string,language=pack.language){return s.normalize('NFC').toLocaleLowerCase(language).trim().replace(/[.!?,。？！„“”]/gu,'').split(/\s+/u)}
 function needed(e:Entry,language=pack.language){return e.parts||tokens(e.phrase,language)}
 function newTurn(e:Entry,extras:boolean,language=pack.language):BankTurn{
  const answer=needed(e,language);

@@ -2,7 +2,7 @@
 
 ## Teaching priorities
 
-Start with simple mode. The original **Sa baybayon** grid is Cebuano Lesson 1 and the model for a quick first pass. Keep it easy to reach and usable on its own. Plan for a simple lesson and a richer story in each setting. Show the Beginner and Full story selector only when both are ready. Hungarian Lesson 1 currently has Beginner alone. Keep Beginner first, use a distinct route for each format, and preserve independent progress. The separate beach story URL remains available for existing links.
+Start with simple mode. The original **Sa baybayon** grid is Cebuano Lesson 1 and the model for a quick first pass. Keep it easy to reach and usable on its own. Plan for a simple lesson and a richer story in each setting. Show the Beginner and Full story selector only when both are ready. The garden, beach and park each have both formats. List each lesson once in the lesson menu. Keep Beginner first, use a distinct route for each format, and preserve independent progress. The separate beach story URL remains available for existing links.
 
 - In simple mode, lead with pictures and short text in the language being learned. Show English immediately underneath by default and keep the translation toggle. Move from short familiar patterns to one change at a time, then combine them. The current lessons use 15 words and four groups of three sentences.
 - Use vocabulary introduced in the same or earlier simple lessons in that language for new examples, exercises and extra tiles. A story-only word does not count as taught. Cebuano Lesson 1 has a legacy set of additional forms documented in the sample glossary. Preserve the original lesson when working on later ones.
@@ -18,6 +18,8 @@ Start with simple mode. The original **Sa baybayon** grid is Cebuano Lesson 1 an
 - Put portraits, biographies and examples in `cast`. Put any introductory note in `castIntro`. Use `properNames` for names without a cast card. Keep language-specific copy in the pack.
 - For an inflected word taught with its base, list the complete spelling, highlighted portion and meaning in the base entry’s `forms`. The lesson controls the examples and accepted orders. A form is a whole word in the tile bank. Reserve `parts` for the separate prefix and root exercise in the Cebuano park story.
 - Hungarian **A kertben** follows Lili and Cirmos. Compare `kertben` with `kosárban`, and the color description `A kosár zöld.` with the location `A cica a kosárban van.` Keep `a` and `az` distinct in translation matching. Set `context` on words that need a phrase for picture matching.
+- In the garden story, follow Lili’s apples into the basket, onto a plate and out of the way of Cirmos’s nap. Keep the contrast between `kosárba`, `kosárban` and `kosárból` available in word help. Give spoken questions Hungarian quotation marks in the reader and omit the punctuation from answer tiles. Check the repeated `két` tiles in Part 7.
+- Keep each four-card picture round easy to distinguish. The garden story separates the red apple from the red color card, and uses a blue watering can for the color and a butterfly for the example.
 
 ## Files and artwork
 

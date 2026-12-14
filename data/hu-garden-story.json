@@ -1,0 +1,1504 @@
+{
+  "title": "A kertben",
+  "titleTranslation": "In the garden",
+  "language": "hu",
+  "target": "Hungarian",
+  "base": "English",
+  "baseLanguage": "en",
+  "ordinal": 1,
+  "cover": "hu-garden",
+  "cast": [
+    {
+      "name": "Lili",
+      "portrait": "hu-w-09",
+      "bio": "Lili knows just where to find a red apple and a green one.",
+      "examples": [
+        {
+          "text": "Lili kinyitja a kaput.",
+          "focus": "Lili",
+          "translation": "Lili opens the gate."
+        }
+      ]
+    },
+    {
+      "name": "Cirmos",
+      "portrait": "hu-w-01",
+      "bio": "Cirmos loves chasing anything that flutters. A little bell hangs from his red collar.",
+      "examples": [
+        {
+          "text": "Cirmos Lili után fut.",
+          "focus": "Cirmos",
+          "translation": "Cirmos runs after Lili."
+        }
+      ]
+    }
+  ],
+  "id": "hu-garden-story-1",
+  "variant": "Full story",
+  "route": "hu-garden-story",
+  "levels": [
+    "Through the gate",
+    "One red, one green",
+    "Into the basket",
+    "A flash of blue",
+    "Time for a snack",
+    "Where did Cirmos go?",
+    "A little jingle",
+    "A very small bed"
+  ],
+  "chapters": [
+    {
+      "title": "Through the gate",
+      "tip": "Look at the last letter. Kertbe tells you where Lili is going. Kertben tells you where she is.",
+      "a": "Lili a kertbe fut.",
+      "enA": "Lili runs into the garden.",
+      "b": "Lili a kertben fut.",
+      "enB": "Lili runs in the garden."
+    },
+    {
+      "title": "One red, one green",
+      "tip": "Watch alma become almát when the apple is what Lili picks. The color word piros stays the same.",
+      "a": "Az alma piros.",
+      "enA": "The apple is red.",
+      "b": "Lili leszed egy piros almát.",
+      "enB": "Lili picks a red apple."
+    },
+    {
+      "title": "Into the basket",
+      "tip": "Follow the apple. Kosárba gives its destination. Kosárban gives its new location.",
+      "a": "Lili almát tesz a kosárba.",
+      "enA": "Lili puts an apple into the basket.",
+      "b": "Az alma a kosárban van.",
+      "enB": "The apple is in the basket."
+    },
+    {
+      "title": "A flash of blue",
+      "tip": "First Cirmos spots a butterfly. Once we know which one, the article and the verb both change.",
+      "a": "Cirmos egy lepkét néz.",
+      "enA": "Cirmos is watching a butterfly.",
+      "b": "Cirmos a lepkét nézi.",
+      "enB": "Cirmos is watching the butterfly."
+    },
+    {
+      "title": "Time for a snack",
+      "tip": "Lili takes both apples out. Compare the endings on kosár as the apples go in and come back out.",
+      "a": "Lili a kosárba teszi az almát.",
+      "enA": "Lili puts the apple into the basket.",
+      "b": "Lili kiveszi az almát a kosárból.",
+      "enB": "Lili takes the apple out of the basket."
+    },
+    {
+      "title": "Where did Cirmos go?",
+      "tip": "Lili starts calling. Use van to ask about Cirmos and vagy to ask him directly.",
+      "a": "Hol van Cirmos?",
+      "enA": "Where is Cirmos?",
+      "b": "Cirmos, hol vagy?",
+      "enB": "Cirmos, where are you?"
+    },
+    {
+      "title": "A little jingle",
+      "tip": "A sound gives Cirmos away. Look at the difference between going up to the basket and peeking out of it.",
+      "a": "Lili a kosárhoz lép.",
+      "enA": "Lili steps up to the basket.",
+      "b": "Cirmos kikukucskál a kosárból.",
+      "enB": "Cirmos peeks out of the basket."
+    },
+    {
+      "title": "A very small bed",
+      "tip": "Watch Cirmos’s eyes. Elalszik names the moment sleep begins. Alszik describes what happens next.",
+      "a": "Cirmos elalszik.",
+      "enA": "Cirmos falls asleep.",
+      "b": "Cirmos alszik.",
+      "enB": "Cirmos is asleep."
+    }
+  ],
+  "words": [
+    {
+      "id": "hu-story-w01",
+      "image": "hu-w-04",
+      "level": 1,
+      "kind": "Place",
+      "word": "kert",
+      "meaning": "garden",
+      "phrase": "a kertben",
+      "translation": "in the garden",
+      "focus": "kert",
+      "note": "The ending -ben puts us inside the garden. Take away the final n to show movement into it.",
+      "extra": [
+        "kertbe",
+        "az"
+      ],
+      "alt": "A path winds through a cottage garden inside a blue fence.",
+      "forms": [
+        {
+          "word": "kertbe",
+          "focus": "be",
+          "meaning": "into a garden"
+        },
+        {
+          "word": "kertben",
+          "focus": "ben",
+          "meaning": "in a garden"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w02",
+      "image": "hu-story-w02",
+      "level": 1,
+      "kind": "Object",
+      "word": "kapu",
+      "meaning": "gate",
+      "phrase": "a kapu",
+      "translation": "the gate",
+      "focus": "kapu",
+      "note": "Kapu names the gate. Notice the extra t in kaput when Lili opens it.",
+      "extra": [
+        "az",
+        "fa"
+      ],
+      "alt": "A closed blue picket gate stands between pink hollyhocks.",
+      "forms": [
+        {
+          "word": "kaput",
+          "focus": "t",
+          "meaning": "gate as the object"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w03",
+      "image": "hu-w-02",
+      "level": 1,
+      "kind": "Fruit",
+      "word": "alma",
+      "meaning": "apple",
+      "phrase": "az alma",
+      "translation": "the apple",
+      "focus": "alma",
+      "note": "Alma begins with a vowel, so the word for “the” is az. In almát, the last a lengthens to á before t.",
+      "extra": [
+        "a",
+        "kert"
+      ],
+      "alt": "One glossy red apple with a leaf on its stem.",
+      "forms": [
+        {
+          "word": "almát",
+          "focus": "át",
+          "meaning": "apple as the object"
+        },
+        {
+          "word": "almába",
+          "focus": "ába",
+          "meaning": "into an apple"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w04",
+      "image": "hu-w-09",
+      "level": 1,
+      "kind": "Action",
+      "word": "fut",
+      "meaning": "runs",
+      "phrase": "Lili fut.",
+      "translation": "Lili runs.",
+      "focus": "fut",
+      "note": "Fut tells us how Lili moves. Add be- to make befut, “runs in.”",
+      "extra": [
+        "ül",
+        "van"
+      ],
+      "alt": "Lili runs to the right, both red shoes off the grass.",
+      "forms": [
+        {
+          "word": "befut",
+          "focus": "be",
+          "meaning": "runs in"
+        }
+      ],
+      "alternatives": [
+        "Fut Lili."
+      ]
+    },
+    {
+      "id": "hu-story-w05",
+      "image": "hu-w-05",
+      "level": 2,
+      "kind": "Plant",
+      "word": "fa",
+      "meaning": "tree",
+      "phrase": "az almafa",
+      "translation": "the apple tree",
+      "focus": "fa",
+      "note": "In almafa the last part tells you it is a tree. The first part tells you what grows on it.",
+      "extra": [
+        "a",
+        "kert"
+      ],
+      "alt": "A single apple tree spreads its branches over the lawn.",
+      "forms": [
+        {
+          "word": "almafa",
+          "focus": "alma",
+          "meaning": "apple tree"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w06",
+      "image": "hu-w-01",
+      "level": 2,
+      "kind": "Animal",
+      "word": "cica",
+      "meaning": "kitten",
+      "phrase": "A cica ül.",
+      "translation": "The kitten is sitting.",
+      "focus": "cica",
+      "note": "Cica is an affectionate name for a cat. Our kitten is called Cirmos.",
+      "extra": [
+        "az",
+        "fut"
+      ],
+      "alt": "Cirmos, a little silver tabby with a red collar, sits among daisies.",
+      "forms": [
+        {
+          "word": "cicát",
+          "focus": "át",
+          "meaning": "kitten as the object"
+        }
+      ],
+      "alternatives": [
+        "Ül a cica."
+      ]
+    },
+    {
+      "id": "hu-story-w07",
+      "image": "hu-w-06",
+      "level": 2,
+      "kind": "Color",
+      "word": "piros",
+      "meaning": "red",
+      "phrase": "a piros alma",
+      "translation": "the red apple",
+      "focus": "piros",
+      "note": "A goes with the next sound. Compare az alma with a piros alma.",
+      "extra": [
+        "az",
+        "zöld"
+      ],
+      "alt": "A bright red strawberry ripens on the plant.",
+      "exampleImage": {
+        "image": "hu-s-04",
+        "alt": "One bright red apple hangs from a branch."
+      }
+    },
+    {
+      "id": "hu-story-w08",
+      "image": "hu-w-07",
+      "level": 2,
+      "kind": "Color",
+      "word": "zöld",
+      "meaning": "green",
+      "phrase": "Az alma zöld.",
+      "translation": "The apple is green.",
+      "focus": "zöld",
+      "note": "A leaf and an apple can have this color. To say “green apple,” put zöld first.",
+      "extra": [
+        "piros",
+        "van"
+      ],
+      "alt": "Sunlight shines through one green leaf.",
+      "alternatives": [
+        "Zöld az alma."
+      ],
+      "exampleImage": {
+        "image": "hu-s-05",
+        "alt": "One green apple hangs from a branch."
+      }
+    },
+    {
+      "id": "hu-story-w09",
+      "image": "hu-w-03",
+      "level": 3,
+      "kind": "Object",
+      "word": "kosár",
+      "meaning": "basket",
+      "phrase": "a zöld kosár",
+      "translation": "the green basket",
+      "focus": "kosár",
+      "note": "The ending changes as the apples go into the basket and come back out. Open Compare word forms to follow their path.",
+      "extra": [
+        "az",
+        "piros"
+      ],
+      "alt": "An empty green wicker basket with a curved handle.",
+      "forms": [
+        {
+          "word": "kosarat",
+          "focus": "arat",
+          "meaning": "basket as the object"
+        },
+        {
+          "word": "kosárba",
+          "focus": "ba",
+          "meaning": "into a basket"
+        },
+        {
+          "word": "kosárban",
+          "focus": "ban",
+          "meaning": "in a basket"
+        },
+        {
+          "word": "kosárból",
+          "focus": "ból",
+          "meaning": "out of a basket"
+        },
+        {
+          "word": "kosárhoz",
+          "focus": "hoz",
+          "meaning": "to a basket"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w10",
+      "image": "hu-w-08",
+      "level": 3,
+      "kind": "Number",
+      "word": "két",
+      "meaning": "two",
+      "phrase": "két alma",
+      "translation": "two apples",
+      "focus": "két",
+      "note": "Count the cherries, then count the apples in the example. After két, keep alma singular.",
+      "extra": [
+        "az",
+        "almát"
+      ],
+      "alt": "Two red cherries joined at their stems.",
+      "exampleImage": {
+        "image": "hu-s-08",
+        "alt": "A red apple and a green apple sit together inside the green basket."
+      }
+    },
+    {
+      "id": "hu-story-w11",
+      "image": "hu-story-w11",
+      "level": 3,
+      "kind": "Action",
+      "word": "tesz",
+      "meaning": "puts",
+      "phrase": "Lili almát tesz a kosárba.",
+      "translation": "Lili puts an apple into the basket.",
+      "focus": "tesz",
+      "note": "Almát names what goes in. A kosárba tells us where it goes.",
+      "extra": [
+        "alma",
+        "kosárban"
+      ],
+      "alt": "Lili lowers a green apple into the green wicker basket.",
+      "forms": [
+        {
+          "word": "teszi",
+          "focus": "i",
+          "meaning": "puts it"
+        },
+        {
+          "word": "beleteszi",
+          "focus": "bele",
+          "meaning": "puts it in"
+        }
+      ],
+      "alternatives": [
+        "Lili a kosárba tesz almát.",
+        "A kosárba Lili almát tesz."
+      ],
+      "context": true
+    },
+    {
+      "id": "hu-story-w12",
+      "image": "hu-story-w12",
+      "level": 3,
+      "kind": "Object",
+      "word": "pad",
+      "meaning": "bench",
+      "phrase": "a pad",
+      "translation": "the bench",
+      "focus": "pad",
+      "note": "A pad is the bench itself. Padon tells us that something rests on it.",
+      "extra": [
+        "az",
+        "fa"
+      ],
+      "alt": "A long wooden bench stands empty under an apple tree.",
+      "forms": [
+        {
+          "word": "padon",
+          "focus": "on",
+          "meaning": "on a bench"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w13",
+      "image": "hu-story-w13",
+      "level": 4,
+      "kind": "Animal",
+      "word": "lepke",
+      "meaning": "butterfly",
+      "phrase": "a lepke",
+      "translation": "the butterfly",
+      "focus": "lepke",
+      "note": "Compare lepke and lepkét. The final e lengthens to é before the object ending.",
+      "extra": [
+        "az",
+        "cica"
+      ],
+      "alt": "A single blue butterfly spreads its wings on a leaf.",
+      "forms": [
+        {
+          "word": "lepkét",
+          "focus": "ét",
+          "meaning": "butterfly as the object"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w14",
+      "image": "hu-story-w14",
+      "level": 4,
+      "kind": "Plant",
+      "word": "virág",
+      "meaning": "flower",
+      "phrase": "a virág",
+      "translation": "the flower",
+      "focus": "virág",
+      "note": "Add -ra to point to the surface where the butterfly lands.",
+      "extra": [
+        "az",
+        "kert"
+      ],
+      "alt": "A single pink hollyhock blossom fills the picture.",
+      "forms": [
+        {
+          "word": "virágra",
+          "focus": "ra",
+          "meaning": "onto a flower"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w15",
+      "image": "hu-story-w15",
+      "level": 4,
+      "kind": "Color",
+      "word": "kék",
+      "meaning": "blue",
+      "phrase": "a kék lepke",
+      "translation": "the blue butterfly",
+      "focus": "kék",
+      "note": "The watering can and the butterfly share this color. Kék goes before the thing it describes.",
+      "extra": [
+        "az",
+        "piros"
+      ],
+      "alt": "A bright blue watering can stands in the garden.",
+      "exampleImage": {
+        "image": "hu-story-w13",
+        "alt": "A single blue butterfly spreads its wings on a leaf."
+      }
+    },
+    {
+      "id": "hu-story-w16",
+      "image": "hu-story-w16",
+      "level": 4,
+      "kind": "Action",
+      "word": "nézi",
+      "meaning": "is watching",
+      "phrase": "Cirmos az almát nézi.",
+      "translation": "Cirmos is looking at the apple.",
+      "focus": "nézi",
+      "note": "Use nézi with a particular apple, az almát. For an unspecified apple, try egy almát néz.",
+      "extra": [
+        "alma",
+        "a"
+      ],
+      "alt": "Cirmos bends down to look closely at a red apple.",
+      "forms": [
+        {
+          "word": "néz",
+          "focus": "néz",
+          "meaning": "looks at something"
+        }
+      ],
+      "alternatives": [
+        "Cirmos nézi az almát.",
+        "Az almát nézi Cirmos.",
+        "Az almát Cirmos nézi."
+      ]
+    },
+    {
+      "id": "hu-story-w17",
+      "image": "hu-story-w17",
+      "level": 5,
+      "kind": "Object",
+      "word": "asztal",
+      "meaning": "table",
+      "phrase": "az asztal",
+      "translation": "the table",
+      "focus": "asztal",
+      "note": "Asztal begins with a vowel. Add -hoz to say that someone goes up to the table.",
+      "extra": [
+        "a",
+        "pad"
+      ],
+      "alt": "An empty square wooden garden table stands on four legs.",
+      "forms": [
+        {
+          "word": "asztalhoz",
+          "focus": "hoz",
+          "meaning": "to a table"
+        },
+        {
+          "word": "asztalon",
+          "focus": "on",
+          "meaning": "on a table"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w18",
+      "image": "hu-story-w18",
+      "level": 5,
+      "kind": "Object",
+      "word": "tányér",
+      "meaning": "plate",
+      "phrase": "A tányér az asztalon van.",
+      "translation": "The plate is on the table.",
+      "focus": "tányér",
+      "note": "Tányérra ends in two r’s. The first belongs to tányér, and the second starts -ra.",
+      "extra": [
+        "kosárba",
+        "ül"
+      ],
+      "alt": "A white plate with a blue rim rests on the wooden table.",
+      "forms": [
+        {
+          "word": "tányérra",
+          "focus": "ra",
+          "meaning": "onto a plate"
+        }
+      ],
+      "alternatives": [
+        "Az asztalon van a tányér.",
+        "Az asztalon a tányér van."
+      ]
+    },
+    {
+      "id": "hu-story-w19",
+      "image": "hu-story-w19",
+      "level": 5,
+      "kind": "State",
+      "word": "tele",
+      "meaning": "full",
+      "phrase": "A kosár tele van.",
+      "translation": "The basket is full.",
+      "focus": "tele",
+      "note": "The apples reach the rim. Learn tele van as a pair meaning “is full.”",
+      "extra": [
+        "két",
+        "ül"
+      ],
+      "alt": "A green basket is filled to the brim with red apples.",
+      "alternatives": [
+        "Tele van a kosár."
+      ]
+    },
+    {
+      "id": "hu-story-w20",
+      "image": "hu-w-10",
+      "level": 5,
+      "kind": "Action",
+      "word": "ül",
+      "meaning": "sits",
+      "phrase": "Lili ül.",
+      "translation": "Lili sits.",
+      "focus": "ül",
+      "note": "Cirmos sat under a tree earlier. Here Lili takes a seat.",
+      "extra": [
+        "fut",
+        "alszik"
+      ],
+      "alt": "Lili sits on a wooden stool under an apple tree.",
+      "alternatives": [
+        "Ül Lili."
+      ]
+    },
+    {
+      "id": "hu-story-w21",
+      "image": "hu-w-14",
+      "level": 6,
+      "kind": "Question",
+      "word": "hol",
+      "meaning": "where",
+      "context": true,
+      "phrase": "Hol van Lili?",
+      "translation": "Where is Lili?",
+      "focus": "hol",
+      "note": "You can see her peeking out from behind the tree. Hol asks for a place.",
+      "extra": [
+        "ül",
+        "két"
+      ],
+      "alt": "Lili peeks from behind a tree trunk.",
+      "alternatives": [
+        "Lili hol van?"
+      ]
+    },
+    {
+      "id": "hu-story-w22",
+      "image": "hu-story-w22",
+      "level": 6,
+      "kind": "Position",
+      "word": "alatt",
+      "meaning": "under",
+      "context": true,
+      "phrase": "A cica a pad alatt ül.",
+      "translation": "The kitten sits under the bench.",
+      "focus": "alatt",
+      "note": "Put the landmark first and alatt after it. Compare a fa alatt and a pad alatt.",
+      "extra": [
+        "mögött",
+        "fut"
+      ],
+      "alt": "Cirmos sits in the shade beneath the wooden bench.",
+      "alternatives": [
+        "A pad alatt ül a cica.",
+        "A pad alatt a cica ül.",
+        "A cica ül a pad alatt.",
+        "Ül a cica a pad alatt."
+      ]
+    },
+    {
+      "id": "hu-story-w23",
+      "image": "hu-story-w23",
+      "level": 6,
+      "kind": "Position",
+      "word": "mögött",
+      "meaning": "behind",
+      "context": true,
+      "phrase": "Lili a kapu mögött van.",
+      "translation": "Lili is behind the gate.",
+      "focus": "mögött",
+      "note": "The gate hides most of Lili. Kapu comes before mögött.",
+      "extra": [
+        "alatt",
+        "az"
+      ],
+      "alt": "Lili peeks over the top of the closed blue gate.",
+      "alternatives": [
+        "A kapu mögött van Lili.",
+        "A kapu mögött Lili van."
+      ]
+    },
+    {
+      "id": "hu-story-w24",
+      "image": "hu-story-w24",
+      "level": 6,
+      "kind": "Action",
+      "word": "keresi",
+      "meaning": "is looking for",
+      "phrase": "Lili a cicát keresi.",
+      "translation": "Lili is looking for the kitten.",
+      "focus": "keresi",
+      "note": "Keresi includes the idea of “for.” A cicát tells us whom she wants to find.",
+      "extra": [
+        "cica",
+        "ül"
+      ],
+      "alt": "Lili parts the leaves of flowering plants to look for Cirmos.",
+      "alternatives": [
+        "Lili keresi a cicát.",
+        "A cicát keresi Lili.",
+        "A cicát Lili keresi."
+      ]
+    },
+    {
+      "id": "hu-story-w25",
+      "image": "hu-story-w25",
+      "level": 7,
+      "kind": "Body",
+      "word": "fül",
+      "meaning": "ear",
+      "phrase": "egy fül",
+      "translation": "one ear",
+      "focus": "fül",
+      "note": "Fül has a short ü. You still say fül when counting two ears, két fül.",
+      "extra": [
+        "az",
+        "piros"
+      ],
+      "alt": "One pointed gray kitten ear with a pink center."
+    },
+    {
+      "id": "hu-story-w26",
+      "image": "hu-story-w26",
+      "level": 7,
+      "kind": "Object",
+      "word": "csengő",
+      "meaning": "bell",
+      "phrase": "a csengő",
+      "translation": "the bell",
+      "focus": "csengő",
+      "note": "That last vowel is a long ő. This little bell is on Cirmos’s collar.",
+      "extra": [
+        "az",
+        "két"
+      ],
+      "alt": "A round gold bell hangs from a little red collar on the bench.",
+      "forms": [
+        {
+          "word": "csengőt",
+          "focus": "t",
+          "meaning": "bell as the object"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w27",
+      "image": "hu-story-w27",
+      "level": 7,
+      "kind": "Action",
+      "word": "hall",
+      "meaning": "hears",
+      "phrase": "Lili egy csengőt hall.",
+      "translation": "Lili hears a bell.",
+      "focus": "hall",
+      "note": "Hall ends in two l’s. The extra t on csengőt marks what Lili hears.",
+      "extra": [
+        "csengő",
+        "ül"
+      ],
+      "alt": "Lili cups one hand behind her ear and listens.",
+      "alternatives": [
+        "Lili hall egy csengőt.",
+        "Egy csengőt hall Lili."
+      ]
+    },
+    {
+      "id": "hu-story-w28",
+      "image": "hu-story-w28",
+      "level": 7,
+      "kind": "Plant",
+      "word": "fű",
+      "meaning": "grass",
+      "phrase": "a fű",
+      "translation": "the grass",
+      "focus": "fű",
+      "note": "Compare fű, “grass,” with fül, “ear.” The vowel in fű is longer. In fűben it stays long.",
+      "extra": [
+        "az",
+        "két"
+      ],
+      "alt": "Sunlight catches drops of dew on green grass.",
+      "forms": [
+        {
+          "word": "fűben",
+          "focus": "ben",
+          "meaning": "in the grass"
+        }
+      ]
+    },
+    {
+      "id": "hu-story-w29",
+      "image": "hu-w-11",
+      "level": 8,
+      "kind": "Action",
+      "word": "alszik",
+      "meaning": "is sleeping",
+      "phrase": "A cica alszik.",
+      "translation": "The kitten is sleeping.",
+      "focus": "alszik",
+      "note": "Follow the sound from alszik to elalszik. Adding el- here gives “falls asleep.”",
+      "extra": [
+        "ül",
+        "fut"
+      ],
+      "alt": "Cirmos sleeps curled up on a blue cushion.",
+      "forms": [
+        {
+          "word": "elalszik",
+          "focus": "el",
+          "meaning": "falls asleep"
+        }
+      ],
+      "alternatives": [
+        "Alszik a cica."
+      ]
+    },
+    {
+      "id": "hu-story-w30",
+      "image": "hu-w-13",
+      "level": 8,
+      "kind": "Number",
+      "word": "egy",
+      "meaning": "one",
+      "phrase": "egy alma",
+      "translation": "one apple",
+      "focus": "egy",
+      "note": "Egy can mean “one” or “an.” Here we are counting the apples on the plate.",
+      "extra": [
+        "két",
+        "almát"
+      ],
+      "alt": "A single apple on a white plate."
+    },
+    {
+      "id": "hu-story-w31",
+      "image": "hu-story-w31",
+      "level": 8,
+      "kind": "Action",
+      "word": "mosolyog",
+      "meaning": "smiles",
+      "phrase": "Lili mosolyog.",
+      "translation": "Lili smiles.",
+      "focus": "mosolyog",
+      "note": "The last sound in mosolyog is g. Try the sentence again with Cirmos in place of Lili.",
+      "extra": [
+        "fut",
+        "ül"
+      ],
+      "alt": "Lili smiles broadly in the sunshine.",
+      "alternatives": [
+        "Mosolyog Lili."
+      ]
+    },
+    {
+      "id": "hu-story-w32",
+      "image": "hu-story-w32",
+      "level": 8,
+      "kind": "Manner",
+      "word": "csendben",
+      "meaning": "quietly",
+      "context": true,
+      "phrase": "Lili csendben van.",
+      "translation": "Lili is quiet.",
+      "focus": "csendben",
+      "note": "Csend means silence. With -ben, csendben can tell us how someone does something.",
+      "extra": [
+        "két",
+        "az"
+      ],
+      "alt": "Lili holds one finger to her lips.",
+      "alternatives": [
+        "Csendben van Lili."
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "hu-story-s01",
+      "image": "hu-story-s01",
+      "level": 1,
+      "kind": "Through the gate",
+      "phrase": "Lili kinyitja a kaput.",
+      "translation": "Lili opens the gate.",
+      "focus": "kaput",
+      "note": "Kapu gains a final t because the gate is what Lili opens.",
+      "extra": [
+        "kapu",
+        "az"
+      ],
+      "alt": "Lili pushes open the blue garden gate.",
+      "alternatives": [
+        "Kinyitja Lili a kaput."
+      ]
+    },
+    {
+      "id": "hu-story-s02",
+      "image": "hu-s-01",
+      "level": 1,
+      "kind": "Through the gate",
+      "phrase": "Lili befut a kertbe.",
+      "translation": "Lili runs into the garden.",
+      "focus": "kertbe",
+      "note": "Be- in befut points inward. The ending -be on kert gives the destination.",
+      "extra": [
+        "kertben",
+        "ül"
+      ],
+      "alt": "Lili runs toward us down the garden path.",
+      "alternatives": [
+        "Befut Lili a kertbe."
+      ]
+    },
+    {
+      "id": "hu-story-s03",
+      "image": "hu-s-02",
+      "level": 1,
+      "kind": "Through the gate",
+      "phrase": "Cirmos Lili után fut.",
+      "translation": "Cirmos runs after Lili.",
+      "focus": "Lili után",
+      "note": "Után follows the name in Hungarian. In English, “after” comes before the name.",
+      "extra": [
+        "ül",
+        "van"
+      ],
+      "alt": "Cirmos bounds across the grass with his paws stretched out.",
+      "alternatives": [
+        "Lili után fut Cirmos."
+      ]
+    },
+    {
+      "id": "hu-story-s04",
+      "image": "hu-s-07",
+      "level": 1,
+      "kind": "Through the gate",
+      "phrase": "A kertben két almafa van.",
+      "translation": "There are two apple trees in the garden.",
+      "focus": "almafa",
+      "note": "Put alma and fa together to make one word for an apple tree. Két already tells us how many.",
+      "extra": [
+        "kertbe",
+        "az"
+      ],
+      "alt": "Two apple trees stand side by side inside the garden fence.",
+      "alternatives": [
+        "Két almafa van a kertben."
+      ]
+    },
+    {
+      "id": "hu-story-s05",
+      "image": "hu-s-04",
+      "level": 2,
+      "kind": "One red, one green",
+      "phrase": "Az egyik alma piros.",
+      "translation": "One of the apples is red.",
+      "focus": "Az egyik",
+      "note": "Az egyik picks out one of a pair. We are about to meet the other one.",
+      "extra": [
+        "zöld",
+        "van"
+      ],
+      "alt": "One bright red apple hangs from a branch.",
+      "alternatives": [
+        "Piros az egyik alma."
+      ]
+    },
+    {
+      "id": "hu-story-s06",
+      "image": "hu-s-05",
+      "level": 2,
+      "kind": "One red, one green",
+      "phrase": "A másik alma zöld.",
+      "translation": "The other apple is green.",
+      "focus": "A másik",
+      "note": "Pair az egyik with a másik. The article changes because másik starts with m.",
+      "extra": [
+        "piros",
+        "az"
+      ],
+      "alt": "One green apple hangs from a branch.",
+      "alternatives": [
+        "Zöld a másik alma."
+      ]
+    },
+    {
+      "id": "hu-story-s07",
+      "image": "hu-story-s07",
+      "level": 2,
+      "kind": "One red, one green",
+      "phrase": "Lili leszed egy piros almát.",
+      "translation": "Lili picks a red apple.",
+      "focus": "almát",
+      "note": "Leszed means picking something off the plant. Only the noun in piros almát takes the object ending.",
+      "extra": [
+        "alma",
+        "zöld"
+      ],
+      "alt": "Lili reaches up to pick a red apple from a low branch.",
+      "alternatives": [
+        "Leszed Lili egy piros almát."
+      ]
+    },
+    {
+      "id": "hu-story-s08",
+      "image": "hu-s-03",
+      "level": 2,
+      "kind": "One red, one green",
+      "phrase": "Cirmos a fa alatt ül.",
+      "translation": "Cirmos sits under the tree.",
+      "focus": "a fa alatt",
+      "note": "Alatt comes after the thing above Cirmos. Here that is a fa, the tree.",
+      "extra": [
+        "fut",
+        "kertben"
+      ],
+      "alt": "Cirmos sits under the apple tree, looking up.",
+      "alternatives": [
+        "A fa alatt ül Cirmos.",
+        "A fa alatt Cirmos ül.",
+        "Cirmos ül a fa alatt.",
+        "Ül Cirmos a fa alatt."
+      ]
+    },
+    {
+      "id": "hu-story-s09",
+      "image": "hu-s-06",
+      "level": 3,
+      "kind": "Into the basket",
+      "phrase": "A zöld kosár a padon van.",
+      "translation": "The green basket is on the bench.",
+      "focus": "padon",
+      "note": "The ending -on means “on” here. The basket is resting on the seat.",
+      "extra": [
+        "kosárban",
+        "piros"
+      ],
+      "alt": "The green basket sits empty on a wooden bench.",
+      "alternatives": [
+        "A padon van a zöld kosár.",
+        "A padon a zöld kosár van."
+      ]
+    },
+    {
+      "id": "hu-story-s10",
+      "image": "hu-story-s10",
+      "level": 3,
+      "kind": "Into the basket",
+      "phrase": "Lili beleteszi a piros almát.",
+      "translation": "Lili puts the red apple in.",
+      "focus": "beleteszi",
+      "note": "We already know which apple and which basket. Bele- points back to the basket, and a piros almát names the apple.",
+      "extra": [
+        "zöld",
+        "alma"
+      ],
+      "alt": "Lili places the red apple into the green basket on the bench.",
+      "alternatives": [
+        "Beleteszi Lili a piros almát."
+      ]
+    },
+    {
+      "id": "hu-story-s11",
+      "image": "hu-story-s11",
+      "level": 3,
+      "kind": "Into the basket",
+      "phrase": "Aztán leszed egy zöldet is.",
+      "translation": "Then she picks a green one too.",
+      "focus": "zöldet",
+      "note": "Zöldet stands in for zöld almát. The color takes the object ending when we leave out the noun.",
+      "extra": [
+        "piros",
+        "alma"
+      ],
+      "alt": "Lili reaches for a green apple still on its branch.",
+      "alternatives": [
+        "Leszed aztán egy zöldet is."
+      ]
+    },
+    {
+      "id": "hu-story-s12",
+      "image": "hu-s-08",
+      "level": 3,
+      "kind": "Into the basket",
+      "phrase": "Most két alma van a kosárban.",
+      "translation": "Now there are two apples in the basket.",
+      "focus": "kosárban",
+      "note": "The apples have arrived. Compare the final n in kosárban with their destination, kosárba.",
+      "extra": [
+        "almát",
+        "kosárba"
+      ],
+      "alt": "A red apple and a green apple sit together inside the green basket.",
+      "alternatives": [
+        "Most a kosárban két alma van.",
+        "A kosárban most két alma van.",
+        "Két alma van most a kosárban.",
+        "Két alma van a kosárban most."
+      ]
+    },
+    {
+      "id": "hu-story-s13",
+      "image": "hu-story-s13",
+      "level": 4,
+      "kind": "A flash of blue",
+      "phrase": "Egy kék lepke száll a virágra.",
+      "translation": "A blue butterfly lands on the flower.",
+      "focus": "virágra",
+      "note": "A virágra tells us where the butterfly lands. Száll can describe flying or landing, depending on the destination.",
+      "extra": [
+        "virág",
+        "zöld"
+      ],
+      "alt": "A blue butterfly alights on a pink hollyhock.",
+      "alternatives": [
+        "A virágra egy kék lepke száll.",
+        "A virágra száll egy kék lepke."
+      ]
+    },
+    {
+      "id": "hu-story-s14",
+      "image": "hu-story-s14",
+      "level": 4,
+      "kind": "A flash of blue",
+      "phrase": "Cirmos a lepkét nézi.",
+      "translation": "Cirmos watches the butterfly.",
+      "focus": "nézi",
+      "note": "Now it is the butterfly we just met. Nézi goes with the definite object a lepkét.",
+      "extra": [
+        "lepke",
+        "néz"
+      ],
+      "alt": "Cirmos sits still and watches the blue butterfly above his nose.",
+      "alternatives": [
+        "Cirmos nézi a lepkét.",
+        "A lepkét nézi Cirmos.",
+        "A lepkét Cirmos nézi."
+      ]
+    },
+    {
+      "id": "hu-story-s15",
+      "image": "hu-story-s15",
+      "level": 4,
+      "kind": "A flash of blue",
+      "phrase": "A lepke a kapu felé repül.",
+      "translation": "The butterfly flies toward the gate.",
+      "focus": "kapu felé",
+      "note": "Felé follows the landmark. It gives a direction and leaves open how far the butterfly goes.",
+      "extra": [
+        "kaput",
+        "padon"
+      ],
+      "alt": "The butterfly flies toward the blue garden gate.",
+      "alternatives": [
+        "A kapu felé repül a lepke.",
+        "A lepke repül a kapu felé.",
+        "A kapu felé a lepke repül."
+      ]
+    },
+    {
+      "id": "hu-story-s16",
+      "image": "hu-story-s16",
+      "level": 4,
+      "kind": "A flash of blue",
+      "phrase": "Cirmos a lepke után fut.",
+      "translation": "Cirmos runs after the butterfly.",
+      "focus": "a lepke után",
+      "note": "First he ran after Lili. Now the words before után tell us who has caught his attention.",
+      "extra": [
+        "lepkét",
+        "ül"
+      ],
+      "alt": "Cirmos races after the butterfly, paws outstretched.",
+      "alternatives": [
+        "A lepke után fut Cirmos.",
+        "Cirmos fut a lepke után.",
+        "A lepke után Cirmos fut."
+      ]
+    },
+    {
+      "id": "hu-story-s17",
+      "image": "hu-story-s17",
+      "level": 5,
+      "kind": "Time for a snack",
+      "phrase": "Lili az asztalhoz viszi a kosarat.",
+      "translation": "Lili carries the basket to the table.",
+      "focus": "kosarat",
+      "note": "The á in kosár shortens in kosarat. The final t marks what Lili is carrying.",
+      "extra": [
+        "kosár",
+        "asztalon"
+      ],
+      "alt": "Lili carries the basket with both apples toward a garden table.",
+      "alternatives": [
+        "Lili a kosarat az asztalhoz viszi.",
+        "Az asztalhoz viszi Lili a kosarat.",
+        "A kosarat Lili az asztalhoz viszi.",
+        "Lili viszi a kosarat az asztalhoz."
+      ]
+    },
+    {
+      "id": "hu-story-s18",
+      "image": "hu-story-s18",
+      "level": 5,
+      "kind": "Time for a snack",
+      "phrase": "Kiveszi a két almát a kosárból.",
+      "translation": "She takes the two apples out of the basket.",
+      "focus": "kosárból",
+      "note": "Ki- points outward. The ending -ból tells us what the apples are coming out of.",
+      "extra": [
+        "alma",
+        "kosárba"
+      ],
+      "alt": "Lili holds one apple in each hand above the empty basket.",
+      "alternatives": [
+        "Kiveszi a kosárból a két almát.",
+        "A két almát kiveszi a kosárból.",
+        "A kosárból kiveszi a két almát."
+      ]
+    },
+    {
+      "id": "hu-story-s19",
+      "image": "hu-story-s19",
+      "level": 5,
+      "kind": "Time for a snack",
+      "phrase": "Mindkettőt a tányérra teszi.",
+      "translation": "She puts both of them on the plate.",
+      "focus": "Mindkettőt",
+      "note": "Mindkettőt refers back to the two apples. The word ends in t because the apples are what she puts down.",
+      "extra": [
+        "tányér",
+        "tesz"
+      ],
+      "alt": "The red and green apples rest together on the blue-rimmed plate.",
+      "alternatives": [
+        "A tányérra teszi mindkettőt.",
+        "Mindkettőt teszi a tányérra."
+      ]
+    },
+    {
+      "id": "hu-story-s20",
+      "image": "hu-story-s20",
+      "level": 5,
+      "kind": "Time for a snack",
+      "phrase": "Az üres kosár a fűben marad.",
+      "translation": "The empty basket stays in the grass.",
+      "focus": "üres",
+      "note": "Üres means “empty.” The apples are on the plate now. What else might fit in the basket?",
+      "extra": [
+        "fű",
+        "kosárba"
+      ],
+      "alt": "The empty green basket sits on the grass beside the table.",
+      "alternatives": [
+        "A fűben marad az üres kosár.",
+        "Az üres kosár marad a fűben."
+      ]
+    },
+    {
+      "id": "hu-story-s21",
+      "image": "hu-s-10",
+      "level": 6,
+      "kind": "Where did Cirmos go?",
+      "phrase": "„Cirmos, hol vagy?”",
+      "translation": "“Cirmos, where are you?”",
+      "focus": "vagy",
+      "note": "Lili speaks to Cirmos. Vagy tells us she means “you,” so we can leave out the pronoun.",
+      "extra": [
+        "van",
+        "ül"
+      ],
+      "alt": "Lili shades her eyes and looks around for Cirmos.",
+      "alternatives": [
+        "„Hol vagy, Cirmos?”"
+      ]
+    },
+    {
+      "id": "hu-story-s22",
+      "image": "hu-story-s22",
+      "level": 6,
+      "kind": "Where did Cirmos go?",
+      "phrase": "Az asztal alatt nincs.",
+      "translation": "He isn’t under the table.",
+      "focus": "nincs",
+      "note": "Use nincs to say someone or something is absent. The picture tells us Lili is still looking for Cirmos.",
+      "extra": [
+        "van",
+        "mögött"
+      ],
+      "alt": "Lili kneels on the lawn to look beneath the empty table.",
+      "alternatives": [
+        "Nincs az asztal alatt."
+      ]
+    },
+    {
+      "id": "hu-story-s23",
+      "image": "hu-story-s23",
+      "level": 6,
+      "kind": "Where did Cirmos go?",
+      "phrase": "A pad mögött sincs.",
+      "translation": "He isn’t behind the bench either.",
+      "focus": "sincs",
+      "note": "Sincs adds “either” to the negative. Lili has now checked two places.",
+      "extra": [
+        "alatt",
+        "van"
+      ],
+      "alt": "Lili leans over the back of the wooden bench and looks down."
+    },
+    {
+      "id": "hu-story-s24",
+      "image": "hu-story-s24",
+      "level": 6,
+      "kind": "Where did Cirmos go?",
+      "phrase": "A padon csak a lepke ül.",
+      "translation": "Only the butterfly is sitting on the bench.",
+      "focus": "csak a lepke",
+      "note": "Csak points out the one visitor Lili did find. Padon puts the butterfly on the seat.",
+      "extra": [
+        "pad",
+        "fut"
+      ],
+      "alt": "The blue butterfly rests alone on the bench seat.",
+      "alternatives": [
+        "Csak a lepke ül a padon."
+      ]
+    },
+    {
+      "id": "hu-story-s25",
+      "image": "hu-story-s25",
+      "level": 7,
+      "kind": "A little jingle",
+      "phrase": "Hirtelen megcsörren egy csengő.",
+      "translation": "Suddenly a bell jingles.",
+      "focus": "megcsörren",
+      "note": "Megcsörren suggests a brief ringing sound. Whose bell can Lili hear?",
+      "extra": [
+        "csengőt",
+        "hall"
+      ],
+      "alt": "A little gold bell swings against white fur just above a green wicker rim.",
+      "alternatives": [
+        "Egy csengő hirtelen megcsörren.",
+        "Hirtelen egy csengő megcsörren."
+      ]
+    },
+    {
+      "id": "hu-story-s26",
+      "image": "hu-story-s26",
+      "level": 7,
+      "kind": "A little jingle",
+      "phrase": "Lili a kosárhoz lép.",
+      "translation": "Lili steps up to the basket.",
+      "focus": "kosárhoz",
+      "note": "The ending -hoz brings her up to the basket. She stays outside it.",
+      "extra": [
+        "kosárban",
+        "ül"
+      ],
+      "alt": "Lili steps toward the green basket beside the table.",
+      "alternatives": [
+        "A kosárhoz lép Lili.",
+        "Lili lép a kosárhoz."
+      ]
+    },
+    {
+      "id": "hu-story-s27",
+      "image": "hu-story-s27",
+      "level": 7,
+      "kind": "A little jingle",
+      "phrase": "Két alma helyett két kis fül!",
+      "translation": "Two little ears instead of two apples!",
+      "focus": "helyett",
+      "note": "Helyett comes after the thing being replaced. Look over the rim. The basket still holds a pair!",
+      "extra": [
+        "almát",
+        "hol"
+      ],
+      "alt": "Just two triangular kitten ears poke up over the green basket.",
+      "alternatives": [
+        "Két kis fül két alma helyett!"
+      ]
+    },
+    {
+      "id": "hu-story-s28",
+      "image": "hu-s-11",
+      "level": 7,
+      "kind": "A little jingle",
+      "phrase": "Cirmos kikukucskál a kosárból.",
+      "translation": "Cirmos peeks out of the basket.",
+      "focus": "kikukucskál",
+      "note": "Ki- points out again. The apples came out of the basket, and now a little face peeks out of it.",
+      "extra": [
+        "kosárba",
+        "fut"
+      ],
+      "alt": "Cirmos peeks over the rim of the green basket, eyes wide open.",
+      "alternatives": [
+        "Kikukucskál Cirmos a kosárból."
+      ]
+    },
+    {
+      "id": "hu-story-s29",
+      "image": "hu-story-s29",
+      "level": 8,
+      "kind": "A very small bed",
+      "phrase": "Lili megsimogatja a cicát.",
+      "translation": "Lili strokes the kitten.",
+      "focus": "cicát",
+      "note": "Cica becomes cicát because the kitten is receiving the gentle stroke. Compare alma and almát.",
+      "extra": [
+        "cica",
+        "ül"
+      ],
+      "alt": "Lili strokes Cirmos’s head while he looks up at her from the basket.",
+      "alternatives": [
+        "Lili a cicát megsimogatja.",
+        "Megsimogatja Lili a cicát."
+      ]
+    },
+    {
+      "id": "hu-story-s30",
+      "image": "hu-story-s30",
+      "level": 8,
+      "kind": "A very small bed",
+      "phrase": "Cirmos nagyot ásít.",
+      "translation": "Cirmos gives a big yawn.",
+      "focus": "nagyot ásít",
+      "note": "Learn nagyot ásít as a pair. English can use the noun “yawn” here. In Hungarian, ásít is the action.",
+      "extra": [
+        "alszik",
+        "hall"
+      ],
+      "alt": "Cirmos squeezes his eyes shut and opens his mouth in a huge yawn.",
+      "alternatives": [
+        "Nagyot ásít Cirmos."
+      ]
+    },
+    {
+      "id": "hu-story-s31",
+      "image": "hu-s-12",
+      "level": 8,
+      "kind": "A very small bed",
+      "phrase": "A cica elalszik a kosárban.",
+      "translation": "The kitten falls asleep in the basket.",
+      "focus": "elalszik",
+      "note": "Elalszik tells us that sleep begins. Now we can use the familiar sentence A cica a kosárban alszik.",
+      "extra": [
+        "alszik",
+        "kosárba"
+      ],
+      "alt": "Cirmos sleeps with his head on his paws inside the green basket.",
+      "alternatives": [
+        "A kosárban elalszik a cica.",
+        "A cica a kosárban elalszik.",
+        "Elalszik a cica a kosárban."
+      ]
+    },
+    {
+      "id": "hu-story-s32",
+      "image": "hu-story-s32",
+      "level": 8,
+      "kind": "A very small bed",
+      "phrase": "Lili csendben beleharap az almába.",
+      "translation": "Lili quietly takes a bite of the apple.",
+      "focus": "almába",
+      "note": "Beleharap goes with the ending -ba here. Alma becomes almába, “into the apple.” The little bell is quiet again.",
+      "extra": [
+        "almát",
+        "a"
+      ],
+      "alt": "Lili takes a bite of a red apple beside Cirmos, asleep in his green basket.",
+      "alternatives": [
+        "Lili beleharap csendben az almába.",
+        "Lili beleharap az almába csendben.",
+        "Csendben beleharap Lili az almába."
+      ]
+    }
+  ],
+  "castIntro": "Lili goes out to pick apples. Her kitten has other plans."
+}

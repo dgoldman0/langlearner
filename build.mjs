@@ -75,5 +75,5 @@ ${code}
 }
 
 const custom = process.argv.slice(2);
-build(custom.length ? custom : ['data/beach.json','data/beach-story.json','data/park-beginner.json','data/park.json','data/hu-garden.json']);
+build(custom.length ? custom : ['data/beach.json','data/beach-story.json','data/park-beginner.json','data/park.json','data/hu-garden.json','data/hu-garden-story.json']);
 if (!custom.length) build(['data/beach-story.json'], true);

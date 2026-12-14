@@ -8,7 +8,7 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
  const source=id=>html.split('<script id="'+id+'"')[1].split('</script>')[0].replace(/^[^>]*>/,'');
  const {packs,images}=JSON.parse(source('content'));
  if(!files.length&&packs[0].id==='ceb-beach-1'){
-  assert(packs.some(p=>p.id==='hu-garden-basic-1'),'Missing Hungarian course');
+  assert.deepEqual(packs.filter(p=>p.language==='hu').map(p=>p.route||p.cover),['hu-garden','hu-garden-story']);
   assert.equal(packs.filter(p=>p.language==='ceb').length,4);
  }
  const program=source('program');
@@ -106,6 +106,35 @@ for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano
    click('lesson:beach');check(first);
   }
   const hu=packs.find(p=>p.id==='hu-garden-basic-1');
+  const huStory=packs.find(p=>p.id==='hu-garden-story-1');
+  if(hu&&huStory){
+   click('lesson:hu-garden');check(hu);
+   click('lesson:hu-garden-story');check(huStory);
+   click('lessons');
+   assert.equal(dialog.innerHTML.split('class="lesson-row"').length-1,1);
+   assert(dialog.innerHTML.includes('data-act="lesson:hu-garden-story"'));
+   click('close');click('part:3');click('card:hu-story-w09');
+   for(const ending of ['ba','ban','ból'])assert(dialog.innerHTML.includes('kosár<em>'+ending+'</em>'));
+   click('close');click('compare:4');
+   assert(dialog.innerHTML.includes('Cirmos egy lepkét néz.')&&dialog.innerHTML.includes('Cirmos a lepkét nézi.'));
+   click('close');click('part:7');click('topic:sentences');
+   click('read:7');assert(dialog.innerHTML.includes(huStory.sentences[24].translation));
+   for(let n=25;n<28;n++){
+    click('nextcard');assert(dialog.innerHTML.includes(huStory.sentences[n].translation))
+   }
+   click('nextcard');assert(!dialog.open);
+   click('practice:bank:7');click('put:0');click('lesson:hu-garden');check(hu);
+   click('lesson:hu-garden-story');
+   assert.equal(root.innerHTML.split('<article ').length-1,4);
+   click('nav:bank');assert(root.innerHTML.includes('data-act="take:0"'));
+   click('nav:study');click('part:0');click('topic:words');check(huStory);
+   if(mode==='browser'&&!start){
+    hash='#hu-garden-story/match';window.onhashchange();
+    assert(document.title.includes('Full story')&&document.title.includes('Hungarian'));
+    assert(root.innerHTML.includes('Swap sides'));
+   }
+   click('lesson:hu-garden');click('lesson:'+(first.route||first.cover));check(first)
+  }
   if(hu&&cebuano.length===4){
    const change=code=>events.change({target:{matches:s=>s==='.language-picker select',value:code}});
    assert(root.innerHTML.includes('aria-label="Learning language"'));

@@ -81,18 +81,38 @@ if(pack.variant){
   for(const token of text)assert(vocabulary.has(token),e.id+' uses an untaught word: '+token);
   assert(e.translation&&e.note&&e.alt);
  }
+ if(pack.id==='hu-garden-story-1'){
+  for(const e of pack.sentences)for(const tile of e.extra)assert(vocabulary.has(tile),e.id+' uses an untaught extra: '+tile)
+ }
  if(!pack.chapters){
   assert.equal(pack.words.length,15);
   assert.equal(pack.sentences.length,12);
   assert.equal(new Set(all.map(e=>e.image||e.id)).size,27);
  }
 }
-if(['ceb-beach-story-preview-1','ceb-park-story-3'].includes(pack.id)){
+if(['ceb-beach-story-preview-1','ceb-park-story-3','hu-garden-story-1'].includes(pack.id)){
  const park=pack.cover==='park';
  assert.equal(pack.chapters.length,8);
  assert.equal(pack.words.length,park?48:32);
  assert.equal(pack.words.filter(e=>e.parts).length,park?16:0);
- if(!park)assert.deepEqual(tokens('“Ako na pud!”'),['ako','na','pud']);
+ if(pack.language==='ceb'&&!park)assert.deepEqual(tokens('“Ako na pud!”'),['ako','na','pud']);
+ if(pack.id==='hu-garden-story-1'){
+  assert.equal(pack.variant,'Full story');
+  assert.deepEqual(needed(byId['hu-story-s21']),['cirmos','hol','vagy']);
+  assert.deepEqual(needed(byId['hu-story-s27']),['két','alma','helyett','két','kis','fül']);
+  const basket=pack.words.find(w=>w.word==='kosár');
+  for(const form of ['kosárba','kosárban','kosárból']){
+   assert(basket.forms.some(f=>f.word===form));
+   assert(all.some(e=>needed(e).includes(form)))
+  }
+  for(const [i,c] of pack.chapters.entries()){
+   assert(c.title===pack.levels[i]&&c.a&&c.b&&c.enA&&c.enB&&c.tip)
+  }
+  for(const e of all){
+   assert(e.alt&&e.translation&&e.note);
+   if(e.exampleImage)assert(e.exampleImage.alt&&images[e.exampleImage.image])
+  }
+ }
  assert.equal(pack.sentences.length,32);
  assert.equal(new Set(all.map(e=>e.image||e.id)).size,all.length);
  assert.equal(new Set(all.map(e=>e.phrase)).size,all.length);
