@@ -176,16 +176,17 @@
       "meaning": "bird",
       "kind": "Noun",
       "level": 2,
-      "phrase": "duha ka langgam",
-      "translation": "two birds",
+      "phrase": "usa ka langgam",
+      "translation": "one bird",
       "focus": "langgam",
-      "note": "The number changes, but langgam keeps its shape. Compare usa ka langgam.",
+      "note": "Ka links the number to the noun. Change usa to duha for duha ka langgam, “two birds.”",
       "extra": [
-        "tulo",
+        "duha",
         "mga"
       ],
-      "alt": "Two blue birds perch side by side on a branch.",
-      "context": false
+      "alt": "One blue bird perches on a leafy branch.",
+      "context": false,
+      "image": "lesson2-bird"
     },
     {
       "id": "v-nagsayaw",
@@ -285,21 +286,21 @@
       "context": false
     },
     {
-      "id": "pw-10",
-      "word": "gamay",
-      "meaning": "small",
-      "kind": "Description",
+      "id": "pw-11",
+      "word": "sapatos",
+      "meaning": "shoes",
+      "kind": "Noun",
       "level": 3,
-      "phrase": "Gamay ang langgam.",
-      "translation": "The bird is small.",
-      "focus": "gamay",
-      "note": "The chick fits in one hand. Compare gamay nga langgam, “a small bird.”",
+      "phrase": "ang mga sapatos",
+      "translation": "the shoes",
+      "focus": "sapatos",
+      "note": "Mga tells us there is more than one shoe.",
       "extra": [
-        "iro",
-        "nga"
+        "sa",
+        "bata"
       ],
-      "alt": "A tiny yellow chick fits in the palm of a hand.",
-      "context": true
+      "alt": "A pair of white sneakers with red laces.",
+      "context": false
     },
     {
       "id": "v-midagan",
@@ -325,21 +326,21 @@
       "level": 3
     },
     {
-      "id": "pw-11",
-      "word": "sapatos",
-      "meaning": "shoes",
-      "kind": "Noun",
+      "id": "pw-10",
+      "word": "gamay",
+      "meaning": "small",
+      "kind": "Description",
       "level": 3,
-      "phrase": "ang mga sapatos",
-      "translation": "the shoes",
-      "focus": "sapatos",
-      "note": "Mga tells us there is more than one shoe.",
+      "phrase": "Gamay ang langgam.",
+      "translation": "The bird is small.",
+      "focus": "gamay",
+      "note": "The chick fits in one hand. Compare gamay nga langgam, “a small bird.”",
       "extra": [
-        "sa",
-        "bata"
+        "iro",
+        "nga"
       ],
-      "alt": "A pair of white sneakers with red laces.",
-      "context": false
+      "alt": "A tiny yellow chick fits in the palm of a hand.",
+      "context": true
     },
     {
       "id": "pw-12",
@@ -347,16 +348,21 @@
       "meaning": "white",
       "kind": "Color",
       "level": 3,
-      "phrase": "Puti ang bulak.",
-      "translation": "The flower is white.",
+      "phrase": "puti nga bato",
+      "translation": "a white rock",
       "focus": "puti",
-      "note": "Compare puti nga bulak, “a white flower.” Ang introduces the flower you’re describing in a sentence.",
+      "note": "Puti nga bato means “a white rock.” Puti ang bato means “The rock is white.”",
       "extra": [
         "pula",
-        "nga"
+        "ka"
       ],
-      "alt": "A white hibiscus stands out against green leaves.",
-      "context": true
+      "alt": "One white egg rests in a straw nest among green leaves.",
+      "context": false,
+      "image": "lesson2-egg",
+      "exampleImage": {
+        "image": "lesson2-rock",
+        "alt": "A white rock rests on sunlit grass."
+      }
     },
     {
       "id": "v-milukso",
@@ -399,22 +405,21 @@
       "context": false
     },
     {
-      "id": "pw-14",
-      "word": "pula",
-      "meaning": "red",
-      "kind": "Color",
+      "id": "pw-16",
+      "word": "nagdula",
+      "meaning": "is playing",
+      "kind": "Action",
       "level": 4,
-      "phrase": "pula nga langgam",
-      "translation": "a red bird",
-      "focus": "pula",
-      "note": "Change langgam to bulak and you have “a red flower.”",
+      "phrase": "Nagdula ang mga bata.",
+      "translation": "The children are playing.",
+      "focus": "nagdula",
+      "note": "The root dula means “play.” Add nag- to show the game in progress.",
       "extra": [
-        "ka",
-        "puti"
+        "sa",
+        "naglakaw"
       ],
-      "alt": "A bright red bird perches on a branch.",
-      "context": true,
-      "image": "lesson2-redbird"
+      "alt": "Nica plays hopscotch while Maya claps.",
+      "context": true
     },
     {
       "id": "v-mikanta",
@@ -457,21 +462,26 @@
       "context": true
     },
     {
-      "id": "pw-16",
-      "word": "nagdula",
-      "meaning": "is playing",
-      "kind": "Action",
+      "id": "pw-14",
+      "word": "pula",
+      "meaning": "red",
+      "kind": "Color",
       "level": 4,
-      "phrase": "Nagdula ang mga bata.",
-      "translation": "The children are playing.",
-      "focus": "nagdula",
-      "note": "The root dula means “play.” Add nag- to show the game in progress.",
+      "phrase": "pula nga bola",
+      "translation": "a red ball",
+      "focus": "pula",
+      "note": "Nga links the color to the object. Compare Pula ang bola, “The ball is red.”",
       "extra": [
-        "sa",
-        "naglakaw"
+        "ka",
+        "puti"
       ],
-      "alt": "Nica plays hopscotch while Maya claps.",
-      "context": true
+      "alt": "A ripe red tomato hangs from the vine among green leaves.",
+      "context": false,
+      "image": "lesson2-tomato",
+      "exampleImage": {
+        "image": "lesson2-redball",
+        "alt": "A red rubber ball in the grass."
+      }
     },
     {
       "id": "v-misayaw",
@@ -584,7 +594,7 @@
         "bata",
         "kay"
       ],
-      "alt": "A little dog runs after a rolling red ball on the grass.",
+      "alt": "The shaggy white puppy with brown ears and a red collar chases the red ball across the grass.",
       "context": true,
       "image": "lesson2-chase",
       "alternatives": [

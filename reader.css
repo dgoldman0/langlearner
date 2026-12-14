@@ -116,7 +116,8 @@ dialog .close{position:absolute;top:13px;right:13px;background:#ffffffea;color:#
 .detail h2{font-size:2.2rem;line-height:1.2;margin-top:10px}
 .detail .kicker{font-size:.76rem;line-height:1.4;margin-right:24px}
 .detail .meaning{font-size:1.17rem;color:var(--body);margin-top:6px}
-.usage{padding-top:17px;border-top:1px solid var(--line);margin-top:21px}
+.usage{display:flow-root;padding-top:17px;border-top:1px solid var(--line);margin-top:21px}
+.detail .usage .art{float:right;width:62px;height:62px;margin-left:12px;border-radius:10px}
 .usage>div{font-size:1.23rem;font-weight:700;line-height:1.24}
 .usage span{display:block;margin-top:4px;color:var(--body)}
 .note{color:var(--body);margin-top:16px;line-height:1.5}

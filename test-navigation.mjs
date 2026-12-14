@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 
 const files=process.argv.slice(2);
-for(const file of files.length ? files : ['dist/index.html']){
+for(const file of files.length ? files : ['dist/index.html','dist/Baybay-Cebuano.html','dist/beach-story/index.html','dist/Sa-baybayon-story.html']){
  const html=readFileSync(file,'utf8');
  const source=id=>html.split('<script id="'+id+'"')[1].split('</script>')[0].replace(/^[^>]*>/,'');
  const {packs,images}=JSON.parse(source('content'));
@@ -40,7 +40,19 @@ for(const file of files.length ? files : ['dist/index.html']){
    assert.equal(root.innerHTML.split('<article ').length-1,p.words.length);
    assert.equal(root.innerHTML.includes('class="chapter"'),!!p.chapters);
   };
-  const first=packs[0];check(first);
+  const first=packs[0];
+  if(first.id==='ceb-beach-story-preview-1'){
+   assert(root.innerHTML.includes('data-act="card:'+first.sentences[0].id+'"'));
+   click('topic:words');
+   assert.equal(root.innerHTML.split('<article ').length-1,32);
+   click('card:'+first.words[0].id);
+   assert(dialog.innerHTML.includes(first.words[0].translation));
+   click('close');click('nav:match');assert(root.innerHTML.includes('Swap sides'));
+   click('nav:bank');assert(root.innerHTML.includes('Check answer'));
+   if(mode!=='browser'||start)assert.equal(attempts,0);
+   continue;
+  }
+  check(first);
   click('pin:'+first.words[0].id);
   click('nav:bank');click('put:0');
   for(const p of packs.slice(1)){
@@ -48,6 +60,14 @@ for(const file of files.length ? files : ['dist/index.html']){
    click('card:'+p.words[1].id);
    assert(dialog.innerHTML.includes(p.words[1].translation));
    assert(!dialog.innerHTML.includes('taas')); click('close');
+   for(const e of p.words.filter(e=>e.exampleImage)){
+    assert(root.innerHTML.includes('data-pic="'+e.image+'"'));
+    click('card:'+e.id);
+    assert(dialog.innerHTML.includes('data-pic="'+e.exampleImage.image+'"'));
+    assert(dialog.innerHTML.includes(e.exampleImage.alt));
+    assert(dialog.innerHTML.includes(e.translation));
+    click('close');
+   }
    click('topic:sentences');assert.equal(root.innerHTML.split('<article ').length-1,p.sentences.length);
    click('nav:match');assert(root.innerHTML.includes('Swap sides'));
    click('topic:words');
@@ -66,4 +86,3 @@ for(const file of files.length ? files : ['dist/index.html']){
  }
  console.log('Passed view switches, grids, disabled storage, drafts and bookmarks for',file)
 }
-

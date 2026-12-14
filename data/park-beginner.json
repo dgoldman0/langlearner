@@ -58,7 +58,7 @@
       "kind": "Noun",
       "phrase": "sa kahoy",
       "translation": "in the tree",
-      "note": "Here sa names the place where you can find the birds.",
+      "note": "Here sa tells you where to find the bird.",
       "extra": [
         "ang",
         "agianan"
@@ -103,18 +103,18 @@
     },
     {
       "id": "basic-langgam",
-      "image": "pw-06",
+      "image": "lesson2-bird",
       "word": "langgam",
       "meaning": "bird",
       "kind": "Noun",
-      "phrase": "duha ka langgam",
-      "translation": "two birds",
-      "note": "Ka links duha to what you are counting, just as in duha ka isda.",
+      "phrase": "usa ka langgam",
+      "translation": "one bird",
+      "note": "Ka links the number to the noun. Change usa to duha for duha ka langgam, “two birds.”",
       "extra": [
-        "usa",
+        "duha",
         "mga"
       ],
-      "alt": "Two blue birds perch side by side on a branch.",
+      "alt": "One blue bird perches on a leafy branch.",
       "focus": "langgam",
       "context": false
     },
@@ -137,37 +137,45 @@
     },
     {
       "id": "basic-pula",
-      "image": "lesson2-redbird",
+      "image": "lesson2-tomato",
       "word": "pula",
       "meaning": "red",
       "kind": "Color",
-      "phrase": "pula nga langgam",
-      "translation": "a red bird",
-      "note": "Nga links a color to a noun. Try pula nga bola for “a red ball.”",
+      "phrase": "pula nga bola",
+      "translation": "a red ball",
+      "note": "Nga links the color to the object. Compare Pula ang bola, “The ball is red.”",
       "extra": [
         "ka",
         "puti"
       ],
-      "alt": "A scarlet bird sits on a branch among green leaves.",
+      "alt": "A ripe red tomato hangs from the vine among green leaves.",
       "focus": "pula",
-      "context": true
+      "context": false,
+      "exampleImage": {
+        "image": "lesson2-redball",
+        "alt": "A red rubber ball in the grass."
+      }
     },
     {
       "id": "basic-puti",
-      "image": "pw-12",
+      "image": "lesson2-egg",
       "word": "puti",
       "meaning": "white",
       "kind": "Color",
-      "phrase": "puti nga bulak",
-      "translation": "a white flower",
-      "note": "Puti nga bulak names a flower. Puti ang bulak says that the flower is white.",
+      "phrase": "puti nga bato",
+      "translation": "a white rock",
+      "note": "Puti nga bato means “a white rock.” Puti ang bato means “The rock is white.”",
       "extra": [
         "pula",
         "ka"
       ],
-      "alt": "A white hibiscus stands out against green leaves.",
+      "alt": "One white egg rests in a straw nest among green leaves.",
       "focus": "puti",
-      "context": true
+      "context": false,
+      "exampleImage": {
+        "image": "lesson2-rock",
+        "alt": "A white rock rests on sunlit grass."
+      }
     },
     {
       "id": "basic-sila",
@@ -222,7 +230,7 @@
     },
     {
       "id": "basic-naglukso",
-      "image": "p-05",
+      "image": "p-02",
       "word": "naglukso",
       "meaning": "is jumping",
       "kind": "Action",
@@ -233,7 +241,7 @@
         "sa",
         "nagdagan"
       ],
-      "alt": "Lito runs along a path beneath the flowering tree.",
+      "alt": "Lito jumps over a puddle with his hands in the air.",
       "focus": "naglukso",
       "context": false
     },
@@ -256,7 +264,7 @@
     },
     {
       "id": "basic-nagsayaw",
-      "image": "p-09",
+      "image": "p-03",
       "word": "nagsayaw",
       "meaning": "is dancing",
       "kind": "Action",
@@ -267,7 +275,7 @@
         "nagkanta",
         "sa"
       ],
-      "alt": "Nica runs along a path by the gazebo.",
+      "alt": "Nica dances with an orange ribbon beside a radio.",
       "focus": "nagsayaw",
       "context": false
     }
@@ -361,7 +369,7 @@
         "naglakaw",
         "siya"
       ],
-      "alt": "The friends come back through the park gate with their ball in the morning."
+      "alt": "Maya, Lito and Nica run through the park gate together."
     },
     {
       "id": "basic-s7",

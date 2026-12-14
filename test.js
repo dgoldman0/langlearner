@@ -46,7 +46,7 @@ for (const topic of tracks) {
  }
 }
 if(pack.variant){
- const vocabulary=new Set(packs.slice(0,packs.indexOf(pack)+1).flatMap(p=>p.words.map(e=>e.word)));
+ const vocabulary=new Set(packs.slice(0,packs.indexOf(pack)+1).filter(p=>p===pack||!p.chapters).flatMap(p=>p.words.map(e=>e.word)));
  for(const e of (pack.chapters?pack.words:all)){
   const text=tokens(e.phrase).concat(e.parts?[]:e.extra);
   for(const token of text)assert(vocabulary.has(token),e.id+' uses an untaught word: '+token);
@@ -91,6 +91,50 @@ if(pack.chapters){
      }
     }
    }
+  }
+ }
+}
+if(pack.cover==='park'){
+ const word=name=>pack.words.find(e=>e.word===name);
+ const bird=word('langgam'), red=word('pula'), white=word('puti');
+ assert.equal(bird.phrase,'usa ka langgam');
+ assert.equal(bird.image,'lesson2-bird');
+ for(const [card,cue,example] of [[red,'lesson2-tomato','lesson2-redball'],[white,'lesson2-egg','lesson2-rock']]){
+  assert.equal(term(card,'target','picture'),card.word);
+  assert.equal(term(card,'image','picture'),cue);
+  assert.equal(card.exampleImage.image,example);
+  assert.ok(card.exampleImage.alt && images[example]);
+ }
+ if(!pack.chapters){
+  assert.equal(word('naglukso').image,'p-02');
+  assert.equal(word('nagsayaw').image,'p-03');
+  assert.equal(byId['basic-s12'].image,'lesson2-twobirds');
+ }
+ for(const r of newMatch('words','picture').rounds){
+  const group=r.left.map(id=>byId[id].word);
+  assert(!(group.includes('bola')&&group.includes('pula')));
+  assert(!(group.includes('sapatos')&&group.includes('puti')));
+ }
+ // A previously saved exercise may have the old bird count or color noun.
+ for(const extras of [false,true]){
+  const state=initial(), key=extras?'words-extra':'words-exact';
+  const game=state.drafts[key]=newBank('words',extras);
+  const stable=game.turns[0]; stable.chosen=[1];
+  game.index=game.turns.findIndex(t=>t.id===bird.id);
+  const current=game.index;
+  game.turns[current].tiles=['duha','ka','langgam',...(extras?['usa','mga']:[])];
+  const color=game.turns.findIndex(t=>t.id===red.id);
+  game.turns[color].tiles=['pula','nga','langgam',...(extras?['ka','puti']:[])];
+  state.saved.push(bird.id);
+  refreshDrafts(pack,state);
+  assert.equal(game.index,current);
+  assert.equal(game.turns[0],stable);
+  assert.deepEqual(stable.chosen,[1]);
+  assert.deepEqual(state.saved,[bird.id]);
+  for(const n of [current,color]){
+   const t=game.turns[n];
+   for(const v of needed(byId[t.id]))hint(t);
+   assert(submit(t));
   }
  }
 }

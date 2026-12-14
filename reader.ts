@@ -1,6 +1,7 @@
+type Picture = {image:string; alt:string}
 type Entry = {
  id:string; word?:string; meaning?:string; kind:string; level?:number; phrase:string; translation:string;
- image?:string; actor?:string; parts?:string[]; focus:string; alt:string; note:string; extra:string[]; alternatives?:string[]; context?:boolean
+ image?:string; exampleImage?:Picture; actor?:string; parts?:string[]; focus:string; alt:string; note:string; extra:string[]; alternatives?:string[]; context?:boolean
 }
 type Track='words'|'sentences'
 type Chapter={title:string,tip:string,a:string,enA:string,b:string,enB:string}
@@ -25,7 +26,7 @@ function indexLesson(p:Lesson){
 }
 let pack=selectedLesson();
 let {all,byId}=indexLesson(pack);
-function initial(p=pack):Status{return {revision:2,part:0,seen:[],match:[],bank:[],saved:[],lang:true,mode:'text',reverse:false,extras:!!p.chapters,topic:'words',history:{},drafts:{}}}
+function initial(p=pack):Status{return {revision:3,part:0,seen:[],match:[],bank:[],saved:[],lang:true,mode:'text',reverse:false,extras:!!p.chapters,topic:'words',history:{},drafts:{}}}
 function add(list:string[],id:string){if(!list.includes(id))list.push(id)}
 function shuffle<T>(list:T[]):T[]{
  const a=list.slice();
@@ -72,10 +73,10 @@ function match(r:Round,choice:Pick){
  if(r.pick.id===choice.id){add(r.done,choice.id);r.pick=null;return 'correct'}
  add(r.wrong,r.pick.id);r.miss=choice;return 'miss'
 }
-function tokens(s:string){return s.toLocaleLowerCase(pack.language).trim().replace(/[.!?,。？！]/gu,'').split(/\s+/u)}
-function needed(e:Entry){return e.parts||tokens(e.phrase)}
-function newTurn(e:Entry,extras:boolean):BankTurn{
- const answer=needed(e);
+function tokens(s:string,language=pack.language){return s.toLocaleLowerCase(language).trim().replace(/[.!?,。？！]/gu,'').split(/\s+/u)}
+function needed(e:Entry,language=pack.language){return e.parts||tokens(e.phrase,language)}
+function newTurn(e:Entry,extras:boolean,language=pack.language):BankTurn{
+ const answer=needed(e,language);
  const options=answer.concat(extras?e.extra:[]);const tiles=shuffle(options);
  if(answer.length>=2&&tiles.slice(0,answer.length).join(' ')===answer.join(' '))tiles.push(tiles.shift()!);
  return {id:e.id,tiles,chosen:[],wrong:false,hint:false,solved:false,error:false}
@@ -102,6 +103,23 @@ function hint(turn:BankTurn){
  turn.chosen.splice(n);
  turn.chosen.push(turn.tiles.findIndex((v,k)=>v===answer[n]&&!turn.chosen.includes(k)));
  turn.hint=true;turn.error=false
+}
+// An older draft can still refer to a valid card ID after its phrase changes.
+// Keep the learner's place and replace only turns with incompatible tiles.
+function refreshDrafts(p:Lesson,state:Status){
+ const {byId}=indexLesson(p);
+ for(const [name,game] of Object.entries(state.drafts)){
+  const extras=name.split('-')[1]==='extra';
+  if(game.turns.some(t=>!byId[t.id])){delete state.drafts[name];continue}
+  game.turns.forEach((turn,i)=>{
+   const e=byId[turn.id];
+   const required=needed(e,p.language).concat(extras?e.extra:[]).sort();
+   const stored=turn.tiles.slice().sort();
+   if(required.length!==stored.length||required.some((v,k)=>v!==stored[k])){
+    game.turns[i]=newTurn(e,extras,p.language);
+   }
+  });
+ }
 }
 // Browser interface
 const root=document.querySelector('#root')!,dialog=document.querySelector('dialog')!,ann=document.querySelector('#announce')!;
@@ -130,7 +148,7 @@ const ico=(key:string)=>'<svg viewBox="0 0 24 24" class="icon" fill="none" strok
 const press=(val:boolean)=>' aria-pressed="'+val+'"'
 const b=(act:string,body:string,cls='',attrs='')=>'<button type="button" data-act="'+act+'" class="'+cls+'" '+attrs+'>'+body+'</button>'
 const iconBtn=(act:string,key:string,title:string,cls='')=>b(act,ico(key),'icon-btn '+cls,'aria-label="'+esc(title)+'" title="'+esc(title)+'"')
-const photo=(e:Entry)=>'<img data-pic="'+(e.image||e.id)+'" class="art" alt="'+esc(e.alt)+'" draggable="false">'
+const photo=(e:Entry|Picture)=>'<img data-pic="'+('id' in e ? e.image||e.id : e.image)+'" class="art" alt="'+esc(e.alt)+'" draggable="false">'
 const bar=(n:number,total:number)=>'<div class="bar"><span style="width:'+n/total*100+'%"></span></div>'
 function mark(text:string,f:string){
  const i=text.toLowerCase().indexOf(f.toLowerCase());if(i===-1)return esc(text);
@@ -222,13 +240,18 @@ async function init(){
   const state={...initial(p),...savedRow?.state};
   // Keep bookmarks, completed items and the unchanged story sessions.
   // Earlier word banks used different prompts and had a separate track.
-  if(p.chapters&&savedRow?.state?.revision!==2){
+  if(p.chapters&&(savedRow?.state?.revision??0)<2){
    state.drafts=Object.fromEntries(Object.entries(state.drafts).filter(([name])=>name.startsWith('sentences-')));
    state.history=Object.fromEntries(Object.entries(state.history).filter(([name])=>name.startsWith('sentences-')));
-   state.revision=2;
   }
+  if(p.chapters&&state.revision<3){
+   // Color and object cards now occupy distinct picture rounds.
+   for(const name of Object.keys(state.history))if(name.startsWith('words-picture'))delete state.history[name];
+  }
+  state.revision=3;
   if(!['words','sentences'].includes(state.topic))state.topic='words';
   if(!p.chapters||!Number.isInteger(state.part)||state.part<0||state.part>p.levels.length)state.part=0;
+  refreshDrafts(p,state);
   sessions.set(key,state)
  }
  pack=selectedLesson();
@@ -310,7 +333,7 @@ function focusCard(id:string){
  const related=(st.lang&&e.word&&pack.chapters)?pack.words.filter(item=>item.parts?.[1]===(e.parts?.[1]||e.word)):[];
  const more=related.length?'<details class="form-help"><summary>Compare word forms</summary>'+related.map(form=>'<div><strong lang="ceb">'+mark(form.word!,form.focus)+'</strong> '+esc(form.meaning)+'</div>').join('')+'<p>Here nag- shows an action in progress and mi- tells what happened. Mag- and mo- can both point ahead. Their meanings can overlap.</p></details>':'';
  const title=e.word&&!e.parts?esc(e.word):mark(e.word||e.phrase,e.focus);
- const explain=e.word?'<div class="usage"><div lang="'+pack.language+'">'+mark(e.phrase,e.focus)+'</div>'+(st.lang?'<span>'+esc(e.translation)+'</span>':'')+'</div>':'';
+ const explain=e.word?'<div class="usage">'+(e.exampleImage?photo(e.exampleImage):'')+'<div lang="'+pack.language+'">'+mark(e.phrase,e.focus)+'</div>'+(st.lang?'<span>'+esc(e.translation)+'</span>':'')+'</div>':'';
  openDlg('<div class="card-layout">'+photo(e)+'<div class="detail"><div class="kicker">'+(e.level?(pack.chapters?'Part ':'Level ')+e.level+' · ':'')+esc(e.kind)+(e.actor?' · '+esc(e.actor):'')+'</div><h2 id="dialog-title" lang="'+pack.language+'">'+title+'</h2>'+(st.lang?'<p class="meaning">'+esc(e.meaning||e.translation)+'</p>':'')+(e.parts?'<div class="split" lang="'+pack.language+'"><em>'+esc(e.parts[0])+'</em> + '+esc(e.parts[1])+'</div>':'')+explain+(st.lang?'<p class="note">'+esc(e.note)+'</p>':b('reveal','Show translation','secondary small'))+more+'</div></div>'+
  '<div class="detail-footer">'+iconBtn('pin:'+id,pinned?'saved':'save',pinned?'Unsave card':'Save card',pinned?'on':'')+'<span>'+(i+1)+' of '+curList.length+'</span><div>'+b('previous','Previous','secondary small',i===0?'disabled':'')+
  b('nextcard',i===curList.length-1?'Done':'Next','primary small')+'</div></div>','viewer')
@@ -375,11 +398,18 @@ function bank(){
  const directions=e.parts?'Choose a prefix, then a root. Tap either part to remove it.':'Build the '+esc(pack.target)+' '+(st.topic==='words'?'phrase':'sentence')+'. Tap words in order. Tap a chosen word to undo.';
  return practiceFrame('Word bank',directions,opts,
  '<section class="board bank">'+tracker((e.parts?'Word ':st.topic==='words'?'Phrase ':'Sentence ')+(g.index+1)+' of '+g.turns.length,g.index+Number(t.solved),g.turns.length,e.actor?e.kind:e.level?(pack.chapters?'Part ':'Level ')+e.level:'','word bank')+
- '<div class="workspace">'+photo(e)+'<div><h2 class="prompt">'+esc(e.parts?e.meaning:e.translation)+'</h2>'+reply+'</div></div>'+
+ '<div class="workspace">'+photo(e.exampleImage||e)+'<div><h2 class="prompt">'+esc(e.parts?e.meaning:e.translation)+'</h2>'+reply+'</div></div>'+
  (t.error?'<p class="warn">'+(e.parts?'Check the prefix and the action root. Tap a part to change it.':'Try another word or order, or tap Hint.')+'</p>':'')+'<div class="feed">'+action+'</div></section>')
 }
 function result(score:number,total:number,missed:string[]){
- const links=missed.map(id=>{const e=byId[id];return b('review:'+id,photo(e)+'<span><strong>'+esc(e.parts?e.word:e.phrase)+'</strong>'+esc(e.parts?e.meaning:e.translation)+'</span>','review')}).join('');
+ const links=missed.map(id=>{
+  const e=byId[id];
+  const usePhrase=view==='bank'?!e.parts:st.mode==='picture'&&e.context;
+  const target=usePhrase?e.phrase:e.word||e.phrase;
+  const meaning=usePhrase?e.translation:e.meaning||e.translation;
+  const picture=usePhrase?e.exampleImage||e:e;
+  return b('review:'+id,photo(picture)+'<span><strong>'+esc(target)+'</strong>'+esc(meaning)+'</span>','review');
+ }).join('');
  const options=view==='match'?segment([['text','Translation'],['picture','Pictures']],st.mode,'mode','Match type'):bankOptions();
  return practiceFrame(views[view],'',options,'<div class="result board"><h2>'+(score===total?'Perfect round!':'Practice complete')+'</h2><p>'+score+' of '+total+' correct on the first try without hints.</p>'+bar(score,total)+
  '<div class="endlinks">'+(missed.length?b('retry','Practice missed items','primary'):'')+b('again','Play again','secondary')+b('nav:study','Back to study','secondary')+'</div>'+(links?'<h2>Review</h2>'+links:'')+'</div>')
